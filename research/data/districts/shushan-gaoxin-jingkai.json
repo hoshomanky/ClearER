@@ -1,0 +1,1601 @@
+{
+  "regionGroup": "蜀山区、政务区、高新区、经开区",
+  "generatedAt": "2026-12-10",
+  "summary": {
+    "total": 60,
+    "byCategory": {
+      "综合医院": 9,
+      "专科医院": 16,
+      "中医医院": 4,
+      "妇幼保健院": 1,
+      "社区卫生服务中心": 21,
+      "社区卫生服务站": 7,
+      "乡镇卫生院": 2
+    },
+    "byOwnership": {
+      "public_gov": 17,
+      "public_hospital_managed": 14,
+      "state_enterprise": 5,
+      "private_nonprofit_minfei": 8,
+      "private_forprofit": 8,
+      "needs_verification": 8
+    }
+  },
+  "institutions": [
+    {
+      "id": "ayfy-jixi",
+      "name": "安徽医科大学第一附属医院（绩溪路院区）",
+      "aliases": ["安医大一附院本部", "安医一附院"],
+      "district": "蜀山区",
+      "subdistrict": "三里庵街道/稻香村街道交界",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院（公益二类事业单位）",
+      "commercialInsuranceNote": "符合绝大多数百万医疗险及高端商业医疗险“二级及以上公立医院普通部”理赔条款（不含国际部/特需部，需确认具体保单除外责任）。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区绩溪路218号",
+      "phone": "0551-62922800 / 急诊 0551-62923373",
+      "canDo": [
+        "24小时成人与儿童综合急诊及危重症抢救",
+        "成人及儿童ECMO生命支持与CRRT（曾有2岁患儿ECMO联合CRRT成功救治公开记录）",
+        "成人ICU、PICU、NICU全科重症监护",
+        "国家级胸痛中心、高级卒中中心、创伤中心、危重孕产妇救治"
+      ],
+      "cannotDo": [
+        "勿将“安医大一附院东城院区（肥东县人民医院）”等医联体合作分院误等同于本部同等ECMO/PICU配置",
+        "急诊高峰期门急诊候诊压力大，非危重常见病勿占用急诊抢救通道"
+      ],
+      "sources": [
+        {"label": "安徽医科大学第一附属医院官网", "url": "https://www.ayfy.com"},
+        {"label": "合肥本地宝医院名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahzy1f-meishan",
+      "name": "安徽中医药大学第一附属医院（安徽省中医院）",
+      "aliases": ["省中医院", "安中医一附院"],
+      "district": "蜀山区",
+      "subdistrict": "三里庵街道",
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等中医医院（公益二类事业单位）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款；自费中成药、院内制剂或特需针灸理疗需留意保单报销限制。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区梅山路117号",
+      "phone": "0551-62838661",
+      "canDo": [
+        "24小时成人与儿童综合急诊（中西医结合急救）",
+        "成人ICU重症监护、胸痛中心、卒中中心、产科急救",
+        "中医优势病种（脑病、肾病、肿瘤、骨伤、康复及冬病夏治等）住院与门诊"
+      ],
+      "cannotDo": [
+        "纯心肺极危重症需ECMO/PICU终极生命支持时，优先就近直奔紧邻的安医大一附院绩溪路本部或安徽省儿童医院"
+      ],
+      "sources": [
+        {"label": "安徽中医药大学第一附属医院/公开报道", "url": "https://www.ahzyyg.com"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ahzxy-shihe",
+      "name": "安徽省中西医结合医院（安徽中医药大学第三附属医院）",
+      "aliases": ["上海中医药大学附属曙光医院安徽医院", "安中医一附院西区"],
+      "district": "蜀山区",
+      "subdistrict": "五里墩街道",
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等中西医结合医院（国家区域医疗中心共建单位，与上海曙光医院共建）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市蜀山区史河路45号（青阳路与史河路交口东200米）",
+      "phone": "0551-62736702 / 急诊 0551-62736748",
+      "canDo": [
+        "24小时综合门急诊与常规急救",
+        "中西医结合内科、骨伤、康复、脑病、心血管及呼吸专科住院诊疗"
+      ],
+      "cannotDo": [
+        "非省级儿童危重症ECMO/PICU中心；极端心肺复苏或创伤极危重需联动或直奔安医大一附院/中科大附一院"
+      ],
+      "sources": [
+        {"label": "好大夫在线医院库", "url": "https://www.haodf.com"},
+        {"label": "凤凰网安徽报道", "url": "https://www.ifeng.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "pla901-changjiang",
+      "name": "中国人民解放军联勤保障部队第901医院",
+      "aliases": ["901医院", "原解放军第105医院"],
+      "district": "蜀山区",
+      "subdistrict": "五里墩街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "军队公立三级甲等综合性医院（原105医院，面向社会开放及医保定点）",
+      "commercialInsuranceNote": "属于公立三甲医院，常规商业医疗险认可（个别保单对军队医院特需或涉外服务有条款说明，投保/理赔前可核对“军队公立三甲”口径）。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区长江西路424号（五里墩立交西北角）",
+      "phone": "0551-65966247 / 65966510",
+      "canDo": [
+        "24小时成人与儿童急诊及严重创伤救治",
+        "成人ICU、胸痛中心、卒中中心、产科急救",
+        "心脏外科体外循环及成人ECMO生命支持"
+      ],
+      "cannotDo": [
+        "非专业儿童ECMO/PICU中心，极危重低龄患儿优先选择安徽省儿童医院或安医大一附院本部"
+      ],
+      "sources": [
+        {"label": "合肥本地宝医院名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ahchest-jixi",
+      "name": "安徽省胸科医院（安徽省结核病防治研究所）",
+      "aliases": ["安徽省胸科医院"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等专科医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区绩溪路397号",
+      "phone": "0551-63615673",
+      "canDo": [
+        "胸心外科、呼吸与危重症医学科（RICU）、肺部疾病与结核病专科诊疗",
+        "胸心及呼吸系统重症ECMO生命支持"
+      ],
+      "cannotDo": [
+        "非全科社会综合急诊医院，急性脑卒中、多发复合外伤、儿科或产科急症勿送往此院"
+      ],
+      "sources": [
+        {"label": "丁香园医院库", "url": "https://www.dxy.cn"},
+        {"label": "好大夫在线", "url": "https://www.haodf.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hfsy4-huangshan",
+      "name": "合肥市第四人民医院（安徽省精神卫生中心）",
+      "aliases": ["安徽医科大学附属心理医院", "市四院"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道/南七街道片区",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等精神专科医院（安徽省首家三甲精神专科医院）",
+      "commercialInsuranceNote": "虽为公立三甲，但多数常规商业健康险/百万医疗险对“精神疾病/心理疾病”设有既往症或责任免除条款，理赔前务必核对保单责任范围。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区黄山路316号",
+      "phone": "0551-63616124 / 急诊 0551-63616125",
+      "canDo": [
+        "24小时精神科专科急诊（急性精神障碍、重性精神病危机干预）",
+        "心理咨询、睡眠障碍、儿童青少年心理及物质依赖（成瘾）专科诊疗",
+        "24小时心理援助热线（0551-63666903）"
+      ],
+      "cannotDo": [
+        "不具备心梗、脑卒中、严重外伤、外科手术及综合ICU/ECMO等躯体危重症抢救能力（自伤/中毒伴生命体征不稳先送综合医院急诊抢救）"
+      ],
+      "sources": [
+        {"label": "安徽中医药大学/医院公开资料", "url": "https://www.ahtcm.edu.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ustc-west",
+      "name": "中国科学技术大学附属第一医院 西区（安徽省肿瘤医院）",
+      "aliases": ["安徽省立医院西区", "安徽省肿瘤医院"],
+      "district": "蜀山区",
+      "subdistrict": "井岗镇/蜀山经开区",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等医院分院区（中科大附一院西区/肿瘤专科院区）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款（含恶性肿瘤住院/放化疗保障）。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区环湖东路107号",
+      "phone": "0551-62283114",
+      "canDo": [
+        "各类恶性肿瘤手术、放疗、化疗、靶向及免疫治疗",
+        "肿瘤重症ICU监护及肿瘤急症处理"
+      ],
+      "cannotDo": [
+        "非社会大众综合急救医院，切勿因挂“省立医院”牌子而在急性心梗、脑卒中、车祸外伤或儿童急症时送往西区"
+      ],
+      "sources": [
+        {"label": "中国科大附一院官网", "url": "https://www.ahslyy.com.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cas-cancer-yangqiao",
+      "name": "中国科学院合肥肿瘤医院",
+      "aliases": ["中科院肿瘤医院", "科学岛肿瘤医院"],
+      "district": "蜀山区",
+      "subdistrict": "井岗镇/蜀山经开区",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "中国科学院合肥物质科学研究院举办的公立研究型三级肿瘤专科医院（非营利性）",
+      "commercialInsuranceNote": "属公立三级专科医院，常规商业医疗险认可公立三级普通部（特需/临床试验项目按条款核验）。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区仰桥路68号（原址科学岛环湖东路350号已迁新址）",
+      "phone": "0551-65595169",
+      "canDo": [
+        "肿瘤精准放疗、多学科肿瘤诊疗与临床研究",
+        "院内急诊医学中心保障肿瘤相关急症及成人ICU基础监护"
+      ],
+      "cannotDo": [
+        "非心肺脑全科危重症ECMO中心，亦非儿童急危重症救治医院"
+      ],
+      "sources": [
+        {"label": "中国科学院合肥物质科学研究院官网", "url": "https://www.cas.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahs2y-huangshan",
+      "name": "安徽省第二人民医院 黄山路院区（南区）",
+      "aliases": ["安徽省眼科医院", "省二院黄山路院区"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属公立三级甲等医院分院区（挂牌安徽省眼科医院）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区黄山路199号",
+      "phone": "0551-64272019",
+      "canDo": [
+        "各类眼科疾病及眼科急症（眼外伤、急性青光眼、视网膜脱离等）诊疗"
+      ],
+      "cannotDo": [
+        "无综合急救通道、无成人ICU/ECMO、无儿科急诊；心肺脑危重症需往砀山路主院区或周边综合三甲"
+      ],
+      "sources": [
+        {"label": "安徽省第二人民医院官网", "url": "https://www.ahs2y.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahch-sanlian",
+      "name": "安徽省儿童医院（复旦大学附属儿科医院安徽医院）三里庵院区",
+      "aliases": ["安徽省儿童医院西区", "三里庵儿童医院"],
+      "district": "蜀山区",
+      "subdistrict": "三里庵街道/五里墩街道片区",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等儿童专科医院分院区（仅设门急诊与留观，核心ICU/ECMO不在此区）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市蜀山区淠河路14号",
+      "phone": "0551-69118199",
+      "canDo": [
+        "24小时儿童常见病门急诊与输液留观初筛"
+      ],
+      "cannotDo": [
+        "无儿童ECMO、无独立PICU/NICU终极生命支持病房！极危重患儿（休克、呼吸衰竭、暴发性心肌炎）切勿在此停留，须直奔望江东路39号本院、深圳路总院或安医大一附院绩溪路本部"
+      ],
+      "sources": [
+        {"label": "高德POI及公开院区资料", "url": "https://www.amap.com"},
+        {"label": "安徽省妇女儿童医学中心公告", "url": "https://www.hffy.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hffy-west",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院）西区",
+      "aliases": ["合肥市妇幼保健院西院"],
+      "district": "蜀山区",
+      "subdistrict": "南岗镇/蜀山经开区片区",
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院分院区（2024年起市妇幼规范停用原“安徽省妇幼保健院”牌子，统一称安徽省妇女儿童医学中心）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区长江西路与石镜路交叉口（地铁2号线桂庄站旁）",
+      "phone": "0551-62160159 / 0551-69118199",
+      "canDo": [
+        "城西片区妇产科门急诊、儿童门急诊初筛及常规分娩产科服务"
+      ],
+      "cannotDo": [
+        "无成人心肺ECMO、无大龄儿童ECMO；极高危孕产妇及危重新生儿重症转运依托益民街总院联动"
+      ],
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心（合肥市妇幼保健院）官网", "url": "https://www.hffy.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hfsy-shushan",
+      "name": "合肥市第一人民医院蜀山分院（蜀山院区）",
+      "aliases": ["合肥市蜀山区中医院（历史合并）", "原蜀山镇医院"],
+      "district": "蜀山区",
+      "subdistrict": "井岗镇/西七里塘片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "1998年由合肥市第一人民医院兼并原蜀山镇卫生院成立，2013年批复为市一院医疗分支机构；医保定点及部分名录按二级甲等管理（分院共享市一院技术支持）",
+      "commercialInsuranceNote": "属公立医院分院，达到二级标准通常符合多数商保“二级及以上公立”条款，但投保/理赔对“三甲还是二级”有明确要求时，需以《医疗机构执业许可证》独立/分支核定等级为准。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市蜀山区长江西路974号",
+      "phone": "0551-62182803",
+      "canDo": [
+        "城西常见病综合门急诊与常规住院",
+        "预防接种门诊、常规慢病及心血管/内科协助诊疗"
+      ],
+      "cannotDo": [
+        "极危重ECMO、PICU及复杂多发创伤抢救能力不可与市一院滨湖/淮河路主院区等同"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"},
+        {"label": "医学百科/公开资料", "url": "https://www.yixue.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-aier-eye",
+      "name": "合肥爱尔眼科医院",
+      "aliases": ["爱尔眼科合肥院"],
+      "district": "蜀山区",
+      "subdistrict": "南七街道",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "爱尔眼科医院集团旗下民营营利性眼科专科医院（医保定点；医保历史名录曾标二级甲等，现按三级眼科专科运营）",
+      "commercialInsuranceNote": "民营营利性专科医院：常规百万医疗险（限定“二级及以上公立医院普通部”）通常不予报销；高端商业医疗险或专属眼科保险需确认是否在合作直付网络内。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区望江西路198号（望江西路与潜山路交口向东200米）",
+      "phone": "0551-65580688 / 0551-65580888",
+      "canDo": [
+        "屈光手术（全飞秒/ICL）、白内障、眼底病、小儿斜弱视及常见眼病门诊与手术（支持医保定点）"
+      ],
+      "cannotDo": [
+        "无综合内科、外科、儿科急诊与抢救室，非综合急救医院"
+      ],
+      "sources": [
+        {"label": "合肥爱尔眼科公开页面", "url": "https://www.eye0551.com"},
+        {"label": "合肥本地宝医保定点医院列表", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-purui-eye",
+      "name": "合肥普瑞眼科医院",
+      "aliases": ["普瑞眼科蜀山院区"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道/三里庵街道片区",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "普瑞眼科集团旗下民营眼科专科医院（安徽省医保定点三级眼科专科）",
+      "commercialInsuranceNote": "民营专科医院：常规百万医疗险限“二级及以上公立医院”时通常不报销；仅特定商保网络或眼健康险可理赔。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区肥西路299号（黄山路与肥西路交口）",
+      "phone": "0551-65114879 / 0551-65108888",
+      "canDo": [
+        "近视矫正、白内障、青光眼、眼底病及儿童视光诊疗（支持省市医保定点）"
+      ],
+      "cannotDo": [
+        "无综合急诊、ICU或非眼科疾病救治能力"
+      ],
+      "sources": [
+        {"label": "普瑞眼科官网", "url": "https://www.puruieyes.com"},
+        {"label": "中国平安保险定点提示", "url": "https://www.cpic.com.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ah-redcross-hospital",
+      "name": "安徽省红十字会医院",
+      "aliases": ["省红会医院"],
+      "district": "蜀山区",
+      "subdistrict": "井岗镇/西七里塘片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "needs_verification",
+      "ownershipDetail": "归属安徽省红十字会领导的社会公益性/非营利医疗机构（医保定点二级丙等）；其在登记库中属于社会组织/民办非企业还是事业单位编制，待国家卫健委执业登记库核验",
+      "commercialInsuranceNote": "二级医院，但非典型政府卫健委直属公立医院；常规商保是否认可需事先向保险公司核实其《医疗机构执业许可证》所有制登记性质（公立 vs 民非）。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市蜀山区长江西路西七里塘（十里庙路1号）",
+      "phone": "0551-5584480 / 0551-5561333",
+      "canDo": [
+        "常见内科、外科、妇科、健康体检及常规住院（合肥医保定点）"
+      ],
+      "cannotDo": [
+        "无ECMO、PICU或高级别胸痛/卒中急救中心认证，极危重症勿在此耽搁"
+      ],
+      "sources": [
+        {"label": "合肥本地宝医保定点医院列表", "url": "https://www.bendibao.com"},
+        {"label": "医院公开信息页", "url": "https://www.engtis.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "ah-changzheng-hospital",
+      "name": "安徽长征微创外科医院",
+      "aliases": ["合肥长征医院", "长征微创医院"],
+      "district": "蜀山区",
+      "subdistrict": "五里墩街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民营非营利性医疗机构（成立于2005年，医保定点二级丙等微创外科医院）",
+      "commercialInsuranceNote": "民营非营利性医院，不属于“公立医院”；常规百万医疗险限“二级及以上公立医院”条款通常拒赔或高拒赔风险。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区长江西路451号（长江西路与潜山路交叉口）",
+      "phone": "0551-65566666",
+      "canDo": [
+        "微创外科、骨科、妇科、男科、内科普通门诊及常规住院（省市医保定点）"
+      ],
+      "cannotDo": [
+        "无ECMO、PICU、成人重症ICU抢救或胸痛/卒中急救能力"
+      ],
+      "sources": [
+        {"label": "丁香园医院库", "url": "https://www.dxy.cn"},
+        {"label": "合肥本地宝医保定点名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-minzhong-hospital",
+      "name": "合肥民众医院",
+      "aliases": ["合肥民众医院有限公司", "原合肥民众妇产医院"],
+      "district": "蜀山区",
+      "subdistrict": "井岗镇/西二环片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会办民营营利性二级综合医院（工商注册“合肥民众医院有限公司”，医保定点二级丙等）",
+      "commercialInsuranceNote": "民营营利性医院，绝大多数仅承保“二级及以上公立医院”的商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区西二环与长江西路交口向北300米（省武警总队对面）",
+      "phone": "0551-62384802 / 0551-68112780",
+      "canDo": [
+        "妇产科、生殖医学、儿科及微创外科普通诊疗与医保定点住院"
+      ],
+      "cannotDo": [
+        "无危重孕产妇/危重新生儿抢救中心资质，无ECMO/PICU或大型综合急救能力"
+      ],
+      "sources": [
+        {"label": "合肥民众医院官网", "url": "https://www.hfmzyy.com"},
+        {"label": "合肥本地宝医保定点名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-changhuai-tcm",
+      "name": "合肥长淮中医医院",
+      "aliases": ["长淮中医院"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道/南七街道片区",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "needs_verification",
+      "ownershipDetail": "社会办医二级丙等中医医院（省市医保定点；具体属营利性公司还是民办非企业法人待工商/民政库进一步核验）",
+      "commercialInsuranceNote": "社会办医（非公立）二级中医医院，常规商业医疗险仅限公立医院时拒赔风险极高。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区金寨路161号（与黄山路交叉口）",
+      "phone": "0551-65215555 / 0551-67115858",
+      "canDo": [
+        "中医呼吸科、中医骨科、内科、外科慢病调理及普通住院（省市医保定点）"
+      ],
+      "cannotDo": [
+        "无24小时综合危重症急救、无ICU/ECMO/PICU能力"
+      ],
+      "sources": [
+        {"label": "合肥长淮中医医院公开站", "url": "https://www.hfchzyy.cn"},
+        {"label": "合肥本地宝医保定点名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "hefei-liangmei-dental",
+      "name": "合肥靓美口腔医院",
+      "aliases": ["靓美口腔"],
+      "district": "蜀山区",
+      "subdistrict": "五里墩街道/西七里塘片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会办民营二级甲等口腔专科医院",
+      "commercialInsuranceNote": "民营口腔专科医院，常规商业医疗险不覆盖（除专门牙科险外）。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区樊洼路10号御琴湾商铺",
+      "phone": "0551-68174501",
+      "canDo": [
+        "口腔种植、正畸、牙体牙髓、修复及儿童牙科诊疗"
+      ],
+      "cannotDo": [
+        "仅限口腔诊疗，无全身急诊抢救或综合医疗能力"
+      ],
+      "sources": [
+        {"label": "公开医疗机构评级及地址资料", "url": "https://www.yadoo.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-xinan-dental",
+      "name": "合肥新安口腔医院",
+      "aliases": ["新安口腔"],
+      "district": "蜀山区",
+      "subdistrict": "西园街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民营非营利性口腔专科医院（部分名录标二级专科、医保曾标一级甲等）",
+      "commercialInsuranceNote": "民营非营利性口腔专科医院，常规综合医疗商保通常不赔。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区合作化南路114号（安徽大学西门北侧）",
+      "phone": "0551-62635920",
+      "canDo": [
+        "口腔内科、外科、正畸、种植及基础牙科医保/自费诊疗"
+      ],
+      "cannotDo": [
+        "仅限口腔专科，无全身急救或住院抢救能力"
+      ],
+      "sources": [
+        {"label": "公开口腔专科资料", "url": "https://www.kelete.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-daoxiangcun-ss",
+      "name": "合肥市蜀山区稻香村街道社区卫生服务中心",
+      "aliases": ["稻香村社区医院", "原安徽叉车集团职工医院"],
+      "district": "蜀山区",
+      "subdistrict": "稻香村街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "原为安徽叉车集团职工医院，2022年12月整体划转至蜀山区卫健委，现为政府举办、公益一类全额拨款事业单位（全国百强社区卫生服务中心）",
+      "commercialInsuranceNote": "虽属纯政府办公立，但为一级基层社区机构；多数仅覆盖“二级及以上公立医院”的商业住院险/百万医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区望江西路116号华力大厦一楼（原址望江西路16号）",
+      "phone": "0551-63719209 / 0551-63719211",
+      "canDo": [
+        "全科门诊、常见病与慢病（高血压/糖尿病）开药管理",
+        "国家基本公共卫生服务（居民建档、老人体检、儿童预防接种）",
+        "常规社区康复与健康指导（合肥市第三人民医院医联体协作）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或24小时胸痛/卒中/重大外伤手术抢救能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网划转报道", "url": "https://www.ahhfsy.cn"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-shujingkai-ss",
+      "name": "合肥市蜀山区经济技术开发区社区卫生服务中心",
+      "aliases": ["井岗镇社区卫生服务中心", "蜀经开社区医院", "蜀山区产业园井岗镇社区卫生服务中心"],
+      "district": "蜀山区",
+      "subdistrict": "蜀山经开区 / 井岗镇",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "统一社会信用代码12340104MB1J93218N（事业单位，开办资金700万元，法定代表人姚登攀）；由中国科学院合肥肿瘤医院（公立三级）延伸举办，挂牌安徽省示范社区医院",
+      "commercialInsuranceNote": "属公立三级医院延伸举办的社区事业单位，但执业登记为一级/社区医院，常规商业住院医疗险（限二级及以上）通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区井岗路218号",
+      "phone": "0551-65357681",
+      "canDo": [
+        "常见病多发病门诊与社区住院病区",
+        "预防接种、儿童保健、孕产妇及老年人基本公卫服务",
+        "依托中科院合肥肿瘤医院共享部分检查检验与专家资源"
+      ],
+      "cannotDo": [
+        "虽挂“社区医院”且有上级医院支撑，仍无ECMO、独立PICU或大型急危重症抢救通道"
+      ],
+      "sources": [
+        {"label": "中国科学院合肥研究院官网", "url": "https://www.cas.cn"},
+        {"label": "企查查事业单位登记信息", "url": "https://www.qcc.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-xiyuan-ss",
+      "name": "合肥市蜀山区西园街道社区卫生服务中心",
+      "aliases": ["西园社区医院", "西园街道社区卫生服务中心小通诊所"],
+      "district": "蜀山区",
+      "subdistrict": "西园街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "上市公司（中国医药/重药控股等）年报关联方披露明确列为“同受中国通用技术（集团）控股有限责任公司控制”，由通用医疗（gtmed.com.cn）运营管理，属央企医疗体系基层机构",
+      "commercialInsuranceNote": "属央企医疗集团控制的一级社区机构，非政府卫健委直属二级及以上公立医院，绝大多数商业住院险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区合作化南路77号 / 贵池路68号（另涉西园新村3号）",
+      "phone": "0551-67192632 / 0551-65123020",
+      "canDo": [
+        "全科医疗、内科、中医康复、口腔、预防保健与慢病管理（含医保定点）",
+        "建设通用医疗“小通诊所”数字慢病服务"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或24小时急危重症抢救能力"
+      ],
+      "sources": [
+        {"label": "通用技术集团官网", "url": "https://www.gt.cn"},
+        {"label": "通用医疗官网调研报道", "url": "https://www.gtmed.com.cn"},
+        {"label": "新浪财经中国医药年报关联方披露", "url": "https://finance.sina.com.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-sanlian-ss",
+      "name": "合肥市蜀山区三里庵街道社区卫生服务中心",
+      "aliases": ["三里庵社区医院"],
+      "district": "蜀山区",
+      "subdistrict": "三里庵街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "合肥市第一人民医院医联体合作机构，物业等外包项目通过蜀山区政府采购中心招标；但公开渠道未见其18位统一社会信用代码（12340104...事业单位 vs 52340104...民办非企业），待核验真实举办主体",
+      "commercialInsuranceNote": "一级基层社区中心，无论公私，常规商业住院医疗险（要求二级及以上公立）均不赔付；若实为民非则另存在非公立认定风险。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区合作化路114号（黄山路与肥西路交口向北50米）",
+      "phone": "0551-65118238 / 0551-65142626",
+      "canDo": [
+        "全科、普通内科、妇科、中医科诊疗（合肥医保定点）",
+        "居民健康档案、预防接种、慢病管理与老年体检"
+      ],
+      "cannotDo": [
+        "无急危重症抢救室、无ICU/PICU/ECMO；危重急症请直奔近邻的安医大一附院或901医院"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院医联体公示", "url": "https://www.hfyy.cn"},
+        {"label": "安徽公共资源交易平台招采记录", "url": "https://www.ahggzyjt.com"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "chc-hupo-ss",
+      "name": "合肥市蜀山区琥珀街道社区卫生服务中心",
+      "aliases": ["琥珀社区医院"],
+      "district": "蜀山区",
+      "subdistrict": "琥珀街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "合肥市第一人民医院紧密型城市医疗集团成员单位（市一院官网载明合建中医馆及迁址改造项目）；但中心本级18位统一社会信用代码（12事业单位 vs 52民非）未在公开网查实，待核验",
+      "commercialInsuranceNote": "一级基层社区中心，常规商业医疗险（限二级及以上公立）不覆盖；若底层登记为民非则属非公立。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区合作化北路158号 / 合作化路159号（老址琥珀中路）",
+      "phone": "0551-62835199 / 0551-62307308",
+      "canDo": [
+        "全科门诊、中医馆、妇保、儿保、计划免疫科（预防接种）与慢病管理（医保定点）"
+      ],
+      "cannotDo": [
+        "无ECMO、ICU、PICU或24小时重型创伤抢救能力"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院官网公告", "url": "https://www.hfyy.cn"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "chc-wulidun-ss",
+      "name": "合肥市蜀山区五里墩街道社区卫生服务中心",
+      "aliases": ["五里墩社区医院"],
+      "district": "蜀山区",
+      "subdistrict": "五里墩街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "企查查信息显示法定代表人孙成云、开办资金1800万元，属合肥市第一人民医院医联体合作机构并曾参与网上政府采购平台；但公开摘要未打印18位代码前缀（12 vs 52），待实地/官方核验举办单位是蜀山区卫健委还是个人/社会民非",
+      "commercialInsuranceNote": "一级基层社区机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区潜山北路525号三实大厦4-6层（望龙学校对面；旧址史河路38号）",
+      "phone": "0551-65503986",
+      "canDo": [
+        "全科门诊、中医国医馆、预防接种门诊、慢病开药与老年公卫体检（医保定点）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或急危重症手术抢救能力"
+      ],
+      "sources": [
+        {"label": "企查查公开登记摘要", "url": "https://www.qcc.com"},
+        {"label": "合肥市第一人民医院医联体资料", "url": "https://www.hfyy.cn"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "chc-nanqi-ss",
+      "name": "合肥市蜀山区南七街道社区卫生服务中心",
+      "aliases": ["南七社区卫生服务中心", "合肥市第三人民医院南七分院"],
+      "district": "蜀山区",
+      "subdistrict": "南七街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "合肥市第三人民医院官网载明为紧密型城市医疗集团成员并增挂“市三院南七分院”，同时明确披露其下设丁香、洪岗、新华等民办社区卫生服务站；但中心本级18位统一社会信用代码（12事业单位 vs 52民非）未见公开披露，待核验",
+      "commercialInsuranceNote": "一级基层机构，常规商保不赔；下辖民办社区卫生服务站更属于非公立基层站点。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区洪岗路丁香家园2栋",
+      "phone": "",
+      "canDo": [
+        "全科临床、口腔、中医康复、高血压/糖尿病“两病”门诊及预防接种（医保定点）"
+      ],
+      "cannotDo": [
+        "虽加挂市三院南七分院牌子，但无ECMO、PICU或24小时重型抢救能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "thc-nangang-ss",
+      "name": "合肥市蜀山区南岗镇卫生院",
+      "aliases": ["南岗卫生院", "合肥高新区南岗卫生院"],
+      "district": "蜀山区",
+      "subdistrict": "南岗镇（邻高新区交界）",
+      "category": "乡镇卫生院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "公立乡镇卫生院（医保定点名录列明为未定级乡镇卫生院；注：部分区域服务亦与高新区医疗集团协同，具体举办证照编号待进一步核对）",
+      "commercialInsuranceNote": "未定级基层乡镇卫生院，常规商业医疗险（要求二级及以上公立）不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区创新大道与磨子潭路交口（磨子潭路120号）",
+      "phone": "0551-65393280",
+      "canDo": [
+        "辖区居民常见病初诊、预防接种门诊及基本公共卫生服务（医保定点）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或大型急救中心能力，急危重症请直奔相邻的安医大一附院高新院区"
+      ],
+      "sources": [
+        {"label": "合肥本地宝医保定点与接种名录", "url": "https://www.bendibao.com"},
+        {"label": "就医160", "url": "https://www.91160.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "thc-xiaomiao-ss",
+      "name": "合肥市蜀山区小庙镇中心卫生院",
+      "aliases": ["小庙中心卫生院"],
+      "district": "蜀山区",
+      "subdistrict": "小庙镇",
+      "category": "乡镇卫生院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "蜀山区政府举办的公立乡镇中心卫生院（合肥市医保定点名录评定为二级丙等）",
+      "commercialInsuranceNote": "属公立乡镇中心卫生院且具二级丙等定点级别；若商业医疗险要求“二级及以上公立医院”，需注意部分保单是否将“乡镇卫生院”列为除外或非医院机构，理赔前建议与保险公司确认。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区小庙镇卫星路131号",
+      "phone": "",
+      "canDo": [
+        "乡镇常见病门诊与常规住院、基本公卫与慢病管理（医保定点二级丙等）"
+      ],
+      "cannotDo": [
+        "无ECMO、PICU或心梗/卒中/重大复合创伤急诊手术抢救能力"
+      ],
+      "sources": [
+        {"label": "合肥本地宝医保定点医院名录", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-honggang-st",
+      "name": "合肥市蜀山区南七街道洪岗社区卫生服务站",
+      "aliases": ["洪岗社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "南七街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "合肥市第三人民医院官网明确披露为南七社区卫生服务中心下设的“民办社区卫生服务站”（具体属民非还是个体/公司登记待查《医疗机构执业许可证》）",
+      "commercialInsuranceNote": "民办社区卫生服务站（非公立、非二级及以上医院），商业医疗险均不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区皖河路红鑫新村19栋105室（洪岗路周边）",
+      "phone": "",
+      "canDo": [
+        "社区便民取药、测血压血糖、常见轻症咨询"
+      ],
+      "cannotDo": [
+        "无任何急救抢救、住院或急诊化验能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-dingxiang-st",
+      "name": "合肥市蜀山区南七街道丁香社区卫生服务站",
+      "aliases": ["丁香社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "南七街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "合肥市第三人民医院官网明确披露为南七社区卫生服务中心下设的“民办社区卫生服务站”",
+      "commercialInsuranceNote": "民办社区卫生服务站（非公立、非二级及以上），商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区南七街道洪岗路丁香家园片区",
+      "phone": "",
+      "canDo": [
+        "社区常规轻症问诊、慢病开药与基础测量"
+      ],
+      "cannotDo": [
+        "无急救抢救、手术或重症监护能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-xinhua-st",
+      "name": "合肥市蜀山区南七街道新华社区卫生服务站",
+      "aliases": ["新华社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "南七街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "合肥市第三人民医院官网明确披露为南七社区卫生服务中心下设的“民办社区卫生服务站”",
+      "commercialInsuranceNote": "民办社区卫生服务站（非公立、非二级及以上），商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区望江西路新华社区/金环花园一带",
+      "phone": "",
+      "canDo": [
+        "社区慢病便民开药与基础健康咨询"
+      ],
+      "cannotDo": [
+        "无急危重症救治能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-aolin-st",
+      "name": "合肥市蜀山区琥珀街道奥林花园社区卫生服务站",
+      "aliases": ["奥林花园社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "琥珀街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "隶属蜀山区琥珀街道片区的社区卫生服务站，具体属中心直办还是个人/民办承包站待查《医疗机构执业许可证》",
+      "commercialInsuranceNote": "基层社区服务站，常规商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区肥西路与清溪路交叉口国轩苑东区1栋105-106室",
+      "phone": "0551-65157120",
+      "canDo": [
+        "社区常规轻症诊疗、慢病基础随访与开药"
+      ],
+      "cannotDo": [
+        "无急救抢救与住院能力"
+      ],
+      "sources": [
+        {"label": "高德POI", "url": "https://www.amap.com"},
+        {"label": "公开服务站目录", "url": "https://www.futang.org"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "chc-anjuyuan-st",
+      "name": "合肥市蜀山区西园街道安居苑社区卫生服务站",
+      "aliases": ["安居苑西村服务站", "安居苑东村社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "西园街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "位于蜀山区西园街道安居苑小区内的社区卫生服务站，具体属西园中心（通用医疗）直设还是民办社会办站待核验",
+      "commercialInsuranceNote": "基层社区服务站，常规商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区安居苑西村85-3号（周边另有安居苑东村服务站）",
+      "phone": "",
+      "canDo": [
+        "社区家门口常见病配药与基础慢病管理"
+      ],
+      "cannotDo": [
+        "无急危重症救治能力"
+      ],
+      "sources": [
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "chc-shilimiao-st",
+      "name": "蜀山区经济技术开发区十里庙社区卫生服务站",
+      "aliases": ["十里庙社区卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "蜀山经开区/井岗镇",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "中国科学院合肥肿瘤医院延伸举办的蜀山区经开区社区卫生服务中心下设服务站",
+      "commercialInsuranceNote": "基层社区服务站（一级以下），商业住院险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区蜀山经开区十里庙社区辖区内",
+      "phone": "",
+      "canDo": [
+        "社区慢病随访、家庭医生签约与基本医疗服务"
+      ],
+      "cannotDo": [
+        "无急诊抢救或住院能力"
+      ],
+      "sources": [
+        {"label": "中国科学院合肥研究院官网", "url": "https://www.cas.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-kexuejiayuan-st",
+      "name": "蜀山区经济技术开发区科学家园医疗卫生服务站",
+      "aliases": ["科学家园医疗卫生服务站"],
+      "district": "蜀山区",
+      "subdistrict": "蜀山经开区/井岗镇",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "中国科学院合肥肿瘤医院延伸举办的蜀山区经开区社区卫生服务中心下设医疗卫生服务站",
+      "commercialInsuranceNote": "基层社区服务站，商业住院险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区科学家园小区及周边",
+      "phone": "",
+      "canDo": [
+        "科研园区社区日常问诊、健康管理与慢病取药"
+      ],
+      "cannotDo": [
+        "无急诊抢救或ICU/住院能力"
+      ],
+      "sources": [
+        {"label": "中国科学院合肥研究院官网", "url": "https://www.cas.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ustc-south",
+      "name": "中国科学技术大学附属第一医院 南区（安徽省脑科医院/安徽省心血管医院）",
+      "aliases": ["安徽省立医院南区", "政务区省立医院"],
+      "district": "政务区",
+      "subdistrict": "荷叶地街道（行政建制归属蜀山区）",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等医院核心南区院区（政务文化新区非独立法定行政区，行政归属蜀山区荷叶地街道）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市政务区天鹅湖路1号",
+      "phone": "0551-62284731 / 急诊 0551-62284067",
+      "canDo": [
+        "24小时成人心脑血管及综合急诊急救",
+        "极强成人VA-ECMO、主动脉夹层、急性心肌梗死及急性脑卒中救治",
+        "成人ICU重症监护"
+      ],
+      "cannotDo": [
+        "并非儿童急危重症中心（无儿童ECMO/PICU），儿童危重请前往安徽省儿童医院或安医大一附院绩溪路本部"
+      ],
+      "sources": [
+        {"label": "中国科大附一院官网", "url": "https://www.ahslyy.com.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hfsy-zhengwu-clinic",
+      "name": "合肥市第一人民医院 政务门诊部",
+      "aliases": ["市一院政务中心门诊部"],
+      "district": "政务区",
+      "subdistrict": "荷叶地街道（行政建制归属蜀山区）",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "合肥市第一人民医院派驻政务文化新区的直属门诊部（非独立医院，未设住院部）",
+      "commercialInsuranceNote": "三甲公立医院派驻门诊部，因无住院部且属门诊设置，商业住院险不适用；门急诊险须确认条款。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市政务区政务中心三区C座一楼",
+      "phone": "",
+      "canDo": [
+        "常见病便民门诊、市一院专家坐诊、中医理疗及基础检验检查"
+      ],
+      "cannotDo": [
+        "无24小时急诊抢救室、无住院床位、无手术与ICU能力"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-heyedi-ss",
+      "name": "合肥市蜀山区荷叶地街道社区卫生服务中心",
+      "aliases": ["荷叶地社区医院", "政务区荷叶地社区卫生服务中心"],
+      "district": "政务区",
+      "subdistrict": "荷叶地街道（行政建制归属蜀山区）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "【关键实证】统一社会信用代码52340104675892318D（“52”明确为民政部门登记的民办非企业单位），法定代表人兼主任陈文胜，2008年6月成立，登记管理机关为蜀山区民政局；外部报道常误归为政府办，实际法定性质为社会力量举办的民办非企业单位",
+      "commercialInsuranceNote": "高风险警示：虽挂“社区卫生服务中心”牌匾并承担公卫与预防接种/健康证体检，但法定登记为“民办非企业单位”（非公立）且属一级机构，常规商业医疗险大概率拒赔！",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区（政务区）荷叶地路82号（绿怡居西区东门西北60米）",
+      "phone": "0551-63506456",
+      "canDo": [
+        "全科医疗、口腔科、中医康复、检验影像、预防接种及蜀山区定点健康证体检（医保定点）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或24小时胸痛/卒中急救能力；周边急危重应直奔近邻的中科大附一院南区（天鹅湖路1号）"
+      ],
+      "sources": [
+        {"label": "康强医疗人才网统一社会信用代码公示", "url": "https://www.kq36.com"},
+        {"label": "中青在线/人民政协网报道", "url": "https://www.cyol.com"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-bijiashan-ss",
+      "name": "合肥市蜀山区笔架山街道社区卫生服务中心",
+      "aliases": ["安徽中医药大学第一附属医院笔架山街道社区医院"],
+      "district": "政务区",
+      "subdistrict": "笔架山街道（行政建制归属蜀山区）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "由省级公立三甲安徽中医药大学第一附属医院实行“人、财、物及信息”全托管运营（挂牌“安中医一附院笔架山街道社区医院”）；中心底层法人登记代码（12 vs 52）仍待进一步核验",
+      "commercialInsuranceNote": "虽由三甲省中医院全托管且专家下沉，但基层中心本身仍属一级社区卫生机构，绝大多数商业住院医疗险（限二级及以上）不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市蜀山区（政务区）高河西路与聚云峰路交口西北角",
+      "phone": "0551-65582916 / 0551-62687675",
+      "canDo": [
+        "全科诊疗、中医特色门诊（省中医院专家常态化下沉坐诊）、预防接种与家庭医生签约"
+      ],
+      "cannotDo": [
+        "无ECMO、ICU、PICU或24小时急危重症抢救通道"
+      ],
+      "sources": [
+        {"label": "人民网安徽托管报道", "url": "https://www.people.com.cn"},
+        {"label": "安徽中医药大学官网", "url": "https://www.ahtcm.edu.cn"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ayfy-gaoxin",
+      "name": "安徽医科大学第一附属医院 高新院区",
+      "aliases": ["安医一附院高新院区", "安医大一附院高新院区"],
+      "district": "高新区",
+      "subdistrict": "天乐/兴园片区（行政隶属蜀山区）",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院高新院区（非独立法人外包，直属一体化三甲院区）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市高新区皖水路120号",
+      "phone": "0551-65908534 / 急诊 0551-65908549",
+      "canDo": [
+        "24小时成人与儿童综合急诊（城西与高新区最核心综合急救中心）",
+        "成人ECMO生命支持与成人ICU、NICU",
+        "胸痛中心、卒中中心、创伤中心与产科急救"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿专门PICU与儿童ECMO实战救治仍集中于安医大一附院绩溪路本部及安徽省儿童医院"
+      ],
+      "sources": [
+        {"label": "安徽医科大学第一附属医院官网", "url": "https://www.ayfy.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "aliases": ["合肥高心医院"],
+      "district": "高新区",
+      "subdistrict": "科学大道片区",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "乐普医疗旗下民营非营利性三级心血管病专科医院（合肥市职工及居民医保四重定点医院）",
+      "commercialInsuranceNote": "非营利性民营医院，不属于“公立医院”；常规商业医疗险限制“公立医院”时通常不予报销，但部分合作商保或心脑血管专项险可核实准入。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市高新区科学大道98号",
+      "phone": "0551-65390777",
+      "canDo": [
+        "心血管内科/外科微创介入、人工心脏（LVAD）、中国房颤中心及胸痛急救",
+        "配备成人ECMO与心脏专科ICU（CCU）"
+      ],
+      "cannotDo": [
+        "非综合全科医院（勿与中科大附一院南区“安徽省心血管医院”混淆）；无儿童ECMO、产科或综合外伤抢救能力"
+      ],
+      "sources": [
+        {"label": "丁香园医院库", "url": "https://www.dxy.cn"},
+        {"label": "公开心血管专科资料", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "aliases": ["金色儿童医院（易被误称为“合肥市儿童医院金色分院”）"],
+      "district": "高新区",
+      "subdistrict": "兴园/望江西路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "成立于2015年，安徽省首批民营非营利性二级儿童专科医院（支持省市医保）；特别警示：绝非公立“安徽省儿童医院”分院",
+      "commercialInsuranceNote": "民营非营利性二级专科医院，非公立医院；绝大多数商业医疗险（限定公立二级及以上）拒赔风险高。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市高新区望江西路502号（西二环交口西北）",
+      "phone": "0551-63633120 / 0551-63632120",
+      "canDo": [
+        "儿童康复医学、小儿神经与发育行为专科、常见儿童门诊与住院（省市医保定点）"
+      ],
+      "cannotDo": [
+        "【高危避坑】非全省危重儿童救治中心，无儿童ECMO，24h极危重PICU抢救资质尚未见官方公示；儿童呼吸衰竭/休克/暴发性心肌炎切勿误送，请直奔安徽省儿童医院或安医大一附院本部"
+      ],
+      "sources": [
+        {"label": "合肥公开医疗机构资料及医保定点名录", "url": "https://www.bendibao.com"},
+        {"label": "高德POI", "url": "https://www.amap.com"}
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "kangshi-eye-gx",
+      "name": "安徽医科大学康视眼科医院",
+      "aliases": ["合肥康视眼科医院"],
+      "district": "高新区",
+      "subdistrict": "望江西路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "A股上市公司欧普康视（300595）投资控股“安徽医科大学康视眼科医院有限公司”并与安徽医科大学共建，属营利性民营二级眼科专科医院",
+      "commercialInsuranceNote": "民营营利性二级专科医院（虽名称含“安徽医科大学”，但工商主体为有限公司），常规商业医疗险通常不予报销。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市高新区望江西路4899号",
+      "phone": "400-8392-968",
+      "canDo": [
+        "眼视光、青少年近视防控（角膜塑形镜）、屈光手术及常见眼科疾病诊疗（医保定点）"
+      ],
+      "cannotDo": [
+        "名称虽挂“安徽医科大学”，但不是综合医院或公立三甲；无综合急诊与全身抢救能力"
+      ],
+      "sources": [
+        {"label": "企查查企业工商登记", "url": "https://www.qcc.com"},
+        {"label": "欧普康视官网", "url": "https://www.orthok.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-tianle-gx",
+      "name": "合肥高新区天乐社区卫生服务中心",
+      "aliases": ["中能建安徽医院天乐社区卫生服务中心"],
+      "district": "高新区",
+      "subdistrict": "天乐中心",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "华润医疗官网（crmedical.hk）明确披露隶属“中能建安徽医院”体系（原中国能建央企医院重组并入华润健康/华润医疗），省级示范社区卫生服务中心，并纳入合肥市第三人民医院城市医疗集团协作",
+      "commercialInsuranceNote": "属央企医疗集团旗下的一级社区中心，非政府二级及以上公立医院，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市高新区天达路71号华亿科学园A1座（早期曾用天柱路50号）",
+      "phone": "0551-62155624 / 0551-62066531",
+      "canDo": [
+        "全科门诊、妇科、口腔、中医康复、健康证办理及辖区预防接种/慢病公卫服务"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或24小时重型急救能力"
+      ],
+      "sources": [
+        {"label": "华润医疗控股官网", "url": "https://www.crmedical.hk"},
+        {"label": "合肥市第三人民医院医疗集团名录", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-xingyuan-gx",
+      "name": "合肥高新区兴园社区卫生服务中心",
+      "aliases": ["高新区兴园社区医院", "中能建安徽医院兴园社区卫生服务中心"],
+      "district": "高新区",
+      "subdistrict": "兴园中心",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "华润医疗官网（crmedical.hk）明确披露隶属“中能建安徽医院”体系（央企重组并入华润医疗/华润健康），获评安徽省示范社区卫生服务中心及社区医院，同时纳入市三院医疗集团协作",
+      "commercialInsuranceNote": "央企医疗集团旗下社区医院（一级基层医疗机构），常规商业住院医疗险不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市高新区科学大道8号（兴园南区内）",
+      "phone": "0551-62155624",
+      "canDo": [
+        "全科门诊、社区医院常规住院、全科教学与基本公卫服务（下设金桂家庭医生流动服务站）"
+      ],
+      "cannotDo": [
+        "无ECMO、ICU、PICU或24小时急危重症手术抢救能力"
+      ],
+      "sources": [
+        {"label": "华润医疗控股官网", "url": "https://www.crmedical.hk"},
+        {"label": "合肥市第三人民医院医疗集团名录", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-changning-gx",
+      "name": "合肥高新区长宁社区卫生服务中心",
+      "aliases": ["中能建安徽医院合肥高新区长宁社区卫生服务中心"],
+      "district": "高新区",
+      "subdistrict": "长宁中心",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "华润健康/华润医疗（crmedical.hk、crhealthcare.com.hk）及上市公司关联方财报披露其归属“中能建安徽医院/润能系”央企医疗协同控制机构，同时纳入合肥市第三人民医院城市医疗集团网格",
+      "commercialInsuranceNote": "属央企医疗关联控制的一级基层社区机构，常规商业住院医疗险不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市高新区习友路与文曲路交叉口向南50米（复兴家园商业楼北楼）",
+      "phone": "0551-69127313 / 0551-69127323",
+      "canDo": [
+        "全科医疗、慢病管理、辖区基本公共卫生及健康证相关服务（含永和家园等站点协同）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或危重症抢救能力；急症请往安医大一附院高新院区"
+      ],
+      "sources": [
+        {"label": "华润健康/华润医疗财报关联方公告", "url": "https://www.crmedical.hk"},
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-jianghe-gx",
+      "name": "合肥高新区江河社区卫生服务中心",
+      "aliases": ["原合肥昌河汽车有限责任公司职工医院", "原合肥昌河实业有限公司职工医院"],
+      "district": "高新区",
+      "subdistrict": "柏堰/江河片区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "统一社会信用代码123401007849398674（事业单位登记类型，开办资金344万元），原昌河汽车职工医院改制，现受通用医疗（gtmed.com.cn）调研运营管理并纳入合肥市三院城市医疗集团",
+      "commercialInsuranceNote": "一级基层社区卫生机构（原国企职工医院改制），常规商业住院医疗险不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市高新区玉兰大道3号",
+      "phone": "0551-65842140",
+      "canDo": [
+        "全科医疗、预防保健、康复医学、中医理疗、医学检验影像与口腔科（覆盖江河、杨林、柏堰湖等社居委）"
+      ],
+      "cannotDo": [
+        "无ECMO、ICU、PICU或急危重症外科急救能力"
+      ],
+      "sources": [
+        {"label": "企查查事业单位信息", "url": "https://www.qcc.com"},
+        {"label": "通用医疗官网", "url": "https://www.gtmed.com.cn"},
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-shunantingyuan-gx",
+      "name": "合肥高新区蜀南庭院社区卫生服务中心",
+      "aliases": ["蜀南庭院社区中心（覆盖蜀麓片区）"],
+      "district": "高新区",
+      "subdistrict": "蜀麓中心/蜀南庭院片区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "合肥市第三人民医院官网明确披露由“合肥市第三人民医院承办”的公立非营利性一级甲等社区卫生服务中心（高新区无独立建制“蜀麓社区卫生服务中心”，由本中心及周边站点覆盖蜀麓片区）",
+      "commercialInsuranceNote": "虽由公立三甲市三院承办，但属一级甲等社区机构，常规商业住院医疗险（限二级及以上）不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市高新区望江西路619号（蜀南庭院小区内）",
+      "phone": "0551-65733068",
+      "canDo": [
+        "全科门诊、慢病管理、基本公卫与预防保健（医保定点一级甲等）"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或24小时重型急救能力"
+      ],
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ay2f-furong",
+      "name": "安徽医科大学第二附属医院（芙蓉路院区）",
+      "aliases": ["安医二附院", "安医大二附院"],
+      "district": "经开区",
+      "subdistrict": "芙蓉社区",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院（紧邻政务区南部与经开区核心）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市经开区芙蓉路678号",
+      "phone": "0551-63869400",
+      "canDo": [
+        "24小时成人与儿童综合急诊（经开区与城南极强三甲急救枢纽）",
+        "成熟成人ECMO（心跳骤停ECPR抢救有公开成功记录）",
+        "设有PICU、NICU、成人ICU及胸痛/卒中/创伤/危重孕产妇五大中心"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿专门ECMO团队公开案例较安徽省儿童医院、安医大一附院本部少，低龄患儿复杂ECMO建议同步对接两家省级儿童ECMO中心"
+      ],
+      "sources": [
+        {"label": "安徽医科大学第二附属医院/人民网报道", "url": "https://www.people.com.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "jingkai-puren-surgery",
+      "name": "合肥经开普仁外科医院",
+      "aliases": ["合肥经开普仁外科医院有限公司"],
+      "district": "经开区",
+      "subdistrict": "芙蓉社区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "统一社会信用代码91340111MA2WBB7P93（企业法人“合肥经开普仁外科医院有限公司”），营利性社会办二级乙等外科专科医院，设120急救分站、省市医保及异地就医定点",
+      "commercialInsuranceNote": "民营营利性二级专科医院，常规限“公立二级及以上”商业医疗险不予赔付（工伤或意外特定赔付需核对保单）。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市经开区芙蓉路2555号",
+      "phone": "400-1184-900 / 15555139981",
+      "canDo": [
+        "依托120急救分站开展常见创伤外伤、手足外科、骨科与普外科急诊处置（省市医保定点）"
+      ],
+      "cannotDo": [
+        "无ECMO、PICU或心梗/脑卒中高级综合救治中心能力，内科危重症请往紧邻的安医大二附院"
+      ],
+      "sources": [
+        {"label": "九酷企业信用信息（统一社会信用代码）", "url": "https://www.jiuku.com"},
+        {"label": "丁香园医院库", "url": "https://www.dxy.cn"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hefei-ruikang-ortho",
+      "name": "合肥瑞康骨科医院",
+      "aliases": ["合肥瑞康骨科医院有限公司"],
+      "district": "经开区",
+      "subdistrict": "明珠广场/石门路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "工商注册“合肥瑞康骨科医院有限公司”，社会办营利性二级骨科专科医院",
+      "commercialInsuranceNote": "民营营利性二级专科医院，绝大多数商业医疗险不予赔付。",
+      "emergencyTier": "specialty_er",
+      "address": "门诊部：合肥市经开区繁华大道与金寨路交汇口（繁华世家A区）；住院部：经开区石门路尚泽时代广场A2栋",
+      "phone": "0551-63857120",
+      "canDo": [
+        "骨科、手足外科、骨伤、康复及中西医结合骨伤诊疗"
+      ],
+      "cannotDo": [
+        "无综合内科、儿科急救、ICU或ECMO抢救能力；多发重伤伴休克直奔安医大二附院"
+      ],
+      "sources": [
+        {"label": "合肥瑞康骨科医院官网", "url": "https://www.rkgkyy.com"},
+        {"label": "丁香园医院库", "url": "https://www.dxy.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hefei-zhengda-tcm",
+      "name": "合肥正大中西医结合医院",
+      "aliases": ["合肥正大中西医结合医院有限公司"],
+      "district": "经开区",
+      "subdistrict": "芙蓉社区",
+      "category": "中医医院",
+      "level": "一级/社区",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "工商注册“合肥正大中西医结合医院有限公司”，民营营利性一级综合/中西医结合医院",
+      "commercialInsuranceNote": "民营营利性一级医院，商业医疗险均不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区芙蓉路与松林路交叉口（引针路66号附近）",
+      "phone": "",
+      "canDo": [
+        "内科、外科、妇科、中医科及生殖健康常见门诊"
+      ],
+      "cannotDo": [
+        "无急危重症抢救、ICU或ECMO能力"
+      ],
+      "sources": [
+        {"label": "名录集工商登记", "url": "https://www.mingluji.com"},
+        {"label": "36氪及行业公开资料", "url": "https://36kr.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-haiheng-jk",
+      "name": "合肥经济技术开发区海恒社区卫生服务中心",
+      "aliases": ["海恒社区医院"],
+      "district": "经开区",
+      "subdistrict": "海恒社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "合肥经开区管委会投资建设，由安徽医科大学第二附属医院一体化托管运营",
+      "commercialInsuranceNote": "公立托管但属一级社区机构，常规商业住院医疗险（限二级及以上）不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区观海路123号（海恒街与民悦路交口海恒党群服务中心1-4楼）",
+      "phone": "0551-62820292 / 急诊 0551-63823253",
+      "canDo": [
+        "全科门诊、慢病管理、健康证体检、预防接种，安医大二附院专家下沉与双向转诊"
+      ],
+      "cannotDo": [
+        "无ICU、PICU或ECMO抢救能力，危重急症应就近直奔安医大二附院"
+      ],
+      "sources": [
+        {"label": "海恒社区卫生服务中心官网", "url": "https://www.hhsqws.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-lianhua-jk",
+      "name": "合肥经济技术开发区莲花社区卫生服务中心",
+      "aliases": ["莲花社区医院"],
+      "district": "经开区",
+      "subdistrict": "莲花社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "经开区管委会举办，与安徽医科大学第二附属医院紧密型城市医联体共建与检查检验互认（注：在kq36.com等平台有独立招聘，具体18位法人登记代码待进一步核验）",
+      "commercialInsuranceNote": "一级社区卫生机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区芙蓉路与佛掌路交叉口",
+      "phone": "",
+      "canDo": [
+        "基本医疗、基本公卫、健康证办理及与安医大二附院远程心电/检验互认"
+      ],
+      "cannotDo": [
+        "无ICU、PICU或ECMO救治能力"
+      ],
+      "sources": [
+        {"label": "人民网安医大二附院医联体报道", "url": "https://www.people.com.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-jinxiu-jk",
+      "name": "合肥经济技术开发区锦绣社区卫生服务中心",
+      "aliases": ["锦绣社区医院"],
+      "district": "经开区",
+      "subdistrict": "锦绣社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "经开区管委会举办，纳入安徽医科大学第二附属医院及合肥市第三人民医院紧密型城市医联体共建",
+      "commercialInsuranceNote": "一级社区卫生机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区紫云路216号（紫云路200号附近）",
+      "phone": "0551-63858779",
+      "canDo": [
+        "全科医疗、预防接种、慢病随访与三甲远程心电/检验互认"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或大型急救能力"
+      ],
+      "sources": [
+        {"label": "人民网报道", "url": "https://www.people.com.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-furong-jk",
+      "name": "合肥经济技术开发区芙蓉社区卫生服务中心",
+      "aliases": ["芙蓉社区医院"],
+      "district": "经开区",
+      "subdistrict": "芙蓉社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "经开区管委会举办，纳入安徽医科大学第二附属医院紧密型城市医联体共建",
+      "commercialInsuranceNote": "一级社区卫生机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区翠微路536号（芙蓉路与松林路交口西南角）",
+      "phone": "0551-63693107 / 0551-63693110",
+      "canDo": [
+        "全科常见病诊疗、基本公卫、预防接种与慢病健康管理"
+      ],
+      "cannotDo": [
+        "无危重症抢救能力；危重症请直奔相邻芙蓉路678号安医大二附院"
+      ],
+      "sources": [
+        {"label": "芙蓉社区卫生服务中心公开页面", "url": "https://www.frsqws.cn"},
+        {"label": "人民网医联体报道", "url": "https://www.people.com.cn"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-linhu-jk",
+      "name": "合肥经济技术开发区临湖社区卫生服务中心",
+      "aliases": ["临湖社区医院"],
+      "district": "经开区",
+      "subdistrict": "临湖社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "经开区管委会举办，纳入安徽医科大学第二附属医院紧密型城市医联体共建",
+      "commercialInsuranceNote": "一级社区卫生机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区云谷路与玉屏路交口往南200米（临湖社区三期商业用房吉园商铺S2号）",
+      "phone": "0551-63350120",
+      "canDo": [
+        "全科门诊、慢病管理、基本公卫体检与预防接种"
+      ],
+      "cannotDo": [
+        "无ICU、PICU或ECMO急救抢救能力"
+      ],
+      "sources": [
+        {"label": "人民网医联体报道", "url": "https://www.people.com.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "chc-gaoliu-jk",
+      "name": "合肥经济技术开发区高刘社区卫生服务中心",
+      "aliases": ["原高刘卫生院"],
+      "district": "经开区",
+      "subdistrict": "高刘街道（原肥西高刘镇，现由经开区托管）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "原公立高刘卫生院转型，现为合肥市第一人民医院紧密型城市医疗集团成员单位（设市一院胸痛中心哨点及专家派驻门诊）",
+      "commercialInsuranceNote": "公立基层社区中心，属一级机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区高刘安置点综合楼（富蕴路与栗树路交口西北角）",
+      "phone": "0551-68663416 / 预防门诊 0551-68663422",
+      "canDo": [
+        "全科门诊、胸痛中心基层哨点初筛、预防接种与新桥片区公卫服务"
+      ],
+      "cannotDo": [
+        "无ECMO、ICU、PICU或导管室能力，急性胸痛确诊后须立即120向上转运"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chc-changgang-jk",
+      "name": "合肥经济技术开发区长岗社区卫生服务中心",
+      "aliases": ["合肥市第一人民医院长岗分院"],
+      "district": "经开区",
+      "subdistrict": "高刘街道长岗片区（经开区北区）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "合肥市第一人民医院紧密型城市医疗集团分院，市一院派驻执行法定代表人/院长及多学科骨干一体化托管运营",
+      "commercialInsuranceNote": "公立托管但属一级基层机构，常规商业住院医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "合肥市经开区高刘街道新桥家园小区综合楼2号楼",
+      "phone": "18119627188",
+      "canDo": [
+        "全科医疗、市一院下沉专家坐诊、双向转诊与基本公共卫生服务"
+      ],
+      "cannotDo": [
+        "无ICU、PICU、ECMO或大型手术抢救能力"
+      ],
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"},
+        {"label": "人民网报道", "url": "https://www.people.com.cn"}
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

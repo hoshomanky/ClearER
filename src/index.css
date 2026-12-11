@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #F6F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EEF2F6;
+  --border-hairline: #DCE3EB;
+  --ink-primary: #0F2137;
+  --ink-secondary: #475B6F;
+  --accent-primary: #0B5D6B;
+  --accent-soft: #E6F3F5;
+  --status-danger: #C81E1E;
+  --status-ok: #0F766E;
+  --status-warn: #B45309;
+  --font-sans: 'Plus Jakarta Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--ink-primary);
+    letter-spacing: -0.02em;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-property: color, background-color, border-color, opacity, transform;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keep Leaflet internal z-index layers contained so headers, drawers, and modals stay cleanly above */
+.leaflet-container {
+  font-family: var(--font-sans);
+  isolation: isolate;
+  background-color: var(--bg-subtle);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 8px 24px rgba(15, 33, 55, 0.12);
+  color: var(--ink-primary);
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm 12mm;
+  }
+
+  html,
+  body {
+    background-color: #FFFFFF !important;
+    color: #0F2137 !important;
+    font-size: 13px !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    border: 1px solid #0F2137 !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

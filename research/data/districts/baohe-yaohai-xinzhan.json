@@ -1,0 +1,2644 @@
+{
+  "regionGroup": "包河区、滨湖新区、瑶海区、新站区",
+  "generatedAt": "2026-12-10",
+  "summary": {
+    "total": 77,
+    "byCategory": {
+      "专科医院": 22,
+      "综合医院": 14,
+      "中医医院": 4,
+      "社区卫生服务中心": 30,
+      "社区卫生服务站": 2,
+      "乡镇卫生院": 3,
+      "妇幼保健院": 2
+    },
+    "byOwnership": {
+      "public_gov": 38,
+      "state_enterprise": 6,
+      "private_nonprofit_minfei": 11,
+      "private_forprofit": 16,
+      "public_hospital_managed": 5,
+      "needs_verification": 1
+    }
+  },
+  "institutions": [
+    {
+      "id": "bh-ahch-wangjiang",
+      "name": "安徽省儿童医院（望江路院区）",
+      "aliases": [
+        "复旦大学附属儿科医院安徽医院望江路院区",
+        "安徽省儿童医院本院"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/望江东路片区",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等儿童专科医院（国家儿童区域医疗中心，政府办省级公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”要求；特需门诊/VIP病房通常除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区望江东路39号",
+      "phone": "0551-62237114 / 0551-62237028",
+      "canDo": [
+        "24小时儿童急诊、儿童重症监护（PICU）与新生儿重症监护（NICU）",
+        "儿童ECMO、CRRT、机械通气等极危重症生命支持",
+        "儿童疑难重症、小儿内外科、遗传代谢与罕见病多学科救治"
+      ],
+      "cannotDo": [
+        "不接诊成人急危重症（胸痛、脑卒中、成人严重创伤请勿前往）",
+        "无成人ICU及成人24小时急诊",
+        "注意东侧望江东路416号为民营合肥长庚医院，急诊勿走错"
+      ],
+      "sources": [
+        {
+          "label": "国家卫健委医疗机构公开信息",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "安徽省儿童医院公开救治与院区信息",
+          "url": "https://www.ahch.org.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-ustc-infection",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）感染病院",
+      "aliases": [
+        "合肥市传染病医院",
+        "安徽省立医院感染病院"
+      ],
+      "district": "包河区",
+      "subdistrict": "望湖街道/繁华大道与宿松路片区",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委与中科大共建省属公立三级甲等医院直属感染病专科院区（省级公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商保“二级及以上公立医院普通部”条件，但传染病住院及特定免责条款需核对保单。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区繁华大道118号（住院部）/ 宿松路218号（门诊部）",
+      "phone": "0551-63362709",
+      "canDo": [
+        "法定传染病、重症肝炎、肝衰竭、复杂感染与发热待查专科救治",
+        "人工肝支持、结核及疑难感染性疾病的专业隔离诊疗与住院"
+      ],
+      "cannotDo": [
+        "非综合外伤、急性胸痛（心梗）或脑卒中急救医院",
+        "不承担常规骨科、产科或综合急诊手术，普通突发危重症请去总院或综合性三甲"
+      ],
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "合肥市卫健委公开医疗机构信息",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-hfsy-wangjiang",
+      "name": "合肥市第三人民医院（望江路院区）",
+      "aliases": [
+        "合肥市三院老院区",
+        "安徽医科大学合肥第三临床学院"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/望江东路片区",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院（市属公益二类事业单位），包河区城市医疗集团牵头单位。",
+      "commercialInsuranceNote": "符合绝大多数商业保险“二级及以上公立医院普通部”要求；特需服务除外。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市包河区望江东路204号",
+      "phone": "0551-63668861",
+      "canDo": [
+        "24小时成人急诊、胸痛/卒中急救绿色通道与常见急症溶栓/抢救",
+        "内外科住院、常规骨科/普外科手术、职业病专科及职业健康体检",
+        "包河区紧密型城市医疗集团向上转诊核心承接院区之一"
+      ],
+      "cannotDo": [
+        "极危重ECMO支持与超复杂多脏器移植建议优先对接上海路新区或中科大附一院总院/安医大一附院",
+        "无独立大规模儿童PICU，儿童极危重症直奔紧邻的安徽省儿童医院（望江东路39号）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-hfsy-shanghai",
+      "name": "合肥市第三人民医院（上海路院区）",
+      "aliases": [
+        "合肥市三院新区",
+        "合肥市第三人民医院新院区"
+      ],
+      "district": "包河区",
+      "subdistrict": "淝河镇",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等综合医院新总院区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商业保险“二级及以上公立医院普通部”要求；特需病房除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区淝河镇鱼梁路2号（龙川路与上海路交汇处）",
+      "phone": "0551-63668861",
+      "canDo": [
+        "24小时综合急诊、胸痛中心、卒中中心、创伤中心综合抢救与重症监护（ICU）",
+        "大型现代化住院部、多学科微创与急诊手术、核医学与影像检查",
+        "承接淝河、骆岗、大圩等包河东部/南部急诊与住院转诊"
+      ],
+      "cannotDo": [
+        "儿童及新生儿极危重需ECMO/PICU救治时仍优先转往安徽省儿童医院",
+        "高危特重传染病需转诊中科大附一院感染病院"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-guoyao-zhongtie",
+      "name": "国药中铁中心医院",
+      "aliases": [
+        "中铁四局集团中心医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "芜湖路街道/望江东路片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "二级甲等综合医院。由中国医药集团（国药集团）旗下国药医疗/国药中铁（安徽）医疗健康产业有限公司举办，属央企办非营利性医疗机构（非政府卫健委直接举办）。",
+      "commercialInsuranceNote": "通常满足“二级及以上医保定点/非营利性医院”条款，但部分商保严格限定“地方政府/卫健委举办的公立医院”时可能核查举办主体性质，投保理赔前建议确认对“央企办非营利医院”的认定口径。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市包河区望江东路96号",
+      "phone": "0551-82574457",
+      "canDo": [
+        "二级甲等综合内科、外科、骨科、精神卫生/心理特色专科门诊与住院",
+        "省/市医保定点报销、企事业健康体检与常规急诊初筛处理",
+        "院内合署/依托举办包河区望江中路社区卫生服务中心承担社区公卫"
+      ],
+      "cannotDo": [
+        "非三甲重症急救中心，无ECMO及大规模高级别ICU综合救治能力",
+        "突发心梗PCI急诊介入、急性脑卒中取栓及严重多发伤建议直奔相邻市三院或省立医院"
+      ],
+      "sources": [
+        {
+          "label": "国药中铁中心医院官网",
+          "url": "https://www.gyztzxyy.com"
+        },
+        {
+          "label": "企查查/天眼查公开法人登记信息",
+          "url": "https://www.tianyancha.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-zkgj-hospital",
+      "name": "安徽中科庚玖医院",
+      "aliases": [
+        "中科庚玖医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "骆岗街道/花园大道片区",
+      "category": "综合医院",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "安徽省卫健委审批的民营省属三级综合性医院（非营利性社会办医，医院公开声明公益导向与免挂号费机制，合肥市医保定点A级单位）。",
+      "commercialInsuranceNote": "【商保高风险提示】虽为三级非营利性医保定点医院且设高端医疗服务，但属“民营/社会办”而非“公立医院”；常规百万医疗险（限定二级及以上公立医院普通部）通常不予赔付，仅特定高端医疗险或保单特约合作清单内可用。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市包河区花园大道999号（徽州大道与花园大道交口）",
+      "phone": "19810950120 / 400-800-7580",
+      "canDo": [
+        "省市医保定点综合门诊与住院、24小时急诊科、ICU与多学科手术",
+        "核医学（PET/CT）、高端影像、肿瘤筛查、妇产儿中心与健康体检"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保大概率拒赔（除非合同明确列入合作医院名单）",
+        "高危极重创伤或需省内顶级ECMO多学科联合救治时仍建议由120对接省立/安医大一附院/市一院滨湖院区"
+      ],
+      "sources": [
+        {
+          "label": "安徽中科庚玖医院官网",
+          "url": "https://www.zkgjyy.com"
+        },
+        {
+          "label": "凤凰网安徽报道",
+          "url": "https://www.ifeng.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-changgeng",
+      "name": "合肥长庚医院",
+      "aliases": [
+        "合肥长庚医院有限公司"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/望江东路片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会资本投资举办的营利性二级综合性民营医院（合肥长庚医院投资有限公司运营），省市医保定点。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营营利性医院，绝大多数商业医疗险、重疾住院津贴与门急诊险明确除外不赔。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市包河区望江东路416号",
+      "phone": "0551-63420120",
+      "canDo": [
+        "常见内外科、妇产科、眼科、耳鼻喉、碎石及常规住院与医保定点诊疗",
+        "夜间基础急诊接诊与常见病输液观察"
+      ],
+      "cannotDo": [
+        "非公立营利性医院，商保通常无法理赔",
+        "紧邻安徽省儿童医院（望江东路39号），容易与“省儿童医院”或“台湾长庚”混淆，无儿童PICU/ECMO或大型三甲综合救治能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥长庚医院官网",
+          "url": "https://www.hfcgyy120.com"
+        },
+        {
+          "label": "合肥市医保定点医院公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-youhao",
+      "name": "合肥友好医院",
+      "aliases": [
+        "合肥市友好医院",
+        "合肥友好医院有限公司"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/徽州大道片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "二级民营综合医院（早期曾以非营利性名义建院，近年工商及平台主体已向“合肥友好医院有限公司”营利性公司化方向变更），医保定点（按二级丙等标准管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营医院（且存在公司化营利主体变更），不符合“二级及以上公立医院”条款，商保通常不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区徽州大道693号",
+      "phone": "",
+      "canDo": [
+        "常见内科、外科、妇科及部分慢性病基础门诊与住院医保定点服务"
+      ],
+      "cannotDo": [
+        "非公立医院，绝大多数商保不赔",
+        "无胸痛/卒中中心、无ICU与危重症抢救能力，急危重症勿前往"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "中国非公立医疗机构协会参考名录",
+          "url": "https://www.cnmia.org"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-jianan-tcm",
+      "name": "安徽中医药临床研究中心附属医院",
+      "aliases": [
+        "合肥建安中医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "淝河镇",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民营非营利性二级中医（综合）医院，同时设有预防接种门诊。",
+      "commercialInsuranceNote": "【商保高风险】虽为非营利性医院，但属于社会办民营机构，非政府办公立医院，常规商保住院/门诊险通常拒赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区淝河镇北京路3508号（北京路与祁门路交口东北角）",
+      "phone": "0551-68139058 / 0551-68139007",
+      "canDo": [
+        "中医内科、针灸推拿康复、精神心理等中医特色专科诊疗与住院",
+        "设有预防接种门诊服务周边居民"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商业医疗险大概率不予报销",
+        "非急诊急救医院，无胸痛、卒中、创伤及危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "医学招聘/机构公开信息",
+          "url": "https://www.yixuezp.com"
+        },
+        {
+          "label": "本地医疗接种咨询公示汇编",
+          "url": "https://www.medcmz.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-renai-tcm",
+      "name": "合肥仁爱中医医院",
+      "aliases": [
+        "合肥仁爱中医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "常青街道/宿松路片区",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办民营二级中医专科/综合医院（具体营利/非营利执业登记建议以合肥市卫健委最新公示为准）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营专科中医医院，常规商业医疗险通常不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区宿松路98号",
+      "phone": "0551-62991811",
+      "canDo": [
+        "中医调理、康复理疗及儿童发育行为（多动、抽动等）特色专科门诊"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "不具备急诊抢救、ICU及综合外科手术能力，切勿用于急性疾病急救"
+      ],
+      "sources": [
+        {
+          "label": "丁香园医院库信息",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "合肥仁爱中医医院公开页面",
+          "url": "https://www.hy99.org"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-dongnan-eye",
+      "name": "合肥东南眼科医院",
+      "aliases": [],
+      "district": "包河区",
+      "subdistrict": "包公街道/徽州大道片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营二级眼科专科医院（医保定点按二级丙等标准管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营眼科专科医院，常规百万医疗及门急诊险通常不赔（且近视屈光手术等本身属商保免责项目）。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区徽州大道666号",
+      "phone": "0551-63627188",
+      "canDo": [
+        "白内障、青光眼、眼底病、屈光近视矫正、医学验光配镜与常规眼外伤处理",
+        "合肥市医保定点眼科住院及门诊诊疗"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保不赔",
+        "非综合医院，无全科急诊、脑外伤或复杂颌面颅底创伤抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥东南眼科医院官网",
+          "url": "https://www.chinasee.com.cn"
+        },
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-aier-baohe",
+      "name": "合肥爱尔眼科医院（包河院区）",
+      "aliases": [
+        "爱尔眼科包河院区"
+      ],
+      "district": "包河区",
+      "subdistrict": "常青街道/宿松路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "爱尔眼科医院集团股份有限公司（上市民营连锁）下属营利性眼科专科医疗机构（院区按集团总院/分院协同执业）。",
+      "commercialInsuranceNote": "【商保拒赔高发】营利性民营连锁眼科医院，常规商业医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区宿松路1899号（宿松路与龙图路交口）",
+      "phone": "",
+      "canDo": [
+        "屈光手术、医学验光配镜、白内障、干眼及常见眼病门诊诊疗"
+      ],
+      "cannotDo": [
+        "营利性民营医院，商保常规不赔",
+        "不具备综合急诊抢救及严重复合眼眶颅脑外伤手术能力"
+      ],
+      "sources": [
+        {
+          "label": "安徽爱尔眼科官网",
+          "url": "https://www.aier-ah.com"
+        },
+        {
+          "label": "公开上市公司资料",
+          "url": "https://www.sina.com.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-yangguang-gi",
+      "name": "合肥阳光消化病医院",
+      "aliases": [],
+      "district": "包河区",
+      "subdistrict": "常青街道/东流路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营二级消化病专科医院（合肥市医保定点二级丙等专科医院）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营专科医院，常规商业医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区东流路34-1号（外经大厦西200米）",
+      "phone": "0551-63653558",
+      "canDo": [
+        "常规胃肠镜检查、幽门螺杆菌诊治与消化道常见病门诊及住院"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "急性消化道大出血休克、急性腹痛（疑似穿孔/梗阻/胰腺炎重症）请直奔三甲综合急诊，切勿在专科医院延误"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "寻医问药/机构公开信息",
+          "url": "https://www.wcask.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-ruijin-proct",
+      "name": "合肥瑞金肛肠医院",
+      "aliases": [
+        "原址关联：合肥丽人女子医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/屯溪路片区",
+      "category": "专科医院",
+      "level": "未定级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营肛肠专科医院（合肥市医保定点专科医院；该地址屯溪路349号历史上亦曾与合肥丽人女子医院关联使用）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营专科医院，常规商业医疗险通常不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区南一环屯溪路349号（省人大向东200米）",
+      "phone": "400-160-6008",
+      "canDo": [
+        "痔疮、肛瘘、肛裂等常见肛肠疾病门诊与择期手术"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "不具备综合急诊、危重出血休克及多脏器抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "机构公开信息汇总",
+          "url": "https://www.thinkdid.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-jiaguan-dental",
+      "name": "合肥佳冠口腔医院（包河院）",
+      "aliases": [],
+      "district": "包河区",
+      "subdistrict": "望湖街道/包河万达-黟县路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营连锁二级口腔专科医院包河分院，医保定点（仅限医保目录内基础牙科治疗，种植正畸自费）。",
+      "commercialInsuranceNote": "【商保拒赔】民营营利性口腔医院，常规综合医疗险不赔且牙科美容修复通常属免责范围。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区黟县路666号文鼎商务中心3幢",
+      "phone": "400-168-5008 / 400-9607-968",
+      "canDo": [
+        "口腔种植、正畸、牙齿修复、牙周治疗与儿童齿科"
+      ],
+      "cannotDo": [
+        "非公立医院，商保不赔",
+        "无颌面大创伤抢救、全身麻醉重症监护及综合急救能力"
+      ],
+      "sources": [
+        {
+          "label": "口腔机构公开信息",
+          "url": "https://www.waasee.com"
+        },
+        {
+          "label": "可乐特口腔医疗库",
+          "url": "https://www.kelete.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-yijiayi-beauty",
+      "name": "合肥壹加壹美容医院（包河总院）",
+      "aliases": [],
+      "district": "包河区",
+      "subdistrict": "包公街道/马鞍山路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营连锁医疗美容专科医院（营利性公司主体），不属基本医保常见病主力定点。",
+      "commercialInsuranceNote": "【商保完全拒赔】营利性民营美容整形医院，所有常规商业医疗险均明确除外美容整形类支出。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区马鞍山路与九华山路交叉口世纪阳光大厦",
+      "phone": "",
+      "canDo": [
+        "美容外科、微创注射、皮肤美容及口腔美容等消费医疗项目"
+      ],
+      "cannotDo": [
+        "非疾病急救机构，医保基本不覆盖且商保明确拒赔",
+        "严禁用于任何急症、外伤急救"
+      ],
+      "sources": [
+        {
+          "label": "合肥壹加壹美容医院官网",
+          "url": "https://www.hfyjy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-jiulong",
+      "name": "合肥九龙医院",
+      "aliases": [
+        "合肥九龙泌尿专科医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "芜湖路街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营营利性二级专科医院（主要开展泌尿男科、妇科等专科诊疗）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营营利性专科医院，常规商业医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区芜湖路100号",
+      "phone": "",
+      "canDo": [
+        "泌尿生殖系统常见病、男科/妇科专科门诊诊疗"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "无综合急诊急救与ICU能力；如遇急性泌尿系大出血、睾丸扭转、高热脓毒症请直奔公立三甲急诊"
+      ],
+      "sources": [
+        {
+          "label": "公开医疗导航信息",
+          "url": "https://www.ruli.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-tianyou-vitiligo",
+      "name": "合肥天佑白癜风医院",
+      "aliases": [
+        "合肥北大白癜风医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道/马鞍山路片区",
+      "category": "专科医院",
+      "level": "未定级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营皮肤病专科医疗机构（按一级/未定级专科管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营皮肤专科机构，常规商保不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区马鞍山路与南一环交叉口南150米（合工大东门对面）",
+      "phone": "0551-65653120",
+      "canDo": [
+        "白癜风及色素性皮肤病专科门诊诊疗与光疗"
+      ],
+      "cannotDo": [
+        "非公立综合医院，商保不赔",
+        "无急诊、抢救及住院重症监护能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥天佑白癜风医院公开信息",
+          "url": "https://www.hf120yy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-hfut-hospital",
+      "name": "合肥工业大学校医院（屯溪路校区）",
+      "aliases": [
+        "合工大校医院"
+      ],
+      "district": "包河区",
+      "subdistrict": "芜湖路街道/屯溪路片区",
+      "category": "综合医院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "教育部直属高校合肥工业大学内设非营利性公立校医院（主要服务在校师生及家属医保转诊）。",
+      "commercialInsuranceNote": "属一级/基层校内医疗机构，多数要求“二级及以上公立医院”的商业百万医疗险与重疾险不予覆盖（特定校方团体学平险除外）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区屯溪路193号（合肥工业大学屯溪路校区内）",
+      "phone": "0551-62901120 / 0551-62901316",
+      "canDo": [
+        "在校师生常见病门诊、校园急诊初筛、大学生医保转诊审批与预防保健"
+      ],
+      "cannotDo": [
+        "主要面向本校师生及特定校园医疗服务，非全面对外大型医院",
+        "无ICU、无胸痛/卒中急救中心，突发危重症直接拨打120转安医大一附院或市三院"
+      ],
+      "sources": [
+        {
+          "label": "合肥工业大学校医院官网",
+          "url": "https://www.hfut.edu.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-baogong",
+      "name": "合肥市包河区包公街道社区卫生服务中心",
+      "aliases": [
+        "包公街道社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "包公街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫生健康委员会直属纯公立社区中心，获国家“优质服务基层行”推荐标准）。",
+      "commercialInsuranceNote": "虽属纯公立单位，但法定等级为一级/基层社区机构，绝大多数商业百万医疗险/住院险（要求二级及以上公立医院普通部）仍不赔付（仅少数明确含“一级公立医院”的门急诊小额险可能涵盖，需查合同）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区宁国路124号",
+      "phone": "0551-62869523",
+      "canDo": [
+        "居民健康档案、慢病（高血压/糖尿病）开药随访与家庭医生签约",
+        "儿童及成人规范化预防接种门诊、免费老年人年度体检、中医馆基础理疗",
+        "轻症常见病门诊及通过紧密型城市医疗集团向市三院等上级医院双向转诊"
+      ],
+      "cannotDo": [
+        "无急诊抢救室、无ICU/PICU、无24小时外科/儿科急诊手术",
+        "突发胸痛、卒中、严重外伤及儿童高热惊厥休克严禁在此停留"
+      ],
+      "sources": [
+        {
+          "label": "国家卫健委优质服务基层行公示",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "合肥本地宝社区卫生服务中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-wuhulu",
+      "name": "合肥市包河区芜湖路街道社区卫生服务中心",
+      "aliases": [
+        "芜湖路街道社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "芜湖路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "【重要核实】虽承担芜湖路街道属地公卫任务并纳入合肥市第三人民医院包河区紧密型城市医疗集团协同管理，但根据通用技术环球医疗（umcare.cn）及港交所公开年报/关联方披露，本中心属中国通用技术集团环球医疗（安徽环康/十七冶医院体系）一体化管理成员单位（央企医疗网络集成，非区卫健委纯直属事业单位，亦非纯私人承包）。",
+      "commercialInsuranceNote": "属一级基层机构且涉及央企集团一体化管理，多数商业百万医疗险（二级及以上地方公立医院普通部）不予理赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区芜湖路329号",
+      "phone": "0551-62861457 / 0551-62860461",
+      "canDo": [
+        "基本医疗常见病门诊、慢病管理、预防接种及老年人健康体检",
+        "纳入合肥市三院紧密型城市医疗集团转诊衔接"
+      ],
+      "cannotDo": [
+        "无危重症抢救、ICU及24小时综合急诊手术能力",
+        "突发胸痛、卒中、高热惊厥等急救请直奔市三院或省立医院"
+      ],
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网成员单位",
+          "url": "https://www.umcare.cn"
+        },
+        {
+          "label": "港交所公开关联方披露",
+          "url": "https://www.hkexnews.hk"
+        },
+        {
+          "label": "合肥市第三人民医院城市医疗集团名单",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-wangjiangzhong",
+      "name": "合肥市包河区望江中路社区卫生服务中心",
+      "aliases": [
+        "包河区望中社区卫生服务中心",
+        "望中社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "芜湖路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "【包河区历史企业办医例外核实】由原中铁四局集团中心医院（现更名“国药中铁中心医院”，隶属央企国药集团旗下国药中铁安徽医疗健康产业有限公司）举办/合署运行，属央企国资办非营利性基层医疗机构（并非“私人承包”或纯民营，但亦非区卫健委直属公益一类事业单位）。",
+      "commercialInsuranceNote": "属一级基层中心且举办主体为央企国药集团旗下企业医院，常规“二级及以上地方公立医院普通部”商保条款不覆盖本中心门诊（如需报销二级住院请核查依托主体国药中铁中心医院的商保认定口径）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区芜湖路街道望江东路96号（国药中铁中心医院内）",
+      "phone": "0551-82576357",
+      "canDo": [
+        "承担望中片区基本医疗、儿童及成人预防接种、慢病随访与建档",
+        "依托同院区国药中铁中心医院（二甲）提供基础检验与影像辅助支持"
+      ],
+      "cannotDo": [
+        "中心自身属基层一级公卫单元，不具备三甲胸痛/卒中/儿童PICU急救能力",
+        "极危重症勿在社区窗口停留，须及时转上级三甲（相邻安徽省儿童医院/合肥市三院）"
+      ],
+      "sources": [
+        {
+          "label": "国药中铁中心医院官网",
+          "url": "https://www.gyztzxyy.com"
+        },
+        {
+          "label": "合肥市第三人民医院医联体协作信息",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "本地宝包河区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-changqing",
+      "name": "合肥市包河区常青街道社区卫生服务中心",
+      "aliases": [
+        "常青街道社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "常青街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立一级甲等社区卫生服务中心）。",
+      "commercialInsuranceNote": "纯公立但属一级基层机构，常规百万医疗险及“二级及以上公立医院”门诊/住院险通常不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区龙图路中段",
+      "phone": "0551-63526925",
+      "canDo": [
+        "全科医疗、慢病管理、居民健康档案、免疫规划接种及中医适宜技术",
+        "与区属/市属紧密型城市医疗集团对接转诊"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救室、无24小时外科/儿科急诊手术",
+        "急危重症严禁在此硬扛"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院医疗集团成员信息",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "药智网/公开医疗机构数据",
+          "url": "https://www.yaozh.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-wanghu",
+      "name": "合肥市包河区望湖街道社区卫生服务中心",
+      "aliases": [
+        "望湖街道社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "望湖街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立社区卫生服务中心）。",
+      "commercialInsuranceNote": "纯公立但属一级基层机构，多数要求二级及以上公立医院的商保不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区青年路115号（近望江东路与合巢路交口西南侧）",
+      "phone": "",
+      "canDo": [
+        "全科常见病诊疗、慢病配药、预防接种、老年人体检与家医签约",
+        "辖区统筹五里庙社区卫生服务站等下设网点"
+      ],
+      "cannotDo": [
+        "无急危重症抢救室与ICU，夜间无综合急诊手术能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院医疗集团成员信息",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "本地宝望湖街道接种/中心信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chs-wulimiao",
+      "name": "合肥市包河区望湖街道五里庙社区卫生服务站",
+      "aliases": [
+        "五里庙社区卫生服务站"
+      ],
+      "district": "包河区",
+      "subdistrict": "望湖街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "包河区望湖街道社区卫生服务中心下辖标准化社区卫生服务站（政府办公立基层网点，“1+13+N”中的N站点）。",
+      "commercialInsuranceNote": "基层服务站，常规商业医疗险均不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区望湖街道巢湖南路52号",
+      "phone": "",
+      "canDo": [
+        "片区居民慢病配药随访、健康建档、基础护理与健康宣教"
+      ],
+      "cannotDo": [
+        "仅为基础诊察站点，无住院、无急诊抢救、无影像/血库能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝望湖街道站点信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-chc-tongan",
+      "name": "合肥市包河区同安街道社区卫生服务中心",
+      "aliases": [
+        "同安街道社区卫生服务中心",
+        "合肥市第三人民医院城市医疗集团同安分院"
+      ],
+      "district": "包河区",
+      "subdistrict": "同安街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立社区中心，同时挂牌合肥市第三人民医院城市医疗集团同安分院）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，大多数“二级及以上公立医院”商保合同不予理赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区青年路58号",
+      "phone": "0551-63440468 / 0551-63416650",
+      "canDo": [
+        "全科医疗、慢病管理、预防接种及中医康复",
+        "作为市三院城市医疗集团分院享有专家下沉坐诊与便捷向上转诊通道"
+      ],
+      "cannotDo": [
+        "虽挂牌“市三院城市医疗集团同安分院”，但本体仍为一级社区中心，无ICU及24小时大型急救能力，理赔按一级基层机构认定"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网分院公告",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "安徽省公共资源交易集团招标公告",
+          "url": "https://www.ahggzyjt.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-luogang",
+      "name": "合肥市包河区骆岗街道社区卫生服务中心",
+      "aliases": [
+        "骆岗街道社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "骆岗街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立基层医疗机构）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区北京路与哈尔滨路交口向东200米（包河苑小区北大门附近）",
+      "phone": "0551-63366986",
+      "canDo": [
+        "全科诊疗、儿童与成人预防接种、慢病管理、老年人免费体检"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救及24小时综合外科急诊能力"
+      ],
+      "sources": [
+        {
+          "label": "包河区基层体系报道（人民网）",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "本地宝包河区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-feihe",
+      "name": "合肥市包河区淝河镇社区卫生服务中心",
+      "aliases": [
+        "淝河镇卫生院",
+        "淝河镇社区卫生服务中心"
+      ],
+      "district": "包河区",
+      "subdistrict": "淝河镇",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立基层机构）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区北京路与龙川路交口向西200米（龙川路北100米）",
+      "phone": "0551-64843376",
+      "canDo": [
+        "常见病诊疗、慢病配药、免疫规划接种与健康建档体检",
+        "毗邻合肥市第三人民医院上海路院区，重急症可快速转运"
+      ],
+      "cannotDo": [
+        "无危重症抢救、ICU及大型手术能力"
+      ],
+      "sources": [
+        {
+          "label": "包河区“1+13+N”体系报道（人民网）",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "本地宝包河区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-chc-dawei",
+      "name": "合肥市包河区大圩镇中心卫生院",
+      "aliases": [
+        "大圩镇社区卫生服务中心",
+        "大圩镇卫生院"
+      ],
+      "district": "包河区",
+      "subdistrict": "大圩镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立乡镇中心卫生院，纳入包河“1+13+N”街镇支干）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区大圩镇金葡萄家园A区东大门（泰山路与太原路交口北侧100米 / 南淝河路8号）",
+      "phone": "0551-64855127 / 0551-64855160",
+      "canDo": [
+        "乡镇基本医疗、慢病管理、计划免疫接种、妇幼保健与老年人健康体检"
+      ],
+      "cannotDo": [
+        "无危重症抢救、ICU及大型急诊手术能力"
+      ],
+      "sources": [
+        {
+          "label": "包河区“1+13+N”体系报道（人民网）",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "本地宝包河区卫生院信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-hfsy-binhu",
+      "name": "合肥市第一人民医院（滨湖院区）",
+      "aliases": [
+        "合肥市滨湖医院",
+        "合肥滨湖医院"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "方兴社区/烟墩街道交界",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院滨湖核心院区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求（注意国际医疗部/特需病房通常除外）。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区（滨湖新区）长沙路3200号",
+      "phone": "0551-65758120 / 0551-62183114",
+      "canDo": [
+        "滨湖新区及包河南部最高等级24小时综合急诊与危重症救治中心",
+        "胸痛中心、卒中中心、创伤中心、成人ICU、NICU及ECMO支持能力",
+        "全学科大型手术、血液透析、产科及眼视光等综合诊疗"
+      ],
+      "cannotDo": [
+        "儿童极危重需PICU或儿童ECMO支持时，优先由120转往安徽省儿童医院（望江路/深圳路总院）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院官网",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开名录",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-hffy-binhu",
+      "name": "安徽省妇女儿童医学中心（南区）",
+      "aliases": [
+        "合肥市妇幼保健院滨湖院区",
+        "安徽省妇女儿童医学中心滨湖院区"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "云谷路与江城路片区",
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院（安徽省妇女儿童医学中心直属南区，公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；产科VIP/特需套间除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区滨湖科学城云谷路与江城路交口西北角",
+      "phone": "0551-69118000",
+      "canDo": [
+        "24小时高危孕产妇急诊、产科分娩、新生儿救治（NICU）与妇科急症",
+        "儿童门急诊初筛与妇幼健康全周期保健"
+      ],
+      "cannotDo": [
+        "不接诊成人男性或非妇产科综合急危重症（成人心梗/脑卒中/骨科外伤请去市一院滨湖院区）",
+        "儿童极危重需ECMO支持时转诊安徽省儿童医院"
+      ],
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-hfkouqiang-binhu",
+      "name": "合肥市口腔医院（滨湖院区）",
+      "aliases": [
+        "合肥市口腔医院总院",
+        "安徽医科大学合肥口腔临床学院"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "万年埠/烟墩片区",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级口腔专科医院新总院（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "属三级公立专科医院，可按公立专科条款执行；但绝大多数综合商业医疗险对常规牙科（非意外引起的拔牙/补牙/种植/正畸）均列为免责。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区（滨湖新区）洞庭湖路与玉龙路交口",
+      "phone": "0551-62633117",
+      "canDo": [
+        "牙体牙髓、口腔颌面外科、种植、正畸、儿童口腔及口腔急症处置"
+      ],
+      "cannotDo": [
+        "仅限口腔颌面专科诊疗，不具备心肺脑等综合内科急症抢救及ICU能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥市卫健委市属医院公开名录",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-chc-yicheng",
+      "name": "合肥市包河区义城街道社区卫生服务中心",
+      "aliases": [
+        "义城街道社区卫生服务中心"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "义城街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立社区卫生服务中心）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区（滨湖新区）迎淮路168号（历史资料曾载姥山路78号）",
+      "phone": "0551-62872316 / 0551-66185175",
+      "canDo": [
+        "全科医疗、儿童与成人预防接种、慢病随访配药与老年人免费体检"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救室、无24小时外科/儿科急诊手术"
+      ],
+      "sources": [
+        {
+          "label": "包河区“1+13+N”体系报道（人民网）",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "本地宝义城街道社区中心信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-chc-yandun",
+      "name": "合肥市包河区烟墩街道社区卫生服务中心",
+      "aliases": [
+        "烟墩街道社区卫生服务中心"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "烟墩街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立基层医疗机构，辖区设滨湖家园、滨湖欣园等预防接种分点）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区（滨湖新区）烟墩街道贵州路与杭州路交口北100米",
+      "phone": "0551-63899756 / 0551-63899717",
+      "canDo": [
+        "全科常见病门诊、慢病管理、计划免疫与狂犬疫苗接种、老年人体检"
+      ],
+      "cannotDo": [
+        "无ICU及24小时急危重症抢救能力；请勿与天山路长沙路交口的“滨湖世纪社区卫生服务中心”混淆地址"
+      ],
+      "sources": [
+        {
+          "label": "本地宝滨湖社区卫生中心及接种点信息",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "包河区“1+13+N”体系报道（人民网）",
+          "url": "https://www.people.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-chc-wannianbu",
+      "name": "合肥市包河区万年埠街道社区卫生服务中心",
+      "aliases": [
+        "万年埠街道社区卫生服务中心"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "万年埠街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益一类事业单位（包河区卫健委直属纯公立社区卫生服务中心）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区（滨湖新区）庐州大道与贵阳路交叉口未来塔B座5楼（早期曾址韶山路与金沙江路交叉口西南角）",
+      "phone": "0551-63636976 / 0551-65528605",
+      "canDo": [
+        "全科医疗、中医康复、慢病配药随访、预防接种与健康档案服务"
+      ],
+      "cannotDo": [
+        "设于写字楼/配套楼层，无急诊抢救室、无ICU、无夜间急诊手术"
+      ],
+      "sources": [
+        {
+          "label": "新华网万年埠社区中心公开信息",
+          "url": "https://www.news.cn"
+        },
+        {
+          "label": "本地宝包河区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-chc-binhushiji",
+      "name": "合肥市包河区滨湖世纪社区卫生服务中心",
+      "aliases": [
+        "滨湖世纪社区卫生服务中心"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "滨湖世纪社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性医疗卫生事业单位（包河区卫健委直属纯公立基层医疗机构）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区（滨湖新区）天山路与长沙路交口（滨湖行政服务中心C栋）",
+      "phone": "0551-62939626 / 0551-62939612",
+      "canDo": [
+        "人口密集社区全科诊疗、慢病随访、狂犬疫苗及儿童预防接种、老年体检"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救室与住院手术能力，突发急症紧邻合肥市一院滨湖院区可直达"
+      ],
+      "sources": [
+        {
+          "label": "新华网滨湖世纪社区中心信息",
+          "url": "https://www.news.cn"
+        },
+        {
+          "label": "本地宝滨湖接种与中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-chc-fangxing",
+      "name": "合肥市包河区方兴社区卫生服务中心",
+      "aliases": [
+        "方兴社区卫生服务中心"
+      ],
+      "district": "滨湖新区",
+      "subdistrict": "方兴社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公立基层医疗卫生机构（公益二类事业单位，包河区卫健委主管，业务上紧密依托合肥市一院滨湖院区医疗集团协同）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市包河区（滨湖新区）华山路799号A楼（紫云路与华山路交口向北200米）",
+      "phone": "0551-62921659 / 0551-62921683",
+      "canDo": [
+        "全国优质服务基层示范型社区中心服务：全科、口腔保健、慢病管理、预防接种、妇幼保健与家医签约",
+        "紧密对接合肥市一院滨湖院区向上转诊"
+      ],
+      "cannotDo": [
+        "无ICU、无危重症抢救室与24小时综合急诊手术能力"
+      ],
+      "sources": [
+        {
+          "label": "中国社区卫生协会/新华社公开报道",
+          "url": "https://www.news.cn"
+        },
+        {
+          "label": "合肥市第一人民医院医疗集团信息",
+          "url": "https://www.hfyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hfey-heping",
+      "name": "合肥市第二人民医院（和平路院区）",
+      "aliases": [
+        "安徽医科大学附属合肥医院本部",
+        "合肥市二院和平路院区"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "和平路街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院本部（市属公益二类事业单位），瑶海区“1+X”紧密型城市医疗集团牵头单位。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区和平路246号",
+      "phone": "0551-62203666 / 0551-62203120",
+      "canDo": [
+        "24小时综合急诊、胸痛中心、卒中中心、创伤中心、成人ICU与NICU",
+        "东区核心三甲综合外科、介入导管室、血透及各学科重症住院",
+        "瑶海区紧密型城市医疗集团总牵头院区"
+      ],
+      "cannotDo": [
+        "儿童极危重需PICU或儿童ECMO支持时，优先转诊安徽省儿童医院或中科大附一院总院"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第二人民医院官网",
+          "url": "https://www.hfey.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hfey-guangde",
+      "name": "合肥市第二人民医院（广德路院区）",
+      "aliases": [
+        "合肥市二院新区",
+        "合肥市第二人民医院东区"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "大兴镇/城东片区",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等综合医院新区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区广德路与乐水路交叉口",
+      "phone": "0551-62203800",
+      "canDo": [
+        "合肥东部大型现代化三甲急诊与重症中心（24小时急诊、ICU、胸痛/卒中急救）",
+        "大规模综合内外科病房、肿瘤及微创外科诊疗"
+      ],
+      "cannotDo": [
+        "极端疑难儿童危重症（需儿童ECMO）需转诊安徽省儿童医院"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第二人民医院官网",
+          "url": "https://www.hfey.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hffy-east",
+      "name": "安徽省妇女儿童医学中心（东区）",
+      "aliases": [
+        "合肥市妇幼保健院东区",
+        "原合肥市第五人民医院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "大兴镇/裕溪路片区",
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院东区（合并原合肥市五院资源，公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；VIP产科套间除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市瑶海区裕溪路中段（红旗建材批发市场斜对面）",
+      "phone": "0551-64498120",
+      "canDo": [
+        "24小时孕产妇急救、高危分娩、NICU及妇产科急症手术",
+        "瑶海及东部区域儿童常见病门急诊与基础综合服务"
+      ],
+      "cannotDo": [
+        "非成人男性胸痛/脑卒中/严重复合创伤急救主力医院（请前往相邻市二院和平路或广德路院区）"
+      ],
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-ahs2y-dangshan",
+      "name": "安徽省第二人民医院（砀山路主院区）",
+      "aliases": [
+        "安徽省二院总院",
+        "安徽医学高等专科学校附属医院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "嘉山路街道（紧邻庐阳与新站交界）",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等综合医院总院（省级公益二类事业单位；地处北二环砀山路1868号，执业登记归属瑶海区嘉山路街道，服务北城及新站/庐阳周边）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区北二环砀山路1868号",
+      "phone": "0551-64270120 / 0551-64270571",
+      "canDo": [
+        "24小时成人急诊、胸痛中心、卒中中心、创伤中心、成人ICU",
+        "省级三甲全学科手术、职业病临床及预防接种门诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（需儿童ECMO/PICU）优先转安徽省儿童医院"
+      ],
+      "sources": [
+        {
+          "label": "安徽省第二人民医院官网",
+          "url": "https://www.ahsph.cn"
+        },
+        {
+          "label": "本地宝医院行政区划信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-jingan-tcm",
+      "name": "安徽静安中西医结合医院",
+      "aliases": [
+        "安徽静安养亲苑/静安医院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "龙岗开发区",
+      "category": "中医医院",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办非营利性三级中西医结合医院（5A级社会组织评估单位，民营性质，省市医保及门诊慢特病定点，按三级丙等标准管理）。",
+      "commercialInsuranceNote": "【商保高风险提示】虽登记为“非营利性三级医院”且为5A级社会组织，但属于社会办民营机构而非公立医院；常规“二级及以上公立医院普通部”商业医疗险极可能拒赔。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市瑶海区龙岗开发区龙岗路101号",
+      "phone": "",
+      "canDo": [
+        "中西医结合内科、老年病、慢性病住院、康复及常规急诊接诊",
+        "省市医保及门诊慢特病定点报销"
+      ],
+      "cannotDo": [
+        "非政府办公立医院，常规商保大概率不赔",
+        "不具备大型三甲胸痛PCI/复杂取栓/ECMO综合救治能力，重急症请直奔市二院广德路院区"
+      ],
+      "sources": [
+        {
+          "label": "静安健康集团官网",
+          "url": "https://www.jinganjk.com"
+        },
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-anhua-rehab",
+      "name": "通用环球合肥康复医院",
+      "aliases": [
+        "合肥安化创伤康复医院",
+        "合肥安化医院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "红光街道/广德路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "由央企中国通用技术集团旗下环球医疗（全资子公司安徽环康医院管理有限公司）公开摘牌接管举办的二级康复/创伤专科医院（原中盐红四方职工医院转制，医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "属央企国资背景医疗机构（非地方卫健委直属公立医院），且属康复专科医院；多数商业医疗险对康复专科住院及“非地方政府公立”机构存在限制或拒赔风险。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区裕溪路与幸福路交口路南（本部）/ 裕溪路与大众路交叉口（大众路院区）/ 广德路与裕溪路交口（康美中心）",
+      "phone": "0551-64528559 / 0551-64533050",
+      "canDo": [
+        "骨创伤康复、神经康复、高压氧与慢性病康复住院（省市医保定点）"
+      ],
+      "cannotDo": [
+        "以康复及慢病诊疗为主，不具备大型三甲急性胸痛、卒中取栓及综合ICU抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网",
+          "url": "https://www.umcare.cn"
+        },
+        {
+          "label": "港交所/上交所上市公司公告",
+          "url": "https://www.hkexnews.hk"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-zhongshan",
+      "name": "合肥中山医院",
+      "aliases": [],
+      "district": "瑶海区",
+      "subdistrict": "长淮街道/三里街片区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会资本举办的非营利性二级综合性民营医院（合肥市卫健委批准设置，医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】虽为非营利性医院，但属民营医院，绝大多数要求“二级及以上公立医院普通部”的商业医疗险不予赔付。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市瑶海区凤阳路8号（全椒路与凤阳路交口）",
+      "phone": "0551-64255308",
+      "canDo": [
+        "常见内外科、微创妇科、不孕不育及耳鼻喉等常规专科门诊与住院",
+        "24小时基础急诊接诊与医保定点报销"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保不赔",
+        "无大型ICU、胸痛中心及卒中取栓中心，急危重症请直奔市二院、省二院或省立医院"
+      ],
+      "sources": [
+        {
+          "label": "合肥中山医院官网",
+          "url": "https://www.hfzsyy.com.cn"
+        },
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-dongnan-ortho",
+      "name": "合肥东南骨科医院",
+      "aliases": [
+        "安徽合肥东南外科医院（庐阳分院）"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "胜利路街道（淮浦街道）",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "非公立/社会办省二级骨科非营利性专科医院（有国企新华医疗等参股合作，医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "【商保高风险】虽为非营利性二级专科医院且有国企参股背景，但仍属非公立社会办医；常规商业医疗险大概率不予报销，意外险骨科住院前务必先核查保单医院清单。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市瑶海区胜利路88号（五洲商城D区9楼，合肥火车站南侧）",
+      "phone": "0551-62335168",
+      "canDo": [
+        "手足显微外科、断指再植、创伤骨科、颈肩腰腿痛脊柱关节诊疗与医保住院"
+      ],
+      "cannotDo": [
+        "非政府办公立医院，常规商保易拒赔",
+        "位于商业楼宇内且以骨外伤为主，无综合内科ICU、胸痛/卒中急救能力"
+      ],
+      "sources": [
+        {
+          "label": "新华医疗公开院区介绍",
+          "url": "https://www.shinva.net"
+        },
+        {
+          "label": "合肥东南骨科医院官网",
+          "url": "https://www.dngky.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-mingren-eye",
+      "name": "合肥名人眼科医院",
+      "aliases": [],
+      "district": "瑶海区",
+      "subdistrict": "嘉山路街道/北一环片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "华厦眼科医院集团旗下非营利性（民办非企业性质）二级甲等眼科专科医院。",
+      "commercialInsuranceNote": "【商保拒赔高发】虽为非营利性二甲专科医院，但属社会办民营连锁，常规百万医疗险通常不赔。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市瑶海区北一环濉溪东路88号（新亚汽车站西侧）",
+      "phone": "0551-64686010",
+      "canDo": [
+        "白内障、青光眼、眼底病、屈光近视矫正、小儿斜弱视与常规眼伤诊疗"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保不赔",
+        "无综合急诊、全麻ICU及颅脑复合外伤救治能力"
+      ],
+      "sources": [
+        {
+          "label": "华厦眼科官网院区信息",
+          "url": "https://www.huaxiaeye.com"
+        },
+        {
+          "label": "本地宝合肥眼科机构名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-danfeng-obgyn",
+      "name": "合肥丹凤朝阳妇产医院",
+      "aliases": [],
+      "district": "瑶海区",
+      "subdistrict": "长淮街道/站西路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营二级妇产专科医院（医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营专科医院，常规商业医疗险不予赔付（正常分娩亦通常不在百万医疗险责任内）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区站西路与临泉路交口西北角（新亚汽车站附近）",
+      "phone": "0551-62623111",
+      "canDo": [
+        "常规产检分娩、妇科常见病门诊与微创手术"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "高危妊娠、重度子痫、胎盘早剥或产后大出血极危重症请直奔安徽省妇女儿童医学中心（东区）或市二院"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-xiandai-obgyn",
+      "name": "合肥现代妇产医院",
+      "aliases": [
+        "合肥现代妇科医院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "明光路街道（淮浦街道）",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营二级妇产专科医院（医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营专科医院，常规商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区明光路与和平路交汇处和平广场西南侧（部分资料注和平路附近）",
+      "phone": "",
+      "canDo": [
+        "妇科炎症、常规人流/微创手术、产检分娩与女性保健门诊"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "高危孕产妇急危重症请直奔马路相邻的市二院和平路院区或省妇幼东区"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "机构公开信息库",
+          "url": "https://www.thinkdid.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-tongxing-rehab",
+      "name": "合肥同行康复医院",
+      "aliases": [],
+      "district": "瑶海区",
+      "subdistrict": "铜陵路街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会办民营二级康复专科医院（医保定点按二级丙等管理）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民营康复专科医院，常规百万医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区铜陵路街道定远路88号",
+      "phone": "0551-64499939",
+      "canDo": [
+        "脑卒中后遗症、骨关节术后康复理疗与长期住院康复护理"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "无急性胸痛、卒中溶栓/取栓及综合急诊抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝合肥医保定点医院名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-huaxia-vitiligo",
+      "name": "合肥华夏白癜风医院",
+      "aliases": [],
+      "district": "瑶海区",
+      "subdistrict": "铜陵路/裕溪路片区",
+      "category": "专科医院",
+      "level": "未定级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营营利性皮肤病专科医院（白癜风专科，未定级）。",
+      "commercialInsuranceNote": "【商保拒赔】民营未定级皮肤专科机构，商业医疗险均不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区铜陵路87号（铜陵路与裕溪路交叉口东北角）",
+      "phone": "400-688-9875",
+      "canDo": [
+        "白癜风及常见皮肤病专科门诊光疗"
+      ],
+      "cannotDo": [
+        "非公立医院，商保不赔，无急诊急救与住院危重症监护能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥华夏白癜风医院公开官网",
+          "url": "https://www.0551hxyy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-chc-tonglinglu",
+      "name": "合肥市瑶海区铜陵路街道社区卫生服务中心",
+      "aliases": [
+        "铜陵路街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "铜陵路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生事业单位（瑶海区卫健委主管，国家级预防接种示范示教单位）。",
+      "commercialInsuranceNote": "纯公立但属一级基层机构，绝大多数商业百万医疗险（二级及以上公立医院）不赔。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区长江东路721号",
+      "phone": "0551-64213475",
+      "canDo": [
+        "规范化儿童及成人预防接种（国家级实训示范门诊）、全科医疗、慢病管理与老年体检"
+      ],
+      "cannotDo": [
+        "无急诊抢救室、无ICU及24小时外科/儿科急诊手术"
+      ],
+      "sources": [
+        {
+          "label": "央广网国家级预防接种示范基地报道",
+          "url": "https://www.cnr.cn"
+        },
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-qilizhan",
+      "name": "合肥市瑶海区七里站街道社区卫生服务中心（合肥市中医肛肠医院）",
+      "aliases": [
+        "合肥市中医肛肠医院",
+        "七里站街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "七里站街道",
+      "category": "社区卫生服务中心",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公立医疗机构，实行“一个机构、两块牌子”管理（兼具一级基层社区卫生服务中心职能与二级公立中医肛肠专科医院资质）。",
+      "commercialInsuranceNote": "公立且具二级专科医院牌照，但就其“中医肛肠专科医院”住院部分或社区门诊部分，商保理赔时需严格核实医院执业许可级别与合同对专科医院的约定。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区长江东路441号（另部分资料标443号）",
+      "phone": "0551-64418881",
+      "canDo": [
+        "全科医疗、预防接种、慢病随访等社区基本公卫服务",
+        "公立二级中医肛肠专科诊疗、痔瘘手术与中医药服务"
+      ],
+      "cannotDo": [
+        "非综合三甲急救中心，无胸痛/卒中中心与大型综合ICU，心脑血管急救请直奔市二院"
+      ],
+      "sources": [
+        {
+          "label": "中国科学院/公开科研及机构信息",
+          "url": "https://www.cas.cn"
+        },
+        {
+          "label": "本地宝瑶海区接种与医保名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-sanlijie",
+      "name": "合肥市瑶海区三里街街道社区卫生服务中心",
+      "aliases": [
+        "三里街街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "三里街街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生事业单位（瑶海区卫健委主管）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区长江东路855号",
+      "phone": "0551-64253981",
+      "canDo": [
+        "全科诊疗、预防接种、慢病配药随访与居民健康管理"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救室与24小时综合急诊手术"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心及接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-hepinglu",
+      "name": "合肥市瑶海区和平路街道社区卫生服务中心",
+      "aliases": [
+        "和平路街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "和平路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生机构（瑶海区卫健委主管，与合肥市二院紧密型医联体共建支持）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区和平路174号",
+      "phone": "0551-64493097",
+      "canDo": [
+        "全科医疗、慢病管理、预防接种及对接市二院专家下沉坐诊与转诊"
+      ],
+      "cannotDo": [
+        "无ICU与危重症抢救能力，急重症紧邻市二院和平路院区可直达"
+      ],
+      "sources": [
+        {
+          "label": "皖南医学院/市二院医联体公开报道",
+          "url": "https://www.wnmc.edu.cn"
+        },
+        {
+          "label": "本地宝瑶海区接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-datonglu",
+      "name": "合肥市瑶海区大通路街道社区卫生服务中心",
+      "aliases": [
+        "大通路街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "大通路街道（现并入和平路街道片区）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生机构（瑶海区卫健委主管，与合肥市二院紧密协作共建）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区繁昌路52号",
+      "phone": "0551-64461131",
+      "canDo": [
+        "全科诊疗、预防接种、慢病管理及老年人健康体检"
+      ],
+      "cannotDo": [
+        "无ICU与危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "皖南医学院/市二院医联体公开报道",
+          "url": "https://www.wnmc.edu.cn"
+        },
+        {
+          "label": "本地宝瑶海区接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-hongguang",
+      "name": "合肥市瑶海区红光街道社区卫生服务中心",
+      "aliases": [
+        "红光街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "红光街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "【瑶海区央企体系例外核实】虽承担属地公益基本公卫职能，但根据中国通用技术集团环球医疗（umcare.cn）及公开上市公司募集说明书/国聘网信息，该中心隶属通用技术环球医疗（安徽环康/十七冶一体化管理网络），属央企国资参与举办与一体化管理的非营利性基层机构。",
+      "commercialInsuranceNote": "属一级基层机构且为央企集团成员单位，常规“二级及以上地方公立医院普通部”商业医疗险不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区幸福路与裕溪路交口（合裕路与幸福路交口）",
+      "phone": "0551-64528546",
+      "canDo": [
+        "全科常见病门诊、慢病管理、预防接种与社区健康体检",
+        "与同集团通用环球合肥康复医院及区域医联体形成康复协同"
+      ],
+      "cannotDo": [
+        "无ICU、无危重症抢救室与24小时综合急诊手术能力"
+      ],
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网",
+          "url": "https://www.umcare.cn"
+        },
+        {
+          "label": "国聘网及东方财富公开募资披露",
+          "url": "https://www.iguopin.com"
+        },
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chs-huanan",
+      "name": "合肥市瑶海区红光街道化南社区卫生服务站",
+      "aliases": [
+        "红光街道化南社区卫生服务站"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "红光街道",
+      "category": "社区卫生服务站",
+      "level": "一级/社区",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "通用技术环球医疗（umcare.cn）官方列明的一体化成员基层站点（与红光街道中心、通用环球合肥康复医院同属央企医疗体系）。",
+      "commercialInsuranceNote": "基层卫生服务站，商业医疗险均不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区红光街道辖区",
+      "phone": "",
+      "canDo": [
+        "周边居民基础常见病开药、慢病随访与血压血糖监测"
+      ],
+      "cannotDo": [
+        "无住院、无急诊抢救、无影像与检验急救能力"
+      ],
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网",
+          "url": "https://www.umcare.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-shenglilu",
+      "name": "合肥市瑶海区胜利路街道社区卫生服务中心",
+      "aliases": [
+        "胜利路街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "胜利路街道（2026年2月与明光路街道合并为淮浦街道）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生机构（瑶海区卫健委主管，一级甲等）。注：瑶海区行政区划于2016年合并车站街道至胜利路街道，2026年2月撤销明光路与胜利路街道合并设立淮浦街道。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区炉桥路与琅琊山路交口合铁家园综合楼1号楼裙楼",
+      "phone": "0551-64290035转8012 / 0551-64290059",
+      "canDo": [
+        "全科医疗、计划免疫接种、慢病随访及居民健康管理"
+      ],
+      "cannotDo": [
+        "无ICU与24小时急危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心及接种名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "维基百科瑶海区行政区划调整记录",
+          "url": "https://zh.wikipedia.org"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-shenglimingguang",
+      "name": "合肥市瑶海区胜利明光街道社区卫生服务中心",
+      "aliases": [
+        "明光路街道社区卫生服务中心",
+        "胜利明光社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "明光路街道（2026年2月并入淮浦街道）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生机构（瑶海区卫健委主管，一级甲等）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区滁州路288号（近明光路地铁站B口）",
+      "phone": "0551-64295747",
+      "canDo": [
+        "全科诊疗、慢病配药、预防接种与体检健康管理"
+      ],
+      "cannotDo": [
+        "无ICU、无急诊抢救室与住院手术能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "高德地图及查号吧公开信息",
+          "url": "https://www.chahaoba.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "yh-chc-chezhan",
+      "name": "合肥市瑶海区车站街道社区卫生服务中心",
+      "aliases": [
+        "车站街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "原车站街道（已并入胜利路/淮浦街道）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的基层公立社区卫生服务中心（原车站街道设址，街道整建制并入胜利路街道后，明光路274号网点历史延续运行，具体最新合并归属建议电话核实）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区明光路274号",
+      "phone": "",
+      "canDo": [
+        "火车站周边老旧小区居民常见病门诊、慢病配药与基础公卫服务"
+      ],
+      "cannotDo": [
+        "无ICU与危重症抢救能力；街道合并后部分公卫业务已与胜利明光中心统筹，前往前建议先电话确认"
+      ],
+      "sources": [
+        {
+          "label": "公开社区网点名录",
+          "url": "https://www.fang.com"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "yh-chc-changhuai",
+      "name": "合肥市瑶海区长淮街道社区卫生服务中心",
+      "aliases": [
+        "长淮街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "长淮街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "政府举办的公立基层医疗机构，在瑶海区紧密型城市医疗集团中由合肥市第二人民医院延伸共建/技术协同，属公益性公立基层中心。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区胜利路与淮丰路交叉口向西50米（早期亦载凤阳路兴顺大厦106号）",
+      "phone": "0551-62626519 / 0551-64251570",
+      "canDo": [
+        "全科医疗、预防接种、慢病随访及与市二院专家下沉共建服务"
+      ],
+      "cannotDo": [
+        "无ICU及24小时综合急危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "新华网医联体报道",
+          "url": "https://www.xinhuanet.com"
+        },
+        {
+          "label": "本地宝瑶海区接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-fangmiao",
+      "name": "合肥市瑶海区方庙街道社区卫生服务中心",
+      "aliases": [
+        "方庙街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "方庙街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立一级甲等社区卫生服务中心（瑶海区卫健委主管）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区站前东路东升花园小区旁",
+      "phone": "0551-64427879",
+      "canDo": [
+        "全科诊疗、儿童与成人预防接种、慢病配药、老年人健康体检"
+      ],
+      "cannotDo": [
+        "无ICU及危重症抢救室能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心及接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-jiashanlu",
+      "name": "合肥市瑶海区嘉山路街道社区卫生服务中心",
+      "aliases": [
+        "嘉山路街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "嘉山路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立一级甲等社区卫生服务中心（瑶海区卫健委主管）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区嘉山路与凤台路交叉口向东200米",
+      "phone": "",
+      "canDo": [
+        "全科门诊、慢病随访、计划免疫与基本公共卫生服务"
+      ],
+      "cannotDo": [
+        "无ICU及24小时综合急诊手术能力，邻近安徽省第二人民医院（砀山路1868号）可承接急危重症"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-chengdong",
+      "name": "合肥市瑶海区城东街道社区卫生服务中心",
+      "aliases": [
+        "城东街道社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "城东街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立基层医疗卫生机构（瑶海区卫健委主管）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区合裕路1093号",
+      "phone": "0551-64471868转617 / 0551-64483504",
+      "canDo": [
+        "全科医疗、计划免疫、慢病管理和居民健康档案服务"
+      ],
+      "cannotDo": [
+        "无ICU与危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-daxing",
+      "name": "合肥市瑶海区大兴镇社区卫生服务中心",
+      "aliases": [
+        "大兴镇中心卫生院",
+        "合肥市第二人民医院大兴分院"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "大兴镇",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "政府举办的公立基层医疗卫生机构，纳入合肥市第二人民医院“1+X”紧密型城市医疗集团深度托管共建（挂牌市二院大兴分院）。",
+      "commercialInsuranceNote": "纯公立一级基层机构（虽挂牌市二院分院，理赔仍按实际《执业许可证》一级/基层标准，常规二级及以上商保不赔）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区合裕路276号（大兴新居A区）",
+      "phone": "0551-64535142转8015 / 转8018",
+      "canDo": [
+        "全科医疗、预防接种、慢病管理及市二院派驻专家下沉坐诊",
+        "远程心电/放射诊断联动与市二院广德路院区绿色转诊"
+      ],
+      "cannotDo": [
+        "本体无三甲ICU或24小时胸痛/卒中介入手术室，急性重症仍须直奔紧邻的市二院广德路院区"
+      ],
+      "sources": [
+        {
+          "label": "人民网瑶海“1+X”紧密型医联体报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-chc-longgang",
+      "name": "合肥市瑶海区龙岗开发区社区卫生服务中心",
+      "aliases": [
+        "龙岗开发区社区卫生服务中心"
+      ],
+      "district": "瑶海区",
+      "subdistrict": "龙岗开发区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府举办的公益性公立一级甲等社区卫生服务中心（瑶海区卫健委主管）。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市瑶海区龙岗开发区长江批发市场对面健民巷内",
+      "phone": "0551-67699527",
+      "canDo": [
+        "全科医疗、慢病管理、预防接种、健康证体检与老年免费体检"
+      ],
+      "cannotDo": [
+        "无ICU及危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "本地宝瑶海区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-ayfy-north",
+      "name": "安徽医科大学第一附属医院（北区）",
+      "aliases": [
+        "安徽省公共卫生临床中心",
+        "安医大一附院北区",
+        "原安医大四附院"
+      ],
+      "district": "新站区",
+      "subdistrict": "站北社区/淮海大道片区",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "省属公立三级甲等综合性医院（由安徽医科大学第一附属医院一体化直属管理，与安徽省公共卫生临床中心合署，省级公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市新站区淮海大道100号",
+      "phone": "0551-66330199",
+      "canDo": [
+        "新站区及合肥北部最高等级24小时综合急诊、成人ICU、胸痛/卒中/创伤抢救",
+        "高水平综合内外科手术、感染与公共卫生重症救治",
+        "紧密托管三十头等新站区基层社区卫生服务中心并承接转诊"
+      ],
+      "cannotDo": [
+        "如遇儿童极危重需儿童ECMO支持，优先转往安徽省儿童医院或安医大一附院绩溪路本部协同"
+      ],
+      "sources": [
+        {
+          "label": "安医大一附院北区（安徽省公共卫生临床中心）官网",
+          "url": "https://www.ahsphcc.cn"
+        },
+        {
+          "label": "安医大一附院北区服务平台",
+          "url": "https://www.ayfybq.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-boe-hospital",
+      "name": "合肥京东方医院",
+      "aliases": [],
+      "district": "新站区",
+      "subdistrict": "磨店社区/少荃湖片区",
+      "category": "综合医院",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "大型社会办营利性三级综合性医院（京东方科技集团全资投资建设，通过JCI国际认证，省市医保定点A级单位）。",
+      "commercialInsuranceNote": "【商保高风险核心案例】虽然硬件与急诊实力接近三甲水平且为合肥市医保定点A级单位，但属企业投资的“营利性民营三级医院”；绝大多数普通百万医疗险/住院险明确限定“公立医院普通部”，直接拒赔！仅在高端商业医疗险直付网络或明确扩展至“医保定点民营三级医院”的特定保单内可用。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市新站区东方大道1266号（东方大道与文忠路交口西北侧）",
+      "phone": "0551-66981666 / 0551-66981683",
+      "canDo": [
+        "24小时综合急诊、胸痛/卒中中心、ICU、心血管/骨科/神经/肿瘤/妇儿多学科手术",
+        "省市医保定点报销、预防接种门诊及规范化国际化诊疗流程"
+      ],
+      "cannotDo": [
+        "普通大众商保（限定公立二级及以上普通部）通常拒赔，入住前务必向保险公司客服核实是否在特约赔付清单内",
+        "极罕见极危重多脏器ECMO或省级重点专病疑难转诊可对接安医大一附院北区/省立总院"
+      ],
+      "sources": [
+        {
+          "label": "合肥京东方医院官网",
+          "url": "https://www.boe.com"
+        },
+        {
+          "label": "安徽医科大学公开招聘及设立信息",
+          "url": "https://www.ahmu.edu.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-jimin-cancer",
+      "name": "安徽济民肿瘤医院",
+      "aliases": [],
+      "district": "新站区",
+      "subdistrict": "新海大道片区（新站/瑶海交界）",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "安徽省卫健委批准执业的非营利性三级肿瘤专科医院（现由复星健康控股，医保定点按三级丙等标准管理）。",
+      "commercialInsuranceNote": "【商保高风险提示】虽为非营利性三级肿瘤专科医院，但属社会办民营医院（非政府办公立），普通商保百万医疗及重疾险附加医疗险大概率不予报销。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区（瑶海工业园）新海大道888号",
+      "phone": "0551-64380036",
+      "canDo": [
+        "肿瘤筛查、肿瘤内科化疗、放疗、微创介入及姑息治疗住院（省市医保定点）"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保极可能拒赔",
+        "非综合急救中心，不具备急性心梗、脑卒中、严重外伤及儿童危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "安徽济民肿瘤医院官网",
+          "url": "https://www.ah-zl.com"
+        },
+        {
+          "label": "安徽省健康服务业协会信息",
+          "url": "https://www.jkah.org.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xz-xinan-tcm",
+      "name": "安徽新安中西医结合医院",
+      "aliases": [],
+      "district": "新站区",
+      "subdistrict": "新海大道片区",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "安徽省卫健委批准设置的非营利性二级甲等中西医结合医院（民营社会办医，省市医保定点）。",
+      "commercialInsuranceNote": "【商保拒赔高发】虽为非营利性二甲医院，但属民营医院，常规“二级及以上公立医院”商保不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区新海大道898号（新海大道与皇藏峪路交叉口西50米）",
+      "phone": "0551-65956590 / 0551-65956596",
+      "canDo": [
+        "中西医结合内科、康复理疗、慢性病住院及常规门诊服务"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保不赔",
+        "无三甲胸痛/卒中急救及ICU危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "安徽新安中西医结合医院官网",
+          "url": "https://www.ahxazxy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xz-changxing-rehab",
+      "name": "合肥长兴康复医院",
+      "aliases": [],
+      "district": "新站区",
+      "subdistrict": "新海大道与灵石路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办二级甲等康复专科医院（省市医保定点医院；具体非营利/营利注册性质建议以卫健委最新公示核验）。",
+      "commercialInsuranceNote": "【商保拒赔高发】社会办康复专科医院，常规商业医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区新海大道与灵石路交口西北角",
+      "phone": "0551-64389499",
+      "canDo": [
+        "神经康复、骨科术后康复及慢性功能障碍长期康复住院"
+      ],
+      "cannotDo": [
+        "非公立医院，商保常规不赔",
+        "不具备急性期急救手术、ICU及心脑血管急症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥长兴康复医院官网",
+          "url": "https://www.hfcxkf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xz-kanghua-rehab",
+      "name": "合肥康华康复医院",
+      "aliases": [
+        "合肥康华残疾人康复中心"
+      ],
+      "district": "新站区",
+      "subdistrict": "少荃湖/大众路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "广东康华医疗集团旗下安徽桦霖康复医疗体系以“民办非企业单位”登记举办的非营利性二级康复专科医院（公建民营模式设于合肥市残疾人综合服务中心内）。",
+      "commercialInsuranceNote": "【商保拒赔高发】民办非企业单位登记的民营康复专科医院，常规百万医疗险不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区大众路1819号（淮海大道与大众路交口向北200米）",
+      "phone": "0551-65607627 / 0551-67721113",
+      "canDo": [
+        "儿童脑瘫、孤独症、智力障碍、语言发育迟缓与成人肢体术后康复"
+      ],
+      "cannotDo": [
+        "民办非企业民营专科机构，常规商保不赔",
+        "无急性综合急诊、PICU或成人ICU抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥康华康复医院官网",
+          "url": "https://www.khkfyy.com"
+        },
+        {
+          "label": "康华医疗集团上市公司年报披露",
+          "url": "https://www.kanghuagp.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-xinhai-obgyn",
+      "name": "合肥新海妇产医院",
+      "aliases": [
+        "合肥新海妇产医院有限公司"
+      ],
+      "district": "新站区",
+      "subdistrict": "新海大道与文忠路片区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "企业法人登记的营利性二级丙等民营妇产专科医院（医保定点）。",
+      "commercialInsuranceNote": "【商保拒赔高发】营利性民营妇产医院，常规商业医疗险均不予赔付。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区新海大道与文忠路交口",
+      "phone": "0551-63659333",
+      "canDo": [
+        "常规产前检查、正常分娩与普通妇科门诊及微创诊疗"
+      ],
+      "cannotDo": [
+        "非公立营利性医院，商保不赔",
+        "高危孕产妇大出血、重度子痫等危重症请直奔相邻合肥京东方医院急诊或安医大一附院北区"
+      ],
+      "sources": [
+        {
+          "label": "启信宝/企查查企业法人信息",
+          "url": "https://www.qixin.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xz-chc-qilitang",
+      "name": "合肥新站区七里塘社区卫生服务中心",
+      "aliases": [
+        "合肥新站综合开发试验区七里塘街道社区卫生服务中心"
+      ],
+      "district": "新站区",
+      "subdistrict": "七里塘社区（含瑶海社区片区）",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "政府举办的公立基层医疗卫生机构（统筹覆盖七里塘及瑶海社区居民），历史上长期由省级三甲安徽省第二人民医院参与托管帮扶提升能级。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规“二级及以上公立医院”商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区物流大道与五里山路交叉口向南50米（物流大道与符离路交口西南角）",
+      "phone": "0551-64283223 / 0551-64281871",
+      "canDo": [
+        "全科医疗、儿童与成人预防接种、慢病管理及老年人免费体检",
+        "覆盖七里塘及新站区“瑶海社区”居民基本公卫与家医签约"
+      ],
+      "cannotDo": [
+        "无ICU及24小时危重症抢救室，突发重急症请直奔省二院或安医大一附院北区"
+      ],
+      "sources": [
+        {
+          "label": "合肥市卫健委接种名录汇编",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "本地宝新站区社区中心名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-chc-modian",
+      "name": "合肥新站区磨店社区卫生服务中心",
+      "aliases": [
+        "磨店乡卫生院",
+        "新站区磨店卫生院"
+      ],
+      "district": "新站区",
+      "subdistrict": "磨店社区",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "政府举办的公立基层医疗卫生机构（原磨店乡卫生院），引入省属三甲医院（如安徽省第二人民医院等）开展托管帮扶与专家下沉坐诊。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区鲁班路与泗水路交叉口合郢花园",
+      "phone": "0551-67691368",
+      "canDo": [
+        "磨店高教基地及周边社区常见病门诊、计划免疫接种、慢病随访"
+      ],
+      "cannotDo": [
+        "无三甲ICU、胸痛/卒中介入及大型综合急救能力；邻近合肥京东方医院可应急（注意京东方商保限制）或转安医大一附院北区"
+      ],
+      "sources": [
+        {
+          "label": "安医大一附院北区/地方卫健公开报道",
+          "url": "https://www.ayfybq.cn"
+        },
+        {
+          "label": "本地医疗预约/接种名录",
+          "url": "https://www.91160.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-chc-sanshitou",
+      "name": "合肥新站区三十头社区卫生服务中心",
+      "aliases": [
+        "新站区三十头镇卫生院",
+        "三十头社区卫生服务中心"
+      ],
+      "district": "新站区",
+      "subdistrict": "三十头社区",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "政府举办的公立基层医疗卫生机构（原三十头镇卫生院），已由新站区管委会与安徽医科大学第一附属医院北区（安徽省公共卫生临床中心）实施紧密型城市医疗集团一体化托管共建。",
+      "commercialInsuranceNote": "纯公立一级基层机构，常规二级及以上商保合同通常不覆盖。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区三十头街道安居苑小区对面（合白路旁）",
+      "phone": "0551-66335514 / 0551-66372120",
+      "canDo": [
+        "三十头片区全科医疗、预防接种、慢病管理及安医大一附院北区专家定期下沉坐诊与转诊"
+      ],
+      "cannotDo": [
+        "无ICU及大型综合急救手术能力，重急症直奔安医大一附院北区（淮海大道100号）"
+      ],
+      "sources": [
+        {
+          "label": "搜狐/新站区一体化托管公开报道",
+          "url": "https://www.sohu.com"
+        },
+        {
+          "label": "本地宝新站区接种名录",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-chc-zhanbei",
+      "name": "合肥新站区站北社区卫生服务中心（规划及分中心服务单元）",
+      "aliases": [
+        "三十头社区卫生服务中心站北分中心",
+        "站北社区卫生服务相关网点"
+      ],
+      "district": "新站区",
+      "subdistrict": "站北社区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "【需核验】公开信息显示新站区行政设“站北社区服务中心”（社居委建制），医疗服务方面同时存在两类记录：一处显示由安医大一附院北区协同三十头社区卫生服务中心实施站北分中心一体化托管共建（淮海大道100号旁）；另一处资料提示尚未见独立事业法人登记的“站北社区卫生服务中心”单列。建议就近直接联系安医大一附院北区或三十头中心确认。",
+      "commercialInsuranceNote": "如属基层分中心/站，常规二级及以上商业医疗险不予覆盖（直接前往紧邻的安医大一附院北区就诊则符合三甲公立商保要求）。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市新站区淮海大道100号附近（毗邻安医大一附院北区）",
+      "phone": "",
+      "canDo": [
+        "片区公卫健康宣教、家庭医生协作及依托安医大一附院北区实现就近分级诊疗"
+      ],
+      "cannotDo": [
+        "无独立急救中心能力；站点独立法人与最新挂牌状态待官方名录进一步核实"
+      ],
+      "sources": [
+        {
+          "label": "安医大一附院北区共建报道",
+          "url": "https://www.ayfybq.cn"
+        },
+        {
+          "label": "三十头及站北托管报道",
+          "url": "https://www.sohu.com"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    }
+  ]
+}

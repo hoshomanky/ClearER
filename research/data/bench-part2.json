@@ -1,0 +1,444 @@
+{
+  "batch": "part2",
+  "fudanEdition": "2023年度（2024年11月16日发布，首次采用A++++/A+++/A++/A+/A五级制，每级20家；为当前公开最新正式版）",
+  "cities": [
+    {
+      "id": "suzhou",
+      "name": "苏州",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 26727.0,
+      "gdpRank2024": 6,
+      "populationWan": 1298.7,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": 16,
+      "tertiaryHospitalsNote": "2024年底至2025年苏州市官方通报三甲医院16家（县级市综合医院实现三甲全覆盖），三级医院32家；2024年公报直接公布每千人执业（助理）医师3.7人、每千人床位7.1张（床位共9.2万张，执业（助理）医师4.9万人）。",
+      "fudanTop100Count": 1,
+      "fudanTop100BestRank": "A++（第41至60位区间）",
+      "fudanTop100Hospitals": [
+        "苏州大学附属第一医院（A++）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 1,
+      "physiciansPer1000": 3.7,
+      "bedsPer1000": 7.1,
+      "pediatricPeakSummary": "苏州大学附属儿童医院为江苏省儿童区域医疗中心，未入围复旦综合百强但PICU/SICU及心胸外科实力突出，常规开展先心病围术期、CRRT、电子支气管镜介入与高级生命支持；极危重罕见病可就近30分钟高铁直达上海复旦儿科与上海儿童医学中心。",
+      "medicalSchools": [
+        "苏州大学苏州医学院"
+      ],
+      "hefeiComparisonTakeaway": "苏州GDP高居全国第6（近合肥2倍），但医疗同样存在经济强、综合高峰少的结构特征：复旦百强仅1家（少于合肥的2家），千人医师3.7人与合肥3.65人相近，千人床位7.1张略低于合肥7.66张；苏州优势在于苏大附一院血液科全国顶尖、县域三甲全覆盖且紧邻上海可高频借力沪上头部资源，而合肥则通过引入5家国家区域医疗中心加快补齐本土专科短板。",
+      "sources": [
+        {
+          "label": "2024年苏州市国民经济和社会发展统计公报（苏州市人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvu766xDYYL7oJZgx4rQP5Wko00VBUKAhHpWI8S3U58l7h3LoN_vJJbX8Mx8vwXeqcEXJ1uJS-T8Q8n-Nddkr_dGlcJSV2-2jSpn_mYUqgkxeB1Ce-dRHxNKOx8G_5h29tMGlb7Ki8YKUmZxyZ11KB90Jo4972qhdpbuaA--EgXOmFXCOXGYasYtMxSTrKHGhD4Ryy81Ej"
+        },
+        {
+          "label": "苏州市三甲医院及三级医院统计（苏州市人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKCCbWzOkUCtoeSi-nzIZugG7OA8a4G6iFAgypNJauWC_Mi5sdcpN9Tt1H6nOQz5CH1XepXHCf5TkZSMNdKxh8pAfbnT9Sb-qg8TzrecoQcY9Y1RlhdbVzG-RwD2Fb2eCjGKj1uBmkhinf_zbreQWX2U48kRsWCSYqP4ndfO9Oi6iSGeTlZ_H2IOc="
+        },
+        {
+          "label": "中国中医科学院西苑医院苏州医院国家区域医疗中心（苏州市人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETV-WU_9f0SqpXx7dzi97X-BmTrQobp3vK6JnwOpkrfFOemqAcWUY5arxrDFU0FXUy7Z2EuhKRf0TYWtxL6cKf8VZ2K_nSc9xEehzUY5-7Jho6_N8_DRg9xPCppHN_PeO_ur4iNq_JE2c1gzHCfSdKbniKRb6NTAM8JjeDbDC9Wyy218PBSYJXh006"
+        },
+        {
+          "label": "2023年度复旦版中国医院综合排行榜A++名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFHM1smxMH_8PDXlgbEvjocAgEqBNOtXfPIMRG8Q0fgmdWw8A38mNh0URfIx2E5AXZ6G24qN0tQ3ne5vDr7qjaIZP2zRu3yD3UK0ePiHlNvgO6d5H0UF1Bv3zd"
+        }
+      ]
+    },
+    {
+      "id": "ningbo",
+      "name": "宁波",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 18147.7,
+      "gdpRank2024": 11,
+      "populationWan": 977.7,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": 10,
+      "tertiaryHospitalsNote": "2024年宁波市统计公报直接公布：全市三级甲等医院10家（含妇保院）、三级乙等15家；按年平均常住人口计，每千人床位5.2张（实有病床5.1万张）、每千人执业（助理）医师4.1人（执业医师含助理4.0万人）。",
+      "fudanTop100Count": 0,
+      "fudanTop100BestRank": "未入围",
+      "fudanTop100Hospitals": [],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 0,
+      "physiciansPer1000": 4.1,
+      "bedsPer1000": 5.2,
+      "pediatricPeakSummary": "宁波大学附属妇女儿童医院为省级儿童区域医疗中心，PICU在暴发性心肌炎、重症感染与呼吸道重症抢救方面具备多学科生命支持能力；全市暂缺国家区域医疗中心，疑难极危重患儿多向杭州浙大儿院或上海转诊。",
+      "medicalSchools": [
+        "宁波大学医学部"
+      ],
+      "hefeiComparisonTakeaway": "宁波2024年GDP全国第11位，经济体量高于合肥约34%，但受制于非省会城市定位与医学院校起步较晚，复旦百强医院与国家区域医疗中心双双挂零，三甲医院仅10家，每千人床位5.2张明显低于合肥的7.66张；不过宁波每千人医师4.1人高于合肥3.65人，医师人均密度占优。",
+      "sources": [
+        {
+          "label": "2024年宁波市国民经济和社会发展统计公报",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhbu7Zb6SsZx0_-5SiLlTDyWxVGK1Jtwz9kIVzVhWZfM5sHhyOBcxWTpMXcaMupk_XXjh0vzZ6qYoYAiltUW26YK0RoOTIhhzeFiswkuPKeNzbDrCaq4X-96VPkHf3BFbRewhC56Or8U8="
+        },
+        {
+          "label": "宁波大学附属妇女儿童医院PICU危重症救治报道（中国宁波网）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3__fNcV4jQ3ozrTQ-xCejtXjAUtVLcOAFQhz6JyhbdjIsa38DSwPOgDgMC43tY9nkwllXmEep8SNETnlfGoJo1EVqlqUbWsx_SRy8Jn2IJQ0NG_Inpy8a5_d3GxWk8s9Uy6sbabe9JrkvmOEuu5n-U35r7c2LTBn1ZleYkdRAFlVT3W97vA_FOxs_Ps6d"
+        },
+        {
+          "label": "2023年度复旦版百强医院分布分析",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1oJHnFhWRJSQD2fFPIzeEVchAYZ15OjEZA8mpHWf5dEsg6s-EBvSdke6gbCPaoOfPW8HOcJzo6CLllF8WD93_7ivCMiWtt3y4sZb6I6iKVKh1baRNAIdb6OoKT1-WP3KAF4ksFZD8_Bwtw_7MGLQ="
+        }
+      ]
+    },
+    {
+      "id": "qingdao",
+      "name": "青岛",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 16719.46,
+      "gdpRank2024": 13,
+      "populationWan": 1044.25,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "2024年青岛市统计公报未单独公布三甲医院确切家数，卫健委十四五通报三级医院总数已达35家以上（包含青大附院、市立医院、海慈医疗集团、青岛妇女儿童医院等，无统一官方2024三甲单列数故设为null）；每千人医师4.29人、床位6.64张系按2024年公报执业（助理）医师4.48万人、医疗机构床位6.93万张除以年末常住人口1044.25万人折算（卫健部门阶段通报口径每千人医师约4.43人）。",
+      "fudanTop100Count": 1,
+      "fudanTop100BestRank": "A++（第41至60位区间）",
+      "fudanTop100Hospitals": [
+        "青岛大学附属医院（A++）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 1,
+      "physiciansPer1000": 4.29,
+      "bedsPer1000": 6.64,
+      "pediatricPeakSummary": "青岛大学附属妇女儿童医院（暨北京大学人民医院青岛医院依托单位）PICU具备儿童ECMO持续支持与跨区危重转运能力，2024年底曾成功完成185小时儿童暴发性心肌炎ECMO救治，2025年实现国内首例幼儿肋间单一切口心外膜永久起搏器植入。",
+      "medicalSchools": [
+        "青岛大学医学部",
+        "康复大学"
+      ],
+      "hefeiComparisonTakeaway": "青岛与合肥同为千万人口新晋大市且GDP排位接近（第13 vs 第19），青岛每千人医师4.29人明显高于合肥3.65人，且有1家A++医院与1个国家区域医疗中心；但青岛每千人床位6.64张低于合肥7.66张，复旦百强总量（1家）和国家区域医疗中心数量（1个）均少于合肥（2家百强、5个国家区域医疗中心）。",
+      "sources": [
+        {
+          "label": "2024年青岛市国民经济和社会发展统计公报",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfJPUJFG6otdCP1qp5iDoOI3wzVkmsOC5ofmx9i64yDYDJNs2gOng9HBejTLIN9PNMG9CvnWDmo00gCT3q4hqN-IrtjHOd67V87pNvlArJp7WWXv3COOLZWKhqO8iKJQ=="
+        },
+        {
+          "label": "青岛市优质医疗卫生资源倍增行动通报（中国青年网）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6_Q1Plb6wuVbWhQ2Go0qPcxtvxfvHZhTC9dUVLdvFCXd1_U63nPhAo_-dpLkEjDNjMWuOq3NqFXrnvi6bYaRibNQ60lRojMnfTbIma9DfTw5vnB0VFe6GaHx9KnrKp7a5bHg_3673oJHZPQU=="
+        },
+        {
+          "label": "北京大学人民医院青岛医院国家区域医疗中心（北京大学）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErJTw-Da_iWBkLqg1aPPjwX0Oxfq12mCF3XSbby-uNoUkbY_ZgTRxoNLpgi-Zfpa5xBWmEIV8J0WVvY6oII2d2KINGoutu1WpfYs5-j3sRLYnemGgS_KvzkL-Pj9mlmyXB_g=="
+        },
+        {
+          "label": "青岛妇儿医院儿童ECMO危重症救治",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXrZwv3CP5WS1iSMrmFeQTzI9JYlRASaMSwVRQZpRC9hDFJBgD1gaghMW-namBk1RfKOy5ly-VClv7i6zH3MIJrGgUSgkkxdiAbIYoPCSAPvw7y1m3bj_1WUpIT0NrZtCJkhO28Iw=="
+        }
+      ]
+    },
+    {
+      "id": "wuxi",
+      "name": "无锡",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 16263.29,
+      "gdpRank2024": 14,
+      "populationWan": 750.5,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": 11,
+      "tertiaryHospitalsNote": "据无锡市卫健委官方通报，随着无锡市儿童医院、无锡市第九人民医院等通过评审，全市公立三甲医院达11家；2024年公报采用预计年末口径（执业（助理）医师2.95万人、床位5.68万张），按2024年末常住人口750.5万人折算每千人医师3.93人、每千人床位7.57张。",
+      "fudanTop100Count": 0,
+      "fudanTop100BestRank": "未入围",
+      "fudanTop100Hospitals": [],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 0,
+      "physiciansPer1000": 3.93,
+      "bedsPer1000": 7.57,
+      "pediatricPeakSummary": "无锡市儿童医院已获评三甲，依托无锡市人民医院肺移植及围术期ECMO多中心研究基础推进儿科重症协同，但尚无国家或省级儿童区域医疗中心，极危重复杂病例主要经沪宁高铁转诊南京或上海。",
+      "medicalSchools": [
+        "江南大学无锡医学院"
+      ],
+      "hefeiComparisonTakeaway": "无锡GDP第14位且人均GDP超21.6万元，但受限于非省会资源配置与医学院校体量小，复旦百强医院与国家区域医疗中心均为空白；相比之下，合肥虽人均资源（医师3.65 vs 3.93）略逊于无锡，但在省会单核集聚下拥有2家复旦百强与5个国家区域医疗中心，高能级临床平台明显强于无锡。",
+      "sources": [
+        {
+          "label": "2024年无锡市国民经济和社会发展统计公报",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUJuu4AlPzkBhhV7ikbfd3BzIZvgqPMBJJh2_j4y8krO9XuI8ZuujiZCil84TmNA6wI0yu1tvTdYcUl8aXu41mDJHA2bRvKLK93zbjdhj3htSN_uMnmjSI8IXAhg8Stg=="
+        },
+        {
+          "label": "无锡全市公立三甲医院增至11家（澎湃新闻）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCOYuWY6iAohUL8vnrAxxzuPaE0Qx0sEax8yx1-Ok6K4SeNierL-OXBZBt80lwwbUs6teRqQhFPwY3_yutVLEuXtzVrjXjObYlO1h2mNACiAPu5Xj9JwS8gteL2916"
+        },
+        {
+          "label": "2024年无锡常住人口统计数据",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL9Wm75bFTvX60oVTwpTKSoD5wZS5SgykfZrWCKsQ5Y0T8wlSXi_1x4YOOTKG65bhjW8RZCDzZh1h_CQ3Sc3MXafVFEzAwO2O1e3yS6gczwbERiECwNJTOsnXbG_JrQCLKTufV"
+        }
+      ]
+    },
+    {
+      "id": "changsha",
+      "name": "长沙",
+      "tier": "regional_hub",
+      "gdp2024BillionRmb": 15268.78,
+      "gdpRank2024": 15,
+      "populationWan": 1061.65,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "2024年长沙市统计公报未单列三甲医院确切家数，公开行业统计含多院区与新晋机构约37至48家不等，因无官方单一口径统计故设为null；每千人医师4.25人、每千人床位8.47张系按2024年公报执业（助理）医师4.51万人、卫生机构床位8.99万张除以年末常住人口1061.65万人折算。",
+      "fudanTop100Count": 3,
+      "fudanTop100BestRank": "A++++（全国前20名）",
+      "fudanTop100Hospitals": [
+        "中南大学湘雅医院（A++++）",
+        "中南大学湘雅二医院（A++++）",
+        "中南大学湘雅三医院（A+）"
+      ],
+      "nationalMedicalCenters": [
+        "国家精神疾病医学中心（中南大学湘雅二医院）"
+      ],
+      "nationalRegionalCentersCount": 1,
+      "physiciansPer1000": 4.25,
+      "bedsPer1000": 8.47,
+      "pediatricPeakSummary": "湖南省儿童医院已获批国家儿童区域医疗中心，PICU在儿童重症呼吸、脓毒症、复杂外科监护及儿童ECMO生命支持方面处于中南地区前列；叠加湘雅医院综合儿科与遗传代谢优势，形成高水平儿科危重症双核。",
+      "medicalSchools": [
+        "中南大学湘雅医学院",
+        "湖南中医药大学",
+        "湖南师范大学医学院"
+      ],
+      "hefeiComparisonTakeaway": "长沙常住人口（1061.65万）与GDP（第15）仅略高于合肥，但凭借百年湘雅医学底蕴实现2家A++++顶格医院、1家国家医学中心，千人医师（4.25 vs 3.65）和千人床位（8.47 vs 7.66）全面领先；这是百年医学重镇与新晋工业省会之间最直观的医疗代差写照。",
+      "sources": [
+        {
+          "label": "2024年长沙市国民经济和社会发展统计公报（湖南省人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp6_TnBo9_zYOYqS4ef57AfMQkdPkoayZ1huIR6XZOxZhwe5oRmf5zrpmAOvYywEbGcgKTt3Iy21fkAkASBFzGrAidggZ6wwjaamE0CNBN21x11uwK8_pwHsZ0Mf0e5N9zZ4cVn-yFvO_ZDB3yoqH9SGTwJBrRtkjTd_palYWwlv_7KjEw6CA="
+        },
+        {
+          "label": "国家精神疾病医学中心设置通知（中南大学湘雅二医院）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1M7_fNj9Cc25dDug_FNtbbgtGWvYgIeVTk8-sf9FGqnbgI2tMsaeX7HTuuJrnaIKaldf-FOJpG1OTSSnbnQ1FO9S43fGPWO-dT5YKu0qmY64gHGAaPE-bQmKdM4gehSf"
+        },
+        {
+          "label": "2023年度复旦版中国医院综合排行榜A++++与A+名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2rM4QVA2I1hMwx-_zN7Y6wimFMhjFX6SszUhgmChY-J_K_EAKxwxySbBzRn8lTaTkBeCJCyhzZ3jQek64vub85WUm3Plfe9We9HdllfdQWqr81HMMal_flLeJWxZKoNti3e7xjZeFGO8ZE2CITWRhl0D5Kbc-UOpFw_OLUN2JYaFCz6GsK6ADnWk17TQaeB1RyeIXLEEMZTHv3Q1AIoAactfBTMqUiz1vzXbQIUjaHTR8L7Ux84pMPoCmJ72Dfgc2iA=="
+        },
+        {
+          "label": "湖南省儿童医院获批国家儿童区域医疗中心报道",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-2FpqmcP2Fch-hD9V8BnSluj3L_kJ4TMfO5k6xs7TipbLYkj3ksyrEjMJSBzL6H1z44lzJDov3rI63s_PgR078XdWjAzTHnMGu74NVVz17nvhLGSGk2TmG-Ycaao="
+        }
+      ]
+    },
+    {
+      "id": "zhengzhou",
+      "name": "郑州",
+      "tier": "regional_hub",
+      "gdp2024BillionRmb": 14532.1,
+      "gdpRank2024": 16,
+      "populationWan": 1308.6,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "2024年郑州市统计公报未单列三甲医院确切家数，行业公开口径约40家上下（无2024/2025卫健委官方统一公布总数故设为null）；每千人医师4.58人、每千人床位9.09张系按2024年公报执业（助理）医师5.99万人、床位11.89万张除以年末常住人口1308.6万人折算。",
+      "fudanTop100Count": 2,
+      "fudanTop100BestRank": "A++++（全国前20名）",
+      "fudanTop100Hospitals": [
+        "郑州大学第一附属医院（A++++）",
+        "河南省人民医院（A）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 7,
+      "physiciansPer1000": 4.58,
+      "bedsPer1000": 9.09,
+      "pediatricPeakSummary": "河南省儿童医院与北京儿童医院共建国家儿童区域医疗中心，PICU及儿童ECMO、复杂先心病与重症转运体系承接中原巨量人口危重症需求；同时郑大一附院与阜外华中医院形成强大的成人与儿童重症支撑。",
+      "medicalSchools": [
+        "郑州大学医学院",
+        "河南中医药大学"
+      ],
+      "hefeiComparisonTakeaway": "郑州与合肥同为千万人口大省会，但医疗集聚规模与国家级输入密度均居全国前列：郑州拥有A++++级别的郑大一附院、落地7个国家区域医疗中心（全豫12个居全国第一），千人医师4.58人、千人床位9.09张明显高于合肥（3.65人、7.66张）。两市同走“省会强集聚+国家区域医疗中心输入”路径，郑州启动更早、单体规模更大。",
+      "sources": [
+        {
+          "label": "2024年郑州市国民经济和社会发展统计公报",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM6_Ys-TGh3KUGrh04VabGJ_hVc0CyOmNnuQ2uGY_DwROMGdLTrM7_E77l0WBBG2mkspWbq-iCEdcyRMYZfWGdL_Xe-qOhWi-YK80FO1DV536xbLqLsaJyVYzV8HGc"
+        },
+        {
+          "label": "河南12个国家区域医疗中心项目及郑州布局（健康报）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLZzjQpiPL-HYKRAJYVIMSliuGeDki4Fk8PfguLzr8AFKK6C8Xt4zTD3ARzpyTlh43LbHgrm6iRRbVF0PtIqCcmZAkR6CNErydu-q7W68AXTEYG6cpA0rEWkxsyQlE7ZEdBxX5VoGURXUtOg=="
+        },
+        {
+          "label": "2023年度复旦版A++++及A级医院名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZmkEAbIkGH9nw6rp9EpYW_LjBN-b4mgS5lQ2lwYnKiSchmpjQgLaEEBQe5FyikjavieV9tiMZ5G3M3ENoRmQ9aOBok0__J1JzwLGpnXEeEubFd17Xl_KMC8A="
+        }
+      ]
+    },
+    {
+      "id": "fuzhou",
+      "name": "福州",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 14236.76,
+      "gdpRank2024": 17,
+      "populationWan": 850.1,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "2024年福州市统计公报未单独公布三甲医院总家数（2025年1月福清市医院成为福州首家县级三甲医院），无官方公布汇总数故设为null；2024年公报直接公布每千人执业（助理）医师3.82人、每千人床位6.18张（床位50,176张、执业医师和助理医师31,051人）。",
+      "fudanTop100Count": 2,
+      "fudanTop100BestRank": "A++（第41至60位区间）",
+      "fudanTop100Hospitals": [
+        "福建医科大学附属第一医院（A++）",
+        "福建医科大学附属协和医院（A）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 3,
+      "physiciansPer1000": 3.82,
+      "bedsPer1000": 6.18,
+      "pediatricPeakSummary": "福建省儿童医院（上海儿童医学中心福建医院）为国家区域医疗中心，联合PICU、CICU、NICU构建覆盖全省200余家医院的移动ICU网络，常规开展搭载ECMO的跨市危重患儿长途转运（转运成功率100%、救治成功率超98%）。",
+      "medicalSchools": [
+        "福建医科大学",
+        "福建中医药大学"
+      ],
+      "hefeiComparisonTakeaway": "福州GDP排名（第17）与复旦百强医院数（2家）最接近合肥（GDP第19、百强2家），同属借助上海头部医院建设国家区域医疗中心的样板城市：福州落地3个（华山、复旦肿瘤、上海儿医中心），合肥落地5个（复旦儿科、上海六院、仁济、曙光及北京安贞）。福州每千人医师3.82人略高于合肥3.65人，但床位6.18张低于合肥7.66张，且福建医科大学附属第一医院已达A++高于合肥两家A+医院。",
+      "sources": [
+        {
+          "label": "2024年福州市国民经济和社会发展统计公报（福州市人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn-dwRe8WYA8c3pq2MwHr9OrQwJztIu2_wJ23eqPUeTnIAsncIRAiUp6C7DNpDypi1ZCs9S3Aauw0t0rovGdQN6L51ZuXKmLdLCgI4wtnLu4o6rZF_tgJafnuV-jVjRX3gOWiCD295Dwn8_h7nFg6FjeFO4adJMUIYHw=="
+        },
+        {
+          "label": "福建省儿童医院ECMO移动ICU转运网络（福建省人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4h8u7NzJ6VpCpCgASHFLwpLfFcmG30xuF6n3SQYkjVhsd8uTgmIBeLpZkNh0KuaStAyKggD7EztedIYUAx6xmi5nn2Ahz0Hw4KwXzBT0HlBJvCwQ9nh_k0OlWgMq9TdzXlYES18-Q8MxsWQtobIVOvyw="
+        },
+        {
+          "label": "福州市国家区域医疗中心建设进展（复旦大学/福建省政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbANtl6fm1UhCYhBIRY_VhFMJDFV4g1k13IqLrHp2zYLftf5PvxTkjzQeCUYWtToJkj9_4ghnwXSVPLjHNaBfxesvu10XtyVdzeSZvYTBsaX3hWZ_c4fcaR3L5q7-2TvyCCpeTQxeveNX5IA=="
+        },
+        {
+          "label": "2023年度复旦版福建入围医院名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8qz3NPhNcODm24Xgik_CrgP3jiD7OyvJCWuROo1oxICZROT5vzpS9h8tXsr-VFB9RWB4vlncL_35JvMHXIVLsheZWE18xuzGvt91VSFK548jpJ6FSIDjvpPV2"
+        }
+      ]
+    },
+    {
+      "id": "jinan",
+      "name": "济南",
+      "tier": "regional_hub",
+      "gdp2024BillionRmb": 13527.55,
+      "gdpRank2024": 18,
+      "populationWan": 951.5,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": 30,
+      "tertiaryHospitalsNote": "济南市卫健委在“高质量完成十四五规划”新闻发布会通报：全市三级医疗机构49所，其中三甲医院30所；卫健委通报2024年底每千人口床位9.33张（总床位8.88万张，公报口径8.9万张）；每千人医师5.36人系按2024年公报执业（助理）医师5.1万人除以年末常住人口951.5万人折算。",
+      "fudanTop100Count": 2,
+      "fudanTop100BestRank": "A+++（第21至40位区间）",
+      "fudanTop100Hospitals": [
+        "山东大学齐鲁医院（A+++）",
+        "山东第一医科大学附属省立医院（山东省立医院）（A++）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 2,
+      "physiciansPer1000": 5.36,
+      "bedsPer1000": 9.33,
+      "pediatricPeakSummary": "山东大学齐鲁医院与山东省立医院儿科综合及PICU实力雄厚，常规开展儿童ECMO等高级生命支持；济南市儿童医院新院区推进建设并承担区域儿童专科托底，同时山东省肿瘤医院肿瘤学专科声誉居全国第6位。",
+      "medicalSchools": [
+        "山东大学齐鲁医学院",
+        "山东第一医科大学",
+        "山东中医药大学"
+      ],
+      "hefeiComparisonTakeaway": "济南2024年GDP仅领先合肥19.86亿元（第18 vs 第19），但两市医疗存量悬殊显著：济南拥有“东齐鲁”百年医学积淀与30所三甲医院，每千人医师高达5.36人（合肥3.65人）、千人床位9.33张（合肥7.66张），且齐鲁医院（A+++）与省立医院（A++）整体高出合肥两家百强医院一至两个档位。",
+      "sources": [
+        {
+          "label": "2024年济南市国民经济和社会发展统计公报（济南市人民政府）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB7WfbEludeQ9tqSc2QgnmTT34jbeLqP8tFTZcGoowpUuZvhNYW0RimWSmzMXNg-8qMdTukDk696m-JXo8eVN1GXexGt4Hh2udYhcH_7VkDotQMwdOVYlhy7llhl3S0efmxJUGjp_KHNnOc9CdB7Oq3eLrOXOVrQ=="
+        },
+        {
+          "label": "济南市十四五卫生健康新闻发布会（30所三甲医院、每千人口床位9.33张）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2x98ut8N_qYdAtDw13ksBRwmcotdniWqWGX3S_6UGpQgGLShvLPvfJ6NMmC9OiEwUwIHHeKZo_35y-cl-72Ikf7qShdaCNnIMww73Ca6Xw0gzYjPmm_zPQNViZCw7fdZo"
+        },
+        {
+          "label": "2023年度复旦版济南入围医院A+++与A++名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQForTjw3PrKHYho_dDIWyjnDYjvrA-4cuXJFghoroCMUnRxHg8Z1mTNUW4Ncw5pTv6Ihw8_JOJstQcLBgbFrqor2xzxrrl4Bi-acaui5Fng3ib0adloaR-h9CMz"
+        }
+      ]
+    },
+    {
+      "id": "hefei",
+      "name": "合肥",
+      "tier": "economic_catchup",
+      "gdp2024BillionRmb": 13507.69,
+      "gdpRank2024": 19,
+      "populationWan": 1000.2,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "2024年合肥市统计公报未单列三甲医院总家数（十三五时期曾公布15家，本仓库hospitals-master.json核查收录多院区共36个三甲院区、约18家独立法人三甲医院主体，因无2024/2025卫健委官方统一口径总数故设为null）；2024年公报总执业（助理）医师3.65万人、总床位7.66万张，按年末常住人口1000.2万人折算每千人医师3.65人（另有年均人口口径3.64人）、每千人床位7.66张。",
+      "fudanTop100Count": 2,
+      "fudanTop100BestRank": "A+（第61至80位区间）",
+      "fudanTop100Hospitals": [
+        "中国科学技术大学附属第一医院（安徽省立医院）（A+）",
+        "安徽医科大学第一附属医院（A+）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 5,
+      "physiciansPer1000": 3.65,
+      "bedsPer1000": 7.66,
+      "pediatricPeakSummary": "儿科极危重症高度集中于极少数头部院区：安徽省儿童医院（复旦大学附属儿科医院安徽医院）为国家儿童区域医疗中心，借助复旦儿科常驻专家与技术平移开展儿童ECMO与复杂PICU救治；安医大一附院绩溪路本部及中科大附一院（安徽省立医院）具备PICU/NICU及儿童ECMO联合CRRT救治能力，但郊县及多数分院区不具备同等ECMO条件。",
+      "medicalSchools": [
+        "中国科学技术大学生命科学与医学部",
+        "安徽医科大学",
+        "安徽中医药大学"
+      ],
+      "hefeiComparisonTakeaway": "合肥2024年GDP达13507.69亿元（全国第19位）、常住人口1000.2万人跨入“双万城市”，但医疗密度与城市经济位次存在剪刀差：每千人医师3.65人低于苏州（3.7）、福州（3.82）、无锡（3.93）、宁波（4.1）、西安（4.23）、长沙（4.25）、青岛（4.29）、郑州（4.58）、济南（5.36），且尚无A++++/A+++顶尖综合高峰；但凭借“中科大附一院+安医大一附院”双核及在肥落地的5家国家区域医疗中心（复旦儿科、上海六院、上海仁济、上海曙光、北京安贞安徽医院），合肥正以国家级资源输入高速补短板，明显领先于宁波、无锡等非省会强经济城市。",
+      "sources": [
+        {
+          "label": "2024年合肥市国民经济和社会发展统计公报（GDP、常住人口与卫健数据）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdC6qZ5FhohKr6cmZ9E3p-YOT056CXAp_uG2f_qcCkQSCY37cu1q9wJa72K9-hYBqVOVu6bdERWgALBZ7T6tpFmq6Uy9RcLG50ZLTzMapXPrW-V2zEpWMv_EPBdkUTllBVVfibxnfPSgpN9rqrO4rcNQ=="
+        },
+        {
+          "label": "合肥市2024年公报卫生健康数据",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBxb4tQt72-ZDn7zIxynQBw_YtlgRcjJLiAJI87vldwAgqPXprVYHkWXbOjmt-NUZEfan_5CxtjSW7sVj8qKXrC8hUFiVedkSv40JxLN-P6gdDS6vm_UT68xERCTSZf96BiLSdtgUW5wfxd6biqnYwfx0="
+        },
+        {
+          "label": "中国科学技术大学附属第一医院复旦2023年度A+通报（中国科大官网）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWlc69uBYS4s-mKfxdp2HHTx1ePG_a1EyWjG_RuG4bAvbkFDiSjzLWBmDaA8NJtlZMYpWTH8VehzSQs51n1Bo6McpPznNBz3PeIFXbeDNJqyUM1EnfB_UXLfkKws1fkIE0bQ=="
+        },
+        {
+          "label": "安徽省9个（合肥5个）国家区域医疗中心建设项目（安医大一附院/澎湃）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqgFxHgnYfjo81STwgRDWxVvm1K44kV3gFzP6KFOLg9B9ndEVrIqmXq7i9e5pvQbkGrRf7_OuIArqhnWT_t_8AKyPEfZrtPbdUWhcQzZXATZ85p4hvkB4ESnnMrEB7"
+        },
+        {
+          "label": "安徽医科大学第一附属医院官网（本地hospitals-master.json核验）",
+          "url": "https://www.ayfy.com"
+        }
+      ]
+    },
+    {
+      "id": "xian",
+      "name": "西安",
+      "tier": "regional_hub",
+      "gdp2024BillionRmb": 13317.78,
+      "gdpRank2024": 21,
+      "populationWan": 1316.76,
+      "statsYear": "2024",
+      "tertiaryGradeAHospitals": null,
+      "tertiaryHospitalsNote": "西安2024年GDP全国第21位（第20名为佛山13361.90亿元、第22名泉州13094.87亿元、第24名东莞12282.15亿元）。2024年西安统计公报未单列三甲医院总家数（行业公开口径约46家，无卫健委统一公布总数故设为null）；每千人医师4.23人、床位7.11张系按2024年公报执业（助理）医师5.57万人、床位9.36万张除以年末常住人口1316.76万人折算（西安十五五前期材料另有4.27至4.40人口径）。",
+      "fudanTop100Count": 4,
+      "fudanTop100BestRank": "A++++（全国前20名）",
+      "fudanTop100Hospitals": [
+        "空军军医大学第一附属医院（西京医院）（A++++）",
+        "西安交通大学第一附属医院（A+）",
+        "西安交通大学第二附属医院（A）",
+        "空军军医大学第二附属医院（唐都医院）（A）"
+      ],
+      "nationalMedicalCenters": [],
+      "nationalRegionalCentersCount": 1,
+      "physiciansPer1000": 4.23,
+      "bedsPer1000": 7.11,
+      "pediatricPeakSummary": "西安交通大学附属儿童医院（西安市儿童医院）为西北唯一的国家儿童区域医疗中心，PICU为国家临床重点专科支撑，具备西北领先的儿童ECMO、严重创伤与MODS救治能力；西京医院与交大一附院综合儿科协同托底。",
+      "medicalSchools": [
+        "空军军医大学",
+        "西安交通大学医学部",
+        "西北大学医学院",
+        "西安医学院",
+        "陕西中医药大学"
+      ],
+      "hefeiComparisonTakeaway": "西安2024年GDP排全国第21位（略低于合肥第19位），常住人口1316.76万多于合肥，但医学实力呈现典型的“经济追赶、医疗反超”：西安拥有4家复旦百强（含A++++西京医院）、交大一附院为首批辅导类国家医学中心创建单位并向青海/新疆/榆林/洛阳输出区域中心，千人医师4.23人显著高于合肥3.65人。",
+      "sources": [
+        {
+          "label": "2024年西安市国民经济和社会发展统计公报",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1s-sZCyuWIUlkbYlI2VxdL9q36gfFChHYFxDaKGLezfluAYAqCr5bfCLI49ecgMCmZ67f5m5bhkKqj5-b4JbeengsRiWsQ5ZxRik858HZT09TqjVuzvIcS2A24rXvoZ0gIoil-wVz-Tvaxg=="
+        },
+        {
+          "label": "西安交大一附院首批辅导类国家医学中心创建单位（西安交大官网）",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6iq_gEaQji7wyy2BTWIH7queNmnCACMR2PpwyhnutkkjqdGqfy4XsEqFZLgf9yBqDBp-F3CdvnD3w4jduzOQZChfoZSf2kM7rvjarKN_L2f0dS9CEfIfvgkdT_KrhVimbgr4IXyKLUniT6Ue6GhqB1PxRyHS7f1afCKJk"
+        },
+        {
+          "label": "西安市儿童医院国家儿童区域医疗中心",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9sMOiz8inqe46RuKjNwnHfPUOfhsD772DDiAVj29t5XaDO7UHnARpo4z20BmDUrbL8arIW07iGZ03D-GjY1cl0KDfr5AjL8WwQkCMHj-tJYdCc9r1HWbIntiy3iQwT8kdt1O3epHtldTRBlbmP1Z6mRiaMjJfHUMCsr3V5L-8VjsPGlusrBA="
+        },
+        {
+          "label": "2023年度复旦版西安4家百强医院名单",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvMtnTmmDd4QJ0wOJ1FmNeBEvWWevwPtduLWjgnbufbodpx0ob1v_rpUwRMgsnpFMVYzUpWfxc6ZjhmunMpbKsdbuOi-HJ9FM0dKYsqQFOaRdCROckIEdlTjFVIqyryWblBvIGOFU="
+        }
+      ]
+    }
+  ]
+}

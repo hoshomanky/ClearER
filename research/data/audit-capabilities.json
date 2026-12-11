@@ -1,0 +1,461 @@
+{
+  "generatedAt": "2026-12-10",
+  "summary": {
+    "capabilityTargets": 13,
+    "nightTargets": 16,
+    "resolvedCapabilities": 8,
+    "resolvedNight": 1,
+    "opaqueOrDiscrepancyCount": 21
+  },
+  "capabilityAudits": [
+    {
+      "id": "bhxq-hfsy-binhu",
+      "name": "合肥市第一人民医院（滨湖院区）",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网列明滨湖院区设儿科病区、新生儿病区(NICU)及成人ICU(含成人ECPR/ECMO)，但未公开披露是否独立设置儿童重症监护室(PICU)及是否开展低龄儿童ECMO。极危重患儿夜间送诊存在专科救治边界不清与二次转院延误风险。",
+      "sources": [
+        { "label": "合肥市第一人民医院官网：滨湖院区儿科与危重新生儿救治中心", "url": "https://www.hfyy.cn" },
+        { "label": "人民网：合肥市滨湖医院ECPR救治与夜间儿科门诊报道", "url": "https://www.people.com.cn" }
+      ]
+    },
+    {
+      "id": "ay2f-furong",
+      "name": "安徽医科大学第二附属医院（芙蓉路院区）",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开报道确认该院具成人ECMO/ECPR及PICU儿童重症监护能力，但官网及省级ECMO调研均未见独立常规开展低龄儿童ECMO的明确临床案例或公示，极危重患儿家庭无法凭公开信息判断是否需直奔省儿童医院或安医大一附院本部。",
+      "sources": [
+        { "label": "中新网：安医大二附院PICU儿童重症监护救治报道", "url": "https://www.chinanews.com.cn" },
+        { "label": "蚌埠医科大学/安徽省ECMO技术开展情况调研文献", "url": "https://www.bbmu.edu.cn" }
+      ]
+    },
+    {
+      "id": "ayfy-gaoxin",
+      "name": "安徽医科大学第一附属医院 高新院区",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "安医大一附院全院(2022年2月2岁重度烧伤患儿VA-ECMO+CRRT)具备儿童ECMO实战能力，高新院区设新生儿病区、小儿外科与成人ECMO，但官网未明确区分独立PICU与儿童ECMO救治究竟常驻高新院区还是集中于绩溪路本部，分院区边界不透明。",
+      "sources": [
+        { "label": "安医大一附院官网：高新院区新生儿及小儿外科设置", "url": "https://www.ayfy.com" },
+        { "label": "新浪网：安医大一附院PICU成功为2岁烧伤患儿实施VA-ECMO报道", "url": "https://www.sina.com.cn" }
+      ]
+    },
+    {
+      "id": "cf-ustc-north",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）北区",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实消缺：人民网报道证实中科大附一院北区急诊重症医学科成功实施VV-ECMO救治重症肺炎ARDS患者(ecmoAdult=true)；同时官网与新浪安徽报道证实北区门诊2楼5区已正式开设24小时儿科急诊，同步修正此前pediatricEr24h误标为false的口径冲突。",
+      "sources": [
+        { "label": "人民网：中科大附一院北区急诊重症医学科VV-ECMO救治报道", "url": "https://www.people.com.cn" },
+        { "label": "中科大附一院官网及新浪安徽：北区24小时儿科急诊开设信息", "url": "https://www.ahslyy.com.cn" }
+      ]
+    },
+    {
+      "id": "bh-ustc-infection",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）感染病院",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": false,
+        "pediatricEr24h": false
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网与中科大公开资料确认感染病院重症监护病房(ICU)按重大传染病定点医院规范配置ECMO等生命支持设备(仅限传染病重症，非普通社会大众外伤/心脑急诊)；但官网未公开披露22:00-07:00发热门诊及传染病急诊夜间接诊规则，存在夜间求诊不确定性。",
+      "sources": [
+        { "label": "中科大附一院官网：感染病院重症医学与定点救治介绍", "url": "https://www.ahslyy.com.cn" },
+        { "label": "中国科学技术大学公开资料：感染病院ICU设备与ECMO配置", "url": "https://www.ustc.edu.cn" }
+      ]
+    },
+    {
+      "id": "fx-rmyy-ayfy-south",
+      "name": "肥西县人民医院（安徽医科大学第一附属医院南区）",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实消缺：安医大一附院官网2024年1月、2025年5月及2026年3月多次公开报道南区(肥西)重症医学科三病区成功开展VA-ECMO/ECPR及ECMO辅助肺栓塞取栓救治，成人ECMO能力确凿(ecmoAdult=true)；儿童极危重仍需转往紧邻的省儿童医院深圳路总院。",
+      "sources": [
+        { "label": "安医大一附院官网：南区重症医学科三病区VA-ECMO/ECPR救治报道", "url": "https://www.ayfy.com" }
+      ]
+    },
+    {
+      "id": "hfsy-huaihe-luyang",
+      "name": "合肥市第一人民医院（淮河路院区）",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": "unknown"
+      },
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "人民网证实淮河路本部急危重症医学部常规开展VA-ECMO辅助PCI及暴发性心肌炎ECMO抢救(ecmoAdult=true)；但存在儿科急诊口径冲突：官网明确儿科专科资源与夜间儿科专家门诊集中于滨湖院区，未单独公示本部22:00-07:00儿科急诊值班安排(原数据误标pediatricEr24h=true)。",
+      "sources": [
+        { "label": "人民网：合肥市第一人民医院本部VA-ECMO救治心梗与暴发性心肌炎报道", "url": "https://www.people.com.cn" },
+        { "label": "合肥市第一人民医院官网：本部与滨湖院区儿科布局信息", "url": "https://www.hfyy.cn" }
+      ]
+    },
+    {
+      "id": "yh-hfey-heping",
+      "name": "合肥市第二人民医院（和平路院区）",
+      "updates": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "学术期刊与安徽省ECMO调研证实合肥市第二人民医院具备成人ECMO/ECPR救治能力，且和平路院区设急诊中心与ICU，但官网及公开新闻均未披露ECMO设备与值守团队究竟常驻和平路老院区还是广德路新院区，危重患者夜间赴和平路院区存在分院区间转运风险。",
+      "sources": [
+        { "label": "中国临床医学/学术文献：合肥市第二人民医院ECPR及ECMO救治研究", "url": "https://www.whuhzzs.com" },
+        { "label": "皖南医学院公开资料：和平路院区与广德路院区ICU概况", "url": "https://www.wnmc.edu.cn" }
+      ]
+    },
+    {
+      "id": "bh-hfsy-wangjiang",
+      "name": "合肥市第三人民医院（望江路院区）",
+      "updates": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": false,
+        "pediatricEr24h": false
+      },
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "重大口径变更警示：合肥市第三人民医院官网于2026年7月17日发布《关于望江路院区升级改造期间停诊所有医疗服务的公告》，望江路院区已暂停全部门急诊与住院医疗服务(ecmoAdult与24h急诊在改造期间均不可用)，医疗业务全面分流至上海路院区，但部分旧名录与地图仍显示望江路24小时接诊，极易导致急危重患者跑空。",
+      "sources": [
+        { "label": "合肥市第三人民医院官网：2026年7月17日望江路院区升级改造停诊公告", "url": "https://www.ahhfsy.cn" }
+      ]
+    },
+    {
+      "id": "ahzy1f-meishan",
+      "name": "安徽中医药大学第一附属医院（安徽省中医院）",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": true
+      },
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实消缺：安徽中医药大学及第一附属医院官网明确披露重症医学科(内科ICU)常规开展ECMO(体外膜肺氧合)技术(ecmoAdult=true)，同时保留“极危重儿童PICU/儿童ECMO仍需直奔紧邻的安医大一附院本部或省儿童医院”边界提示。",
+      "sources": [
+        { "label": "安徽中医药大学第一附属医院官网：重症医学科ECMO技术开展简介", "url": "https://www.ahtcm.edu.cn" }
+      ]
+    },
+    {
+      "id": "ch-ayfy",
+      "name": "安徽医科大学附属巢湖医院",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": true,
+        "pediatricEr24h": "unknown"
+      },
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实成人ECMO能力：人民网公开报道证实安医大附属巢湖医院(安医大第四附属医院)急诊科与重症医学科成功实施ECMO救治重症肺炎合并重度ARDS患者(ecmoAdult=true)；另提示该院夜间儿科急诊独立值班边界尚未在官网明示。",
+      "sources": [
+        { "label": "人民网：安医大附属巢湖医院ECMO成功救治重度ARDS患者报道", "url": "https://www.people.com.cn" },
+        { "label": "安医大附属巢湖医院官网", "url": "https://www.aychfy.com" }
+      ]
+    },
+    {
+      "id": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "updates": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "adultEr24h": false,
+        "pediatricEr24h": false
+      },
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "该院为民营非营利三级心血管专科医院，不承担综合成人外伤或全科急诊(adultEr24h=false)；虽宣传胸痛中心与“夹层不过夜”绿色通道，但官网缺乏可检索的22:00-07:00夜间急诊及导管室全天候值守明示，第三方平台营业时间仅标08:00-17:00且混用长江西路663号与科学大道98号地址，夜间突发胸痛自行前往存在延误风险。",
+      "sources": [
+        { "label": "合肥高新心血管病医院官网", "url": "https://www.gaoxinhosp.com" },
+        { "label": "凤凰网安徽/丁香园：高新心血管病医院胸痛与主动脉夹层救治信息", "url": "https://www.ifeng.com" }
+      ]
+    },
+    {
+      "id": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "updates": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "adultEr24h": false,
+        "pediatricEr24h": "unknown"
+      },
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "第三方平台(如本地宝)标注其“24小时”营业，但医院官网仅在综合内科下提及设重症监护病房与呼吸机等设备，未公开披露22:00-07:00夜间儿科急诊值班表、夜间急诊CT/检验可用性及独立PICU资质与床位数，第三方口径与官方披露缺失严重冲突，极危重患儿切勿误送。",
+      "sources": [
+        { "label": "合肥金色童年儿童医院官网", "url": "https://www.bendibao.com" },
+        { "label": "百度百科/公开科室简介：金色童年儿童医院急诊与综合内科配置", "url": "https://www.baidu.com" }
+      ]
+    }
+  ],
+  "nightAudits": [
+    {
+      "nightId": "ahch-sanlian",
+      "matchedInstitutionId": "ahch-sanlian",
+      "name": "安徽省儿童医院（三里庵院区/西区）",
+      "nightStatusUpdate": "needs_phone_check",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "官网常规门诊时间为白天(08:00起)，未公开公示三里庵院区(淠河路14号)22:00-07:00是否独立开放儿科急诊及夜间CT/检验，且网络资料常将该院区与合肥市妇幼保健院西区(长江西路与石镜路交口)混淆，夜间急症切勿盲目跑空。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未在官网公开三里庵院区(淠河路14号)22:00-07:00儿科急诊开放状态与夜间影像检验排班，且与市妇幼西区“西区”称谓混杂，夜间就诊存在跑空风险。",
+      "sources": [
+        { "label": "安徽省妇女儿童医学中心/省儿童医院公开院区信息", "url": "https://www.hffy.com" },
+        { "label": "安徽健康网/好大夫在线：三里庵院区淠河路14号咨询信息", "url": "https://www.haodf.com" }
+      ]
+    },
+    {
+      "nightId": "hfsy-huaihe",
+      "matchedInstitutionId": "hfsy-huaihe-luyang",
+      "name": "合肥市第一人民医院（淮河路院区/本部）",
+      "nightStatusUpdate": "confirmed_24h_adult_only",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "本部24小时成人综合急诊、急诊CT与VA-ECMO运行正常；但官网明确医院重点儿科资源、儿科夜专家门诊及NICU主要设在滨湖院区，本部深夜22:00-07:00是否有独立儿科急诊医师值班未予明示，须先致电0551-62183120核实。",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "官网称24小时急诊覆盖常见急症，同时又明确儿科重点门急诊及夜专家门诊集中于滨湖院区，未公示本部深夜儿科专科排班，与此前数据集误标pediatricEr24h=true存在口径冲突。",
+      "sources": [
+        { "label": "合肥市第一人民医院官网：本部急诊与滨湖儿科布局", "url": "https://www.hfyy.cn" },
+        { "label": "人民网：市一院滨湖院区夜间儿科专家门诊报道", "url": "https://www.people.com.cn" }
+      ]
+    },
+    {
+      "nightId": "hfsy-shushan",
+      "matchedInstitutionId": "hfsy-shushan",
+      "name": "合肥市第一人民医院（蜀山分院）",
+      "nightStatusUpdate": "needs_phone_check",
+      "adultEr24hUpdate": "needs_phone_check",
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "官网仅公示长江西路974号地址与咨询电话0551-62182803，未公开披露22:00-07:00夜间急诊是否开诊及夜间CT/检验/手术能力，夜间出行前务必先行致电核实。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "作为市一院西区蜀山分院，官网及公开渠道均未公布22:00-07:00急诊开诊时间、儿科夜间排班与急诊医技保障清单，信息严重不透明。",
+      "sources": [
+        { "label": "合肥市第一人民医院官网：西区蜀山分院联系方式", "url": "https://www.hfyy.cn" }
+      ]
+    },
+    {
+      "nightId": "hfsanyuan-wangjiang",
+      "matchedInstitutionId": "bh-hfsy-wangjiang",
+      "name": "合肥市第三人民医院（望江路院区/老院区）",
+      "nightStatusUpdate": "confirmed_closed_at_night",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": false,
+      "nightNotesUpdate": "【重大停诊避坑】合肥市三院官网2026年7月17日正式公告，望江路院区在升级改造期间停诊所有医疗服务，全部急诊及住院业务已分流至上海路院区。切勿再按旧指南夜间前往望江东路204号。",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "官网已公告2026年7月起望江路院区全面停诊升级改造，但第三方地图与旧名录仍将其标为24小时急诊接诊点，存在严重误导与夜间跑空风险。",
+      "sources": [
+        { "label": "合肥市第三人民医院官网：望江路院区升级改造停诊所有医疗服务公告", "url": "https://www.ahhfsy.cn" }
+      ]
+    },
+    {
+      "nightId": "hfsanyuan-shanghai",
+      "matchedInstitutionId": "bh-hfsy-shanghai",
+      "name": "合肥市第三人民医院（上海路院区/新区）",
+      "nightStatusUpdate": "confirmed_24h_adult_only",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "承接望江路院区全部分流业务，24小时成人急诊(0551-68998120)与急诊CT/检验/血库/手术正常开放；院内设儿科门诊，但22:00-07:00是否单独开设夜间儿科急诊未在官网明确公示，夜间儿童就医前须致电核实。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "上海路院区24小时成人急诊明确，但官网未公开披露22:00-07:00儿科急诊值班安排，望江路院区停诊后该院区夜间儿科接诊边界仍不透明。",
+      "sources": [
+        { "label": "合肥市第三人民医院官网：上海路院区急诊与儿科信息", "url": "https://www.ahhfsy.cn" }
+      ]
+    },
+    {
+      "nightId": "hffy-west",
+      "matchedInstitutionId": "hffy-west",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 西区）",
+      "nightStatusUpdate": "confirmed_24h_specialty",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "官网公开西区急诊电话0551-62160159，孕产急诊绿色通道24小时运行；但官网明确提醒各院区儿科夜间急诊排班随季节动态调整，未公示22:00后普通大龄儿童急诊及夜间CT可用性，须出发前致电确认。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网未明确区分西区夜间24小时急诊究竟仅保障产科/新生儿还是全覆盖大龄儿童内外科急诊，且夜间急诊CT信息缺失，存在就诊跑空风险。",
+      "sources": [
+        { "label": "安徽省妇女儿童医学中心官网：西区地址与急诊联系方式", "url": "https://www.hffy.com" }
+      ]
+    },
+    {
+      "nightId": "hffy-binhu",
+      "matchedInstitutionId": "bhxq-hffy-binhu",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 南区/滨湖院区）",
+      "nightStatusUpdate": "confirmed_24h_specialty",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "南区住院部及24小时急诊热线0551-68116199已启用，主要保障妇产及新生儿急症；官网尚未明确公示22:00-07:00普通大龄儿童内外科急诊值班及夜间急诊CT开放清单，须先致电核实。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "南区急诊热线公开，但官网未公开说明22:00-07:00是否接诊非新生儿期大龄儿童急诊及是否具备夜间急诊CT支持，信息不完整。",
+      "sources": [
+        { "label": "安徽省妇女儿童医学中心官网：南区住院部与急诊热线", "url": "https://www.hffy.com" }
+      ]
+    },
+    {
+      "nightId": "ahs2y-dangshan",
+      "matchedInstitutionId": "yh-ahs2y-dangshan",
+      "name": "安徽省第二人民医院（砀山路主院区）",
+      "nightStatusUpdate": "confirmed_24h_full",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "砀山路1868号主院区设24小时急救医学中心(0551-64286009)与全天候24小时眼科急诊；院内设儿科-新生儿科，但官网未公开披露22:00-07:00儿科急诊夜间值班排班，儿童夜间急症须先致电确认。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "主院区24小时成人与眼科急诊明确，但官网未公开22:00-07:00儿科急诊是否独立值守及夜间收治年龄边界。",
+      "sources": [
+        { "label": "安徽省第二人民医院官网：砀山路主院区急诊医学中心与儿科设置", "url": "https://www.ahs2y.com" }
+      ]
+    },
+    {
+      "nightId": "ahs2y-huangshan",
+      "matchedInstitutionId": "ahs2y-huangshan",
+      "name": "安徽省第二人民医院 黄山路院区（南区）",
+      "nightStatusUpdate": "needs_phone_check",
+      "adultEr24hUpdate": "needs_phone_check",
+      "pediatricEr24hUpdate": false,
+      "nightNotesUpdate": "公开资料显示黄山路南区(黄山路199号)主要承担体检中心等业务，全院急救医学中心与24小时急诊集中设于砀山路1868号主院区；官网未明确公布黄山路南区夜间是否关闭急诊，夜间切勿盲目前往。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网未明确说明黄山路南区夜间22:00-07:00是否关闭急诊接诊(主体急诊已明确在砀山路主院区)，导致患者存在误奔黄山路199号跑空的高风险。",
+      "sources": [
+        { "label": "安徽省第二人民医院官网：院区地址与急救中心分布", "url": "https://www.ahs2y.com" }
+      ]
+    },
+    {
+      "nightId": "ahzxy-shihe",
+      "matchedInstitutionId": "ahzxy-shihe",
+      "name": "安徽省中西医结合医院（史河路）",
+      "nightStatusUpdate": "confirmed_24h_full",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "史河路45号院区设24小时成人急诊与急诊CT保障(0551-62736748 / 总机 0551-62736666)，但官网未公开披露22:00-07:00是否设独立儿科急诊值班及夜间血库保障明细。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网未公开发布22:00-07:00夜间急诊分科值班表(尤其儿科夜间是否独立接诊)与夜间血库支持清单，夜间携儿童急诊需先行致电核实。",
+      "sources": [
+        { "label": "安徽省中西医结合医院公开诊疗与联系方式", "url": "https://www.ifeng.com" }
+      ]
+    },
+    {
+      "nightId": "cas-cancer-yangqiao",
+      "matchedInstitutionId": "cas-cancer-yangqiao",
+      "name": "中国科学院合肥肿瘤医院",
+      "nightStatusUpdate": "confirmed_24h_specialty",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "中科院官网证实仰桥路68号院区设急诊医学中心(含普通儿科亚专科)并承担肿瘤急症及周边急症保障，但未公开披露22:00-07:00夜间儿科急诊、急诊CT/血库/手术全天候值班边界，须先致电0551-65595169或0551-65595111核实。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网证实设急诊医学中心及儿科亚专科，但未公开披露22:00-07:00夜间儿科值班、夜间CT及输血急诊手术独立接诊范围，专科边界尚不透明。",
+      "sources": [
+        { "label": "中国科学院合肥物质科学研究院/肿瘤医院官网：急诊医学中心与儿科介绍", "url": "https://www.cas.cn" }
+      ]
+    },
+    {
+      "nightId": "boe-hospital",
+      "matchedInstitutionId": "xz-boe-hospital",
+      "name": "合肥京东方医院",
+      "nightStatusUpdate": "confirmed_24h_full",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "官网明确急诊科与急诊骨科7x24小时全天候开诊(24小时热线0551-66981666)并设120急救分站；但妇儿中心儿科是否独立开设22:00-07:00夜间儿科急诊未在官网公示，深夜携患儿前往须先致电确认。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网已确认成人急诊与急诊骨科7x24小时开放，但未公开妇儿中心儿科22:00-07:00夜间急诊独立值班规则，存在儿童夜间就医不确定性。",
+      "sources": [
+        { "label": "合肥京东方医院官网：24小时急诊科与妇儿中心介绍", "url": "https://hospital.boe.com" }
+      ]
+    },
+    {
+      "nightId": "jinse-tongnian",
+      "matchedInstitutionId": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "nightStatusUpdate": "needs_phone_check",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "第三方便民页面虽标为“24小时”，但医院官网未公示22:00-07:00夜间急诊值班表、夜间CT/检验开放情况及独立PICU资质(仅综合内科下设重症监护病房)，极危重患儿切勿夜间盲目送诊，应直奔省儿童医院或安医大一附院。",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "第三方网页标注“24小时”营业，但医院官网缺失夜间急诊排班、夜间医技可用性及独立PICU资质公示，存在严重口径矛盾与危重患儿误送延误风险。",
+      "sources": [
+        { "label": "合肥本地宝/公开营业时间标注信息", "url": "https://www.bendibao.com" },
+        { "label": "百度百科/公开医疗信息：金色童年儿童医院科室配置", "url": "https://www.baidu.com" }
+      ]
+    },
+    {
+      "nightId": "gaoxin-cardio",
+      "matchedInstitutionId": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "nightStatusUpdate": "needs_phone_check",
+      "adultEr24hUpdate": false,
+      "pediatricEr24hUpdate": false,
+      "nightNotesUpdate": "民营三级心血管专科医院，不接收普通成人外伤或儿童急诊(adultEr24h=false)；虽设胸痛中心及“夹层不过夜”绿色通道，但官网未公开22:00-07:00夜间急诊与导管室值守规则，第三方页面仅标08:00-17:00且多地址混用，夜间急性胸痛勿自行盲目前往。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网未公开22:00-07:00夜间急诊及急诊PCI/导管室全天候排班，第三方就诊页仅示日间门诊时段(08:00-17:00)且存在长江西路663号与科学大道98号多址混用，夜间急救边界不透明。",
+      "sources": [
+        { "label": "合肥高新心血管病医院官网", "url": "https://www.gaoxinhosp.com" },
+        { "label": "凤凰网安徽：高新心血管病医院主动脉夹层绿色通道报道", "url": "https://www.ifeng.com" }
+      ]
+    },
+    {
+      "nightId": "changfeng-rmyy",
+      "matchedInstitutionId": "cf-rmyy",
+      "name": "长丰县人民医院",
+      "nightStatusUpdate": "confirmed_24h_full",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "官网确认水湖镇院区急诊科实行24小时值班制并设儿科，但未公开披露22:00-07:00儿科专科医师是否独立在岗接诊，县域南部及双墩方向夜间儿科急危重症可直接前往中科大附一院北区(已确认24小时儿科急诊)。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网仅明确急诊科24小时值班制，未单独公示22:00-07:00儿科急诊独立值守与夜间血库保障，夜间儿科边界不透明。",
+      "sources": [
+        { "label": "长丰县人民医院官网：急诊科24小时值班与科室信息", "url": "https://www.cfxrmyy.com" }
+      ]
+    },
+    {
+      "nightId": "chaohu-ayfy",
+      "matchedInstitutionId": "ch-ayfy",
+      "name": "安徽医科大学附属巢湖医院",
+      "nightStatusUpdate": "confirmed_24h_full",
+      "adultEr24hUpdate": true,
+      "pediatricEr24hUpdate": "needs_phone_check",
+      "nightNotesUpdate": "人民网确认急诊科及EICU 24小时全天候运行(0551-82331199)，且已具备成人ECMO救治能力；但官网未公开22:00-07:00夜间儿科急诊独立排班，夜间携患儿前往仍须先致电核实。",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "急诊科与EICU 24小时运行明确，但官网未公开22:00-07:00儿科急诊独立接诊安排与夜间血库开放细节，夜间儿科透明度不足。",
+      "sources": [
+        { "label": "人民网：安医大附属巢湖医院24小时急诊科与EICU介绍", "url": "https://www.people.com.cn" },
+        { "label": "安医大附属巢湖医院官网", "url": "https://www.aychfy.com" }
+      ]
+    }
+  ]
+}

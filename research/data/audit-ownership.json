@@ -1,0 +1,630 @@
+{
+  "generatedAt": "2026-12-10",
+  "summary": {
+    "auditedTargets": 14,
+    "resolvedToOfficial": 1,
+    "opaqueRiskCount": 12,
+    "discrepancyWarningCount": 15,
+    "discrepancyInTargets": 1,
+    "brandingDiscrepanciesCount": 14
+  },
+  "targetAudits": [
+    {
+      "id": "chc-sanlian-ss",
+      "name": "合肥市蜀山区三里庵街道社区卫生服务中心",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "虽确认其通过安徽合肥公共资源交易集团及安徽政府采购“徽采云”电子卖场以财政资金开展物业保洁与办公采购，且属合肥市第一人民医院医联体合作机构，但经全网OSINT检索仍未见其18位统一社会信用代码（12340104...事业单位 vs 52340104...民办非企业）及《医疗机构执业许可证》举办单位栏公开文本。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索蜀山区政府网及卫健委预决算公开、安徽省政府采购网（徽采云）、安徽省公共资源交易集团招采公告、企查查/天眼查公开页及全国统一社会信用代码数据服务中心索引。缺失基本公开信息：18位统一社会信用代码、独立事业单位法人预决算报告及《医疗机构执业许可证》举办单位栏原文。风险提示：蜀山区内部存在名义相同但实为“52民办非企业”（如荷叶地中心）或央企办（如西园中心）的混合治理格局，在无法定信用代码佐证前，居民与商业保险投保人无法独立核验其究竟为区属公益一类事业单位还是社会办民非机构。",
+      "searchedChannels": [
+        "蜀山区政府网及卫健委政务公开",
+        "安徽省政府采购网（徽采云）",
+        "安徽省公共资源交易集团招标公告",
+        "企查查/天眼查/爱企查公开摘要",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "安徽省公共资源交易集团三里庵街道社区卫生服务中心物业采购公告",
+          "url": "https://www.ahggzyjt.com"
+        },
+        {
+          "label": "全国组织机构统一社会信用代码数据服务中心",
+          "url": "https://www.cods.org.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-hupo-ss",
+      "name": "合肥市蜀山区琥珀街道社区卫生服务中心",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "合肥市第一人民医院官网载明其为医联体/紧密型城市医疗集团成员单位，并由市一院统筹在安天e采等平台开展中医馆及迁址改造设计采购；但中心本级18位统一社会信用代码及独立法人登记属性（12事业单位 vs 52民非）仍未在任何公开网络渠道披露。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索合肥市第一人民医院官网、安天e采电子招投标平台、安徽省政府采购网（徽采云）、蜀山区政府预决算公开、企查查/天眼查及全国统一社会信用代码数据服务中心。缺失基本公开信息：中心本级18位统一社会信用代码、独立法人登记证书信息（12事业单位 vs 52民办非企业）及下设站点产权归属清单。风险提示：因基建采购多由上级市一院代为统筹且本级法人代码未公开，患者无法确认其自身是否为区政府直办纯公立事业单位，也难以区分其与周边民办服务站的隶属边界。",
+      "searchedChannels": [
+        "合肥市第一人民医院官网",
+        "安天e采及安徽省政府采购网",
+        "蜀山区政府网预决算公开",
+        "企查查/天眼查/爱企查公开摘要",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院官网（琥珀中心医联体及建设公告）",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "安天e采招投标平台",
+          "url": "https://www.xinecai.com"
+        }
+      ]
+    },
+    {
+      "id": "chc-wulidun-ss",
+      "name": "合肥市蜀山区五里墩街道社区卫生服务中心",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "企查查公开摘要显示企业类型为“事业单位”、法定代表人孙成云、开办资金1800万元，且中国社区卫生协会与行业标准起草文件亦有其公开履职记录（检索时已排除武汉市汉阳区五里墩街同名机构）；但企查查未登录公开页面及招采文件均未展示完整18位统一社会信用代码，区级独立预决算亦未公开分列。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索企查查/天眼查/爱企查公开摘要、安徽省政府采购网（徽采云）、蜀山区政府网预决算公开、中国社区卫生协会及全国统一社会信用代码数据服务中心。缺失基本公开信息：完整18位统一社会信用代码（12340104...开头事业单位代码原文未公开）、蜀山区卫健系统分户年度预决算及《医疗机构执业许可证》举办单位栏。风险提示：商业征信平台仅在未登录摘要中标注“事业单位”却隐去18位统一社会信用代码，公众无法直接完成官方代码交叉验真，存在信息不完整导致的核验障碍。",
+      "searchedChannels": [
+        "企查查/天眼查/爱企查公开摘要",
+        "安徽省政府采购网（徽采云）",
+        "蜀山区政府网预决算公开",
+        "中国社区卫生协会公开通报",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "企查查公开摘要（孙成云/开办资金1800万元/事业单位）",
+          "url": "https://www.qcc.com"
+        },
+        {
+          "label": "中国社区卫生协会公开表彰名录",
+          "url": "https://www.chs.org.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-nanqi-ss",
+      "name": "合肥市蜀山区南七街道社区卫生服务中心",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "合肥市第三人民医院官网明确载明其为紧密型城市医疗集团成员并增挂“市三院南七分院”，政府采购网上超市存在办公耗材及设备成交公告（千里马/采招平台归档），同时中心下设丁香、洪岗、新华等民办社区卫生服务站；但中心本级18位统一社会信用代码及法定举办主体仍未公开。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索合肥市第三人民医院官网、中国及安徽省政府采购网、千里马招标网、蜀山区政府预决算公开、企查查/天眼查及全国统一社会信用代码数据服务中心。缺失基本公开信息：中心本级18位统一社会信用代码（12事业单位 vs 52民办非企业）、区级独立财政预决算报表及举办主体批准文件。风险提示：该中心同时挂牌“市三院南七分院”并管理多家民办社区卫生服务站，若本级法定信用代码不透明，居民易混淆“中心本级”与“市三院分院”或“下设民办站”的报销与责任主体。",
+      "searchedChannels": [
+        "合肥市第三人民医院官网",
+        "中国政府采购网及安徽省政府采购网",
+        "蜀山区政府网预决算公开",
+        "企查查/天眼查公开摘要",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网（南七分院及紧密型医疗集团信息）",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "政府采购网上超市成交归档信息",
+          "url": "https://www.qianlima.com"
+        }
+      ]
+    },
+    {
+      "id": "chc-anjuyuan-st",
+      "name": "合肥市蜀山区西园街道安居苑社区卫生服务站",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "经排查黄页名录与蜀山区基层信息，仅确认其位于蜀山区安居苑西村85-3号，未在任何卫健、民政、工商或政府采购公开通道检索到其18位统一社会信用代码、举办主体及与西园中心（央企通用医疗体系）的隶属文件。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索蜀山区政府及卫健委公开名录、企查查/天眼查/爱企查、全国统一社会信用代码数据服务中心及社区黄页档案。缺失基本公开信息：18位统一社会信用代码、举办主体名称（西园中心直设站点 vs 社会力量民办合作站）、执业许可证登记号及医保结算主体编码。风险提示：作为西园街道辖区末端站点，在既无主管单位公开认定文件又无企业/民非登记信息的情况下，居民难以辨别其是否为正规纳入公卫统筹的直办站，商业保险报销及医疗纠纷追责主体完全不透明。",
+      "searchedChannels": [
+        "蜀山区政府及卫健委公开名录",
+        "企查查/天眼查/爱企查",
+        "全国组织机构统一社会信用代码数据服务中心索引",
+        "地方黄页及社区档案"
+      ],
+      "sources": [
+        {
+          "label": "地方机构黄页地址档案",
+          "url": "https://www.mingluji.com"
+        }
+      ]
+    },
+    {
+      "id": "ah-redcross-hospital",
+      "name": "安徽省红十字会医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "重大状态变更实证：据合肥蜀山区生态环境影响评价及建设项目公开报告（hfazura.com / 标信网），安徽省红十字会医院已于2026年4月正式停业，不再开展医疗服务；其原址西侧（十里庙路3号A幢/十里庙路1号片区）已由新注册的“合肥瞬至医院有限公司”（注册资本600万元）租赁并改建一级综合医院/血液透析项目。同时，原安徽省红十字会医院的18位统一社会信用代码及执业许可证注销状态未在卫健委公开网同步可查。",
+      "resolvedVerificationLevel": "public_report",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索企查查/天眼查/爱企查、国家医保局/安徽省医保定点名录、信用中国、全国统一社会信用代码数据服务中心及合肥蜀山区环评与建设招标公示。缺失与风险事实：1. 官方卫健委与历史医保名录未同步注销提示，仍留存二级综合医院在业记录；2. 环评公示已披露该院于2026年4月正式停业、原址西侧由营利性公司“合肥瞬至医院有限公司”租赁改建；3. 原医院18位统一社会信用代码（12事业单位 vs 52民办非企业）及停业清算文件在网上缺失。风险提示：患者按旧地图或旧医保名录前往将面临彻底停业跑空，或误将新接手的营利性一级医院当作原公益二级医院就诊。",
+      "searchedChannels": [
+        "合肥蜀山区环评及项目建设公示",
+        "国家及安徽省医保定点机构名录",
+        "企查查/天眼查/爱企查",
+        "信用中国及卫健委公开信息",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "蜀山区环评公示（披露安徽省红十字会医院2026年4月停业及合肥瞬至医院接手改建）",
+          "url": "https://www.hfazura.com"
+        },
+        {
+          "label": "合肥瞬至医院项目环评审批公告",
+          "url": "https://www.bidchance.com"
+        }
+      ]
+    },
+    {
+      "id": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "确认其医保定点编码为H34011100995（二级市区定点专科医院，2015年成立，高新区望江西路502号），官网及介绍均自称“非营利性儿童综合性专科医院”并宣称综合内科配有重症监护病房（PICU/NICU相关监护与呼吸机设备）及急诊科；但全网公开渠道未披露其18位统一社会信用代码（52民非 vs 91企业）、民政登记机关及夜间24小时急诊/PICU正式准入边界。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索医院官网、安徽省及合肥市医保定点/DRG编码公示、企查查/天眼查/爱企查、全国统一社会信用代码数据服务中心及新闻报道。缺失基本公开信息：1. 18位统一社会信用代码（无法核验为52民办非企业还是91公司制医院）；2. 卫生行政部门核准的重症医学科（PICU）独立床位备案与抢救资质；3. 22:00至次日07:00夜间儿科急诊排班及气管插管/有创呼吸机收治边界。风险提示：官网宣称“重症监护病房、急危重症诊治”但未公示PICU执业资质与夜间急诊值班规则，危重患儿夜间盲目送医存在延误黄金抢救时间及商保理赔属性争议的双重风险。",
+      "searchedChannels": [
+        "合肥金色童年儿童医院官网",
+        "合肥市医保局定点及DRG分组公示",
+        "企查查/天眼查/爱企查公开摘要",
+        "全国组织机构统一社会信用代码数据服务中心索引",
+        "安徽省及合肥市卫健公开报道"
+      ],
+      "sources": [
+        {
+          "label": "合肥金色童年儿童医院官网",
+          "url": "https://www.xn--v4q31ch4sdu2aca807i8g0andi.xn--fiqs8s"
+        },
+        {
+          "label": "合肥市医保局定点医疗机构编码公示（H34011100995）",
+          "url": "https://www.ybzffs.com"
+        }
+      ]
+    },
+    {
+      "id": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "resolvedOwnership": "private_nonprofit_minfei",
+      "creditCode": "52340000553252232X",
+      "ownershipDetailUpdate": "【已核实官方代码】统一社会信用代码52340000553252232X（“52”明确为安徽省民政厅登记的民办非企业单位，非营利性医疗机构，2009年12月登记成立，安徽省卫健委核发三级心血管病专科医院执业许可），2016年8月起加入A股上市公司乐普医疗集团。设有急诊科、胸痛中心、卒中中心及ICU/CCU，官网设24小时咨询投诉渠道且新闻报道载明对A型主动脉夹层实行“夹层不过夜”24小时MDT救治；但非心血管综合急症夜间边界仍建议致电0551-65390777确认。",
+      "resolvedVerificationLevel": "official",
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "法人性质与18位统一社会信用代码（52340000553252232X，安徽省民政厅民办非企业单位）及三级心血管病专科资质已交叉核实；另提示就医注意：该院属心血管专科医院，虽设胸痛中心及24小时大血管急诊绿色通道，但夜间非心血管内科/外伤急症接诊范围未在官网详列。",
+      "searchedChannels": [
+        "全国社会组织及机构代码公开汇总",
+        "丁香园医院库及乐普医疗集团披露",
+        "爱企查/企查查公开摘要",
+        "合肥高新心血管病医院官网及凤凰网急救报道"
+      ],
+      "sources": [
+        {
+          "label": "统一社会信用代码52340000553252232X公开记录",
+          "url": "https://www.csdn.net"
+        },
+        {
+          "label": "丁香园医院库（安徽省民政厅民非登记及三级专科信息）",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "合肥高新心血管病医院官网",
+          "url": "https://www.gaoxinhosp.com"
+        },
+        {
+          "label": "凤凰网（主动脉夹层24小时MDT绿色通道报道）",
+          "url": "https://www.ifeng.com"
+        }
+      ]
+    },
+    {
+      "id": "yh-chc-chezhan",
+      "name": "合肥市瑶海区车站街道社区卫生服务中心",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "最新区划演变核实：2026年2月2日合肥市瑶海区正式公告撤销明光路街道、胜利路街道，合并设立淮浦街道（此前原车站街道已整建制并入胜利路街道，明光路与胜利路曾统筹设“胜利明光街道社区卫生服务中心”于滁州路288号）。但原明光路274号/窑湾路6号车站中心在2026年区划合并后的最新执业许可证更名、注销或合并承接主体及18位统一社会信用代码仍未公开查实。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索瑶海区政府及行政区划调整新闻（界面新闻、维基百科）、合肥本地宝瑶海区社区中心与健康证名录、查号吧及全国统一社会信用代码数据服务中心。缺失基本公开信息：2026年2月撤销明光路/胜利路街道新设淮浦街道后，原明光路274号“车站街道社区卫生服务中心”的最新《医疗机构执业许可证》更名/注销批复文件、现行法人承接主体及18位统一社会信用代码。风险提示：区划多次合并后，旧名与新街区名称并存，居民按旧名导航至明光路274号存在网点迁并或业务转至胜利明光中心（滁州路288号）导致的跑空风险。",
+      "searchedChannels": [
+        "瑶海区2026年街道区划调整公开报道",
+        "瑶海区基层医疗及健康证网点名录",
+        "企查查/天眼查",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "界面新闻（2026年2月瑶海区合并设立淮浦街道公告）",
+          "url": "https://www.jiemian.com"
+        },
+        {
+          "label": "合肥本地宝（瑶海区社区卫生服务中心及胜利明光中心名录）",
+          "url": "https://www.bendibao.com"
+        }
+      ]
+    },
+    {
+      "id": "xz-chc-zhanbei",
+      "name": "合肥新站区站北社区卫生服务中心（规划及分中心服务单元）",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "经交叉比对发现口径并存：安徽网及安医大一附院北区官网（ayfybq.cn）显示“站北社区卫生服务中心”系新站区标准化建设的公立社区中心（建筑面积约2000余平方米，承担安徽未来健康促进家庭队列常驻点项目，与三十头社区卫生服务中心并列列出），且安医大一附院北区官网曾发布其网络信息化建设公开询价；但全网公开渠道仍未见其18位统一社会信用代码及独立《医疗机构执业许可证》登记号，亦无法完全排除由三十头中心或安医大一附院北区统筹共建运行的可能。",
+      "resolvedVerificationLevel": "public_report",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索安医大一附院北区（安徽省公共卫生临床中心）官网、安徽网新站区建设报道、新站区社会发展局公开信息、企查查/天眼查及全国统一社会信用代码数据服务中心。缺失基本公开信息：18位统一社会信用代码（123401...）、《医疗机构执业许可证》独立登记号及法定代表人信息，且公开资料中“独立建制中心”与“三十头/安医大一附院北区共建分中心”两种表述长期混用。风险提示：机构是否具备独立法人资格与独立医保定点编码未获卫健官网明示，影响周边居民确认家医签约与医保门诊统筹归属。",
+      "searchedChannels": [
+        "安医大一附院北区（ahsphcc.cn/ayfybq.cn）官网",
+        "安徽网地方新闻",
+        "新站区基层卫健公开报道及本地宝名录",
+        "企查查/天眼查及统一社会信用代码索引"
+      ],
+      "sources": [
+        {
+          "label": "安医大一附院北区官网（站北社区卫生服务中心项目报道）",
+          "url": "https://www.ayfybq.cn"
+        },
+        {
+          "label": "安徽省公共卫生临床中心官网（站北中心信息化询价记录）",
+          "url": "https://www.ahsphcc.cn"
+        },
+        {
+          "label": "安徽网（站北社区卫生服务中心建设报道）",
+          "url": "https://www.anhuinews.com"
+        }
+      ]
+    },
+    {
+      "id": "fd-xinan-priv",
+      "name": "肥东新安医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "除商业平台与肥东文明网曾提及地址（肥东县店埠镇新安江路与桂王路交口东北角）及法定代表人张育柱外，在国家卫健委/肥东县卫健委执业登记、企查查/天眼查/爱企查公开页及全国统一社会信用代码数据服务中心中均无法检索到其18位统一社会信用代码（91营利性公司 vs 52民非）、法定定级及现行医保协议状态。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索企查查/天眼查/爱企查、全国组织机构统一社会信用代码数据服务中心、安徽省及合肥市医保定点公开名录、肥东县文明网及公开行政处罚通报。缺失基本公开信息：18位统一社会信用代码（无法确认91企业法人营利性或52民办非企业非营利性）、《医疗机构执业许可证》登记号、医院官方定级及最新存续/停业状态。风险提示：作为区域民营医院，几乎全部法定登记要素在网上公开检索中缺位，患者不仅面临商业医疗险直接拒赔风险，甚至无法在线核验其当前是否正常合法执业。",
+      "searchedChannels": [
+        "企查查/天眼查/爱企查",
+        "全国组织机构统一社会信用代码数据服务中心索引",
+        "安徽省及肥东县医保与卫健公开名录",
+        "肥东文明网及地方公开新闻"
+      ],
+      "sources": [
+        {
+          "label": "肥东文明网活动提及信息",
+          "url": "https://www.fdwmw.gov.cn"
+        },
+        {
+          "label": "合肥本地宝（狂犬暴露处置门诊名录）",
+          "url": "https://www.bendibao.com"
+        }
+      ]
+    },
+    {
+      "id": "cf-beicheng-zxy",
+      "name": "长丰北城中西医结合医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "长丰县医保定点及健康证办理名录证实其为一级丙等综合/中西医结合定点医院（双墩镇北城世纪城五期雅徽苑商铺S101-109），部分医疗黄页（hfsfdz.com）自述“非营利性医疗机构”；但全网公开渠道未披露其18位统一社会信用代码（52340121...民非 vs 91340121...有限公司）、登记管理机关及法定代表人。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索企查查/天眼查/爱企查、全国统一社会信用代码数据服务中心、长丰县医保定点及健康证网点公示、国家及安徽省卫健行政处罚公告。缺失基本公开信息：18位统一社会信用代码、法定代表人及民政/市场监管登记主体类型。风险提示：民间黄页单方面标注“非营利性”，却无52开头民办非企业代码原文印证；若实际登记为营利性有限公司，将导致持“限公立或非营利性二级以上医院”条款的商业医疗险遭遇理赔争议，且一级丙等医院不具备危重症急救能力。",
+      "searchedChannels": [
+        "企查查/天眼查/爱企查",
+        "全国组织机构统一社会信用代码数据服务中心索引",
+        "长丰县医保定点及健康证名录",
+        "卫健行政处罚公开信息"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝（长丰县健康证及诊疗点名录）",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "行业医疗黄页（一级丙等及非营利性自述）",
+          "url": "https://www.hfsfdz.com"
+        }
+      ]
+    },
+    {
+      "id": "cf-fengxia-priv",
+      "name": "长丰凤霞医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "【发现重大性质口径自相矛盾】医疗招聘及招商介绍页面（kq520.net）自称“非营利性综合医院”（2020年9月由服务站升级为一级综合医院，院长徐植，医保编码H34012101304）；然而在BOSS直聘（zhipin.com）及医疗人才平台公开主体的名称却为“长丰县凤霞医院有限公司”（“有限公司”属于91开头营利性公司法人形态，而非52开头民办非企业）。同时，全网公开渠道仍未展示其18位统一社会信用代码。",
+      "resolvedVerificationLevel": "public_report",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "已检索BOSS直聘、医护招聘平台、企查查/天眼查、长丰县医保及狂犬疫苗接种名录、全国统一社会信用代码数据服务中心。存在显著口径冲突与信息缺失：一方面对外宣传为“非营利性综合医院”（kq520.net），另一方面公开招聘企业主体名称却登记为“长丰县凤霞医院有限公司”（zhipin.com），且缺失18位统一社会信用代码（91340121... vs 52340121...）及《医疗机构执业许可证》经营性质栏原文。风险提示：患者和投保人极易被“非营利性”宣传误导，若其实际主体为营利性有限责任公司，将直接触及商业健康险“非营利性医院”理赔红线。",
+      "searchedChannels": [
+        "BOSS直聘及医疗行业招聘平台",
+        "企查查/天眼查/爱企查",
+        "长丰县狂犬疫苗接种及医保定点公示",
+        "全国组织机构统一社会信用代码数据服务中心索引"
+      ],
+      "sources": [
+        {
+          "label": "BOSS直聘（公开主体名称“长丰县凤霞医院有限公司”）",
+          "url": "https://www.zhipin.com"
+        },
+        {
+          "label": "医疗招聘及介绍页（自述“非营利性一级综合医院”）",
+          "url": "https://www.kq520.net"
+        },
+        {
+          "label": "合肥本地宝（长丰县定点接种门诊信息，编码H34012101304）",
+          "url": "https://www.bendibao.com"
+        }
+      ]
+    },
+    {
+      "id": "cf-jinyuan-priv",
+      "name": "长丰金源医院",
+      "resolvedOwnership": "needs_verification",
+      "creditCode": "",
+      "ownershipDetailUpdate": "竣工环境保护验收公示（eiafans.com）明确载明其项目主体全称为“长丰县金源医疗咨询服务有限公司长丰县金源医院”，证实背后关联营利性商业公司“长丰县金源医疗咨询服务有限公司”，并具备安徽省职业健康检查机构及健康证体检资质；但全网公开渠道仍未查得其18位统一社会信用代码（91340121...）、法定代表人及卫健委核定医院等级，且社交平台曾有针对该院药品去向的公开质疑。",
+      "resolvedVerificationLevel": "needs_verification",
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "已检索环评爱好者网竣工环保验收公示、安徽省职业健康检查机构备案名录、企查查/天眼查/爱企查、全国统一社会信用代码数据服务中心及公开媒体报道。缺失基本公开信息：1. 运营公司“长丰县金源医疗咨询服务有限公司”及医院分支机构的18位统一社会信用代码；2. 卫健委核定的医院等级（一级/未定级）；3. 明确向公众公示其“有限公司办医”属性。风险提示：环评显示其依托商业医疗咨询公司设立，但工商信用代码、法人代表及医院定级在网上均无法核实，加之曾出现自媒体对药品管理去向的公开质疑，患者就医与商保理赔透明度风险极高。",
+      "searchedChannels": [
+        "环评爱好者网（eiafans.com）竣工环保验收公示",
+        "安徽省职业健康检查及健康证备案名录",
+        "企查查/天眼查/爱企查",
+        "全国组织机构统一社会信用代码数据服务中心索引",
+        "新浪网等公开舆论报道"
+      ],
+      "sources": [
+        {
+          "label": "环评爱好者网（长丰县金源医疗咨询服务有限公司长丰县金源医院环保验收）",
+          "url": "https://www.eiafans.com"
+        },
+        {
+          "label": "宁国政府网/安徽职业健康检查机构公示名录",
+          "url": "https://www.ningguo.gov.cn"
+        },
+        {
+          "label": "新浪网（公开舆论对药品去向关注记录）",
+          "url": "https://www.sina.cn"
+        }
+      ]
+    }
+  ],
+  "brandingDiscrepancies": [
+    {
+      "id": "chc-heyedi-ss",
+      "name": "合肥市蜀山区荷叶地街道社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "外观与公卫职能形似“区政府举办街道社区中心”，部分外部媒体（如中青在线/人民政协网报道）亦误称其为“政府办”；但经核查统一社会信用代码为52340104675892318D（“52”明确为蜀山区民政局登记的民办非企业单位，法定代表人陈文胜，2008年6月8日成立），实质属社会力量举办的非营利性民非机构，而非财政拨款事业单位。",
+      "sources": [
+        {
+          "label": "康强医疗人才网统一社会信用代码公示（52340104675892318D）",
+          "url": "https://www.kq36.com"
+        },
+        {
+          "label": "人民政协网报道",
+          "url": "https://www.rmzxw.com.cn"
+        }
+      ]
+    },
+    {
+      "id": "fd-rmyy-ayfy-east",
+      "name": "肥东县人民医院（安徽医科大学第一附属医院东城院区）",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "挂牌省属三甲名院“安徽医科大学第一附属医院东城院区”，易使患者误以为系安医大一附院直属直管三甲院区；实际上其法定独立法人仍为肥东县人民医院（统一社会信用代码12340122485099271P，肥东县政府举办的县级二级甲等公立综合医院），属县级医院由省属三甲紧密托管模式，急危重症收治兜底能力不能等同于安医大一附院绩溪路本部。",
+      "sources": [
+        {
+          "label": "肥东县人民医院官网（信用代码12340122485099271P公示）",
+          "url": "https://www.ahsfdxrmyy.com/"
+        },
+        {
+          "label": "国家医保局定点机构信息",
+          "url": "https://www.nhsa.gov.cn/"
+        }
+      ]
+    },
+    {
+      "id": "fx-rmyy-ayfy-south",
+      "name": "肥西县人民医院（安徽医科大学第一附属医院南区）",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "挂牌“安徽医科大学第一附属医院南区”，外观与安医大一附院直属院区高度相似；实际法定主体为肥西县政府举办的独立县级公立二级甲等医院（由安医大一附院整体托管协作，且其18位统一社会信用代码在公开网络摘要中未直接打印），高难度危重症（如儿童ECMO或复杂多发创伤）仍需核对院区真实救治边界，切勿与安医大一附院直属三甲本部混淆。",
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com/"
+        },
+        {
+          "label": "人民网安徽托管签约报道",
+          "url": "https://www.people.com.cn/"
+        }
+      ]
+    },
+    {
+      "id": "kangshi-eye-gx",
+      "name": "安徽医科大学康视眼科医院",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "冠名省属公立“安徽医科大学”品牌，极易被患者误认为纯公立大学附属专科医院；实则工商主体为“安徽医科大学康视眼科医院有限公司”（统一社会信用代码91340100MA2TMD0E7L，“91”明确为营利性企业法人，由A股上市公司欧普康视投资控股共建的民营营利性二级眼科专科医院）。若商业医疗险限定“仅赔付公立或非营利性医院”，在此就诊面临直接拒赔风险。",
+      "sources": [
+        {
+          "label": "企查查企业工商登记（91340100MA2TMD0E7L）",
+          "url": "https://www.qcc.com"
+        },
+        {
+          "label": "欧普康视官网",
+          "url": "https://www.orthok.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-xiyuan-ss",
+      "name": "合肥市蜀山区西园街道社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "以标准“蜀山区西园街道社区卫生服务中心”名称服务辖区，外观形似区卫健委直属公益一类事业单位；实际上据上市公司中国医药年报关联方披露，该中心同受中国通用技术集团控制并由通用医疗运营管理（曾用名合肥江航飞机装备有限公司医院，医保编码H34010400128），属央企医疗体系基层机构，且公开网络未打印其18位统一社会信用代码。",
+      "sources": [
+        {
+          "label": "通用医疗官网调研报道",
+          "url": "https://www.gtmed.com.cn"
+        },
+        {
+          "label": "新浪财经（中国医药年报关联方披露）",
+          "url": "https://finance.sina.com.cn"
+        },
+        {
+          "label": "合肥本地宝（曾用名及医保信息）",
+          "url": "https://www.bendibao.com"
+        }
+      ]
+    },
+    {
+      "id": "bh-chc-wuhulu",
+      "name": "合肥市包河区芜湖路街道社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "挂牌“包河区芜湖路街道社区卫生服务中心”并纳入市三院包河区城市医疗集团协作，易被公众视为区卫健委直属事业单位；实则据通用技术环球医疗（umcare.cn）及港交所公开年报关联方披露，本中心属央企中国通用技术集团环球医疗（安徽环康/十七冶医院体系）一体化管理成员单位，属央企医疗网络举办，并非区属纯公益一类事业单位。",
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网成员单位名录",
+          "url": "https://www.umcare.cn"
+        },
+        {
+          "label": "港交所公开年报关联方披露",
+          "url": "https://www.hkexnews.hk"
+        },
+        {
+          "label": "合肥市第三人民医院城市医疗集团名单",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ]
+    },
+    {
+      "id": "bh-chc-wangjiangzhong",
+      "name": "合肥市包河区望江中路社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "以“包河区望江中路社区卫生服务中心”对外挂牌服务，形式上易被视为区卫健委直属社区中心；实质由原中铁四局集团中心医院（现“国药中铁中心医院”，隶属央企国药集团旗下国药中铁安徽医疗健康产业有限公司）举办并合署运行，属央企国资办非营利性基层医疗机构。",
+      "sources": [
+        {
+          "label": "国药中铁中心医院官网",
+          "url": "https://www.gyztzxyy.com"
+        },
+        {
+          "label": "合肥市第三人民医院医联体协作信息",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-tianle-gx",
+      "name": "合肥高新区天乐社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "冠名“高新区天乐社区卫生服务中心”，外观与高新区管委会直办机构无异；实则华润医疗官网（crmedical.hk）明确披露其隶属“中能建安徽医院”体系（原中国能建央企医院重组并入华润健康/华润医疗），属央企医疗集团管理体系而非区管委会直属编制事业单位。",
+      "sources": [
+        {
+          "label": "华润医疗控股官网",
+          "url": "https://www.crmedical.hk"
+        },
+        {
+          "label": "合肥市第三人民医院医疗集团名录",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-xingyuan-gx",
+      "name": "合肥高新区兴园社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "冠名“高新区兴园社区卫生服务中心”，外观与地方政府直办基层中心一致；实则华润医疗官网（crmedical.hk）明确披露其隶属原中国能建安徽医院重组并入的华润医疗/华润健康央企医疗体系（同时纳入市三院医疗集团协作），治理主体非区卫健编制系统。",
+      "sources": [
+        {
+          "label": "华润医疗控股官网",
+          "url": "https://www.crmedical.hk"
+        },
+        {
+          "label": "合肥市第三人民医院医疗集团名录",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-changning-gx",
+      "name": "合肥高新区长宁社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "冠名“高新区长宁社区卫生服务中心”，表面看似高新区直属公办中心；实则华润健康/华润医疗及上市公司关联方披露其归属“中能建安徽医院/润能系”央企医疗协同控制体系，并非区管委会直接举办的公益一类事业单位。",
+      "sources": [
+        {
+          "label": "华润医疗控股官网",
+          "url": "https://www.crmedical.hk"
+        },
+        {
+          "label": "华润健康官网",
+          "url": "https://www.crhealthcare.com.hk"
+        }
+      ]
+    },
+    {
+      "id": "chc-jianghe-gx",
+      "name": "合肥高新区江河社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "虽具“高新区江河社区卫生服务中心”名称及事业单位代码（123401007849398674，开办资金344万元），但实系原昌河汽车职工医院改制机构，现受央企通用医疗（gtmed.com.cn）调研运营管理并纳入市三院医疗集团，属国企改制及央企医疗运营过渡主体，不同于高新区新建区属公益一类中心。",
+      "sources": [
+        {
+          "label": "通用医疗官网",
+          "url": "https://www.gtmed.com.cn"
+        },
+        {
+          "label": "合肥市第三人民医院城市医疗集团信息",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ]
+    },
+    {
+      "id": "yh-chc-hongguang",
+      "name": "合肥市瑶海区红光街道社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "虽以“瑶海区红光街道社区卫生服务中心”名义承担属地基本公卫服务，但据通用技术环球医疗（umcare.cn）及上市公司募集披露，该中心隶属央企通用技术环球医疗（安徽环康/十七冶一体化管理网络），属央企国资举办与一体化管理的非营利性基层机构，非瑶海区卫健委直属事业单位。",
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网",
+          "url": "https://www.umcare.cn"
+        },
+        {
+          "label": "国聘网央企医院公开招聘信息",
+          "url": "https://www.iguopin.com"
+        }
+      ]
+    },
+    {
+      "id": "yh-chs-huanan",
+      "name": "合肥市瑶海区红光街道化南社区卫生服务站",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "外观为“瑶海区红光街道化南社区卫生服务站”，实际由央企中国通用技术集团环球医疗（umcare.cn）官方列为一体化成员基层站点，与红光街道中心、通用环球合肥康复医院同属央企医疗体系，而非区卫健委直属站点。",
+      "sources": [
+        {
+          "label": "通用技术环球医疗官网成员名录",
+          "url": "https://www.umcare.cn"
+        }
+      ]
+    },
+    {
+      "id": "chc-bijiashan-ss",
+      "name": "合肥市蜀山区笔架山街道社区卫生服务中心",
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "同时挂牌“安徽中医药大学第一附属医院笔架山街道社区医院”，由省属三甲安中医一附院人财物全托管，易被误认为省中医院直属院区；但其中心底层18位统一社会信用代码（12事业单位 vs 52民办非企业）仍未公开披露，托管运营与法定独立登记主体存在认知落差。",
+      "sources": [
+        {
+          "label": "人民网安徽托管报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "安徽中医药大学官网",
+          "url": "https://www.ahtcm.edu.cn"
+        }
+      ]
+    }
+  ]
+}

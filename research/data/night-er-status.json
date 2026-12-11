@@ -1,0 +1,1211 @@
+{
+  "generatedAt": "2026-12-10",
+  "nightWindow": "22:00-07:00",
+  "summary": {
+    "nightErCampusesTotal": 42,
+    "byNightStatus": {
+      "confirmed_24h_full": 19,
+      "confirmed_24h_adult_only": 4,
+      "confirmed_24h_specialty": 12,
+      "confirmed_closed_at_night": 2,
+      "needs_phone_check": 5
+    },
+    "gapAuditTotal": 17,
+    "byGapOutcome": {
+      "resolved_official": 3,
+      "partially_resolved_needs_verification": 14
+    }
+  },
+  "nightErCampuses": [
+    {
+      "id": "ustc-main",
+      "name": "中国科学技术大学附属第一医院（总院）",
+      "district": "庐阳区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62283114 / 0551-62283120",
+      "nightNotes": "全天候24小时成人与儿科综合急诊、急诊CT、检验、输血与急诊手术齐备，具备成人与儿童ECMO能力。",
+      "sources": [
+        {"label": "中科大附一院官网", "url": "https://www.ahslyy.com.cn"}
+      ]
+    },
+    {
+      "id": "ustc-south",
+      "name": "中国科学技术大学附属第一医院（南区）",
+      "district": "政务区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_adult_only",
+      "adultEr24h": true,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62284132 / 0551-62284067",
+      "nightNotes": "【重点避坑】不设独立的儿科急诊！仅针对成人心脑血管（胸痛/卒中/主动脉夹层）及综合成人急症提供24小时急诊与CT检查。",
+      "sources": [
+        {"label": "中科大附一院官网", "url": "https://www.ahslyy.com.cn"}
+      ]
+    },
+    {
+      "id": "ustc-north",
+      "name": "中国科学技术大学附属第一医院（北区）",
+      "district": "长丰县",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62224100 / 0551-62224094",
+      "nightNotes": "国家创伤区域医疗中心，已正式开放24小时成人急诊与24小时儿科急诊（门诊2楼5区），24小时急诊CT与创伤手术齐备。",
+      "sources": [
+        {"label": "中科大附一院官网", "url": "https://www.ahslyy.com.cn"},
+        {"label": "新浪安徽北区24h儿科急诊报道", "url": "https://www.sina.com.cn"}
+      ]
+    },
+    {
+      "id": "ustc-west",
+      "name": "中国科学技术大学附属第一医院 西区（安徽省肿瘤医院）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": true,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "tumor",
+      "erPhone": "0551-65327777",
+      "nightNotes": "设急诊科、120接诊点与24小时急诊CT，但定位肿瘤专科；未常态化开设社会普通儿科夜间急诊（院内儿科主要收治儿童血液肿瘤）。",
+      "sources": [
+        {"label": "中科大附一院官网", "url": "https://www.ahslyy.com.cn"},
+        {"label": "安徽省医院协会", "url": "https://www.ahyyxh.com"}
+      ]
+    },
+    {
+      "id": "ustc-infection",
+      "name": "中国科学技术大学附属第一医院（感染病院/合肥市传染病医院）",
+      "district": "包河区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": "needs_phone_check",
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "tumor",
+      "erPhone": "0551-63362999",
+      "nightNotes": "重大传染病定点收治院区，非普通社会大众外伤或心脑急诊院区；发热门诊/传染病急诊夜间接诊须提前致电核实。",
+      "sources": [
+        {"label": "中科大附一院官网", "url": "https://www.ahslyy.com.cn"}
+      ]
+    },
+    {
+      "id": "ayfy-jixi",
+      "name": "安徽医科大学第一附属医院（绩溪路院区/本部）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62923373",
+      "nightNotes": "门诊二楼设急诊儿科与输液厅，24小时成人与儿科急诊、急诊CT、急诊检验、血库及急诊手术全覆盖。",
+      "sources": [
+        {"label": "安医大一附院官网", "url": "https://www.ayfy.com"}
+      ]
+    },
+    {
+      "id": "ayfy-gaoxin",
+      "name": "安徽医科大学第一附属医院（高新院区）",
+      "district": "高新区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-65908549",
+      "nightNotes": "24小时综合急诊、急诊CT与检验药房开放，夜间儿童突发急症由急诊体系接诊，极低龄危重PICU/ECMO仍以绩溪路本部及省儿童医院为主。",
+      "sources": [
+        {"label": "安医大一附院官网", "url": "https://www.ayfy.com"}
+      ]
+    },
+    {
+      "id": "ayfy-north",
+      "name": "安徽医科大学第一附属医院（北区/安徽省公共卫生临床中心）",
+      "district": "新站区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-66332120",
+      "nightNotes": "门诊大楼1-2层设独立急诊医学科，24小时急诊CT/检验/抢救全天候运行，夜间值班儿科协同处理儿童常见急症。",
+      "sources": [
+        {"label": "安徽省公共卫生临床中心官网", "url": "https://www.ahsphcc.cn"}
+      ]
+    },
+    {
+      "id": "ayfy-south",
+      "name": "安徽医科大学第一附属医院（南区/肥西县人民医院）",
+      "district": "肥西县",
+      "level": "三甲",
+      "ownership": "public_hospital_managed",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-63236777",
+      "nightNotes": "县域综合24小时急诊及配套急诊CT/检验开放；无独立儿童ECMO/PICU，极危重患儿须向上转诊。",
+      "sources": [
+        {"label": "安医大一附院官网", "url": "https://www.ayfy.com"}
+      ]
+    },
+    {
+      "id": "ay2f-furong",
+      "name": "安徽医科大学第二附属医院（芙蓉路院区）",
+      "district": "经开区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-63869500",
+      "nightNotes": "7×24小时急诊内/外/儿科及急诊CT、检验、24小时输血科血库、急诊手术室全部常态化运行。",
+      "sources": [
+        {"label": "安医大二附院公开急诊信息", "url": "https://www.lehuo361.com"}
+      ]
+    },
+    {
+      "id": "ahch-wangjiang",
+      "name": "安徽省儿童医院（望江东路本院）",
+      "district": "包河区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "pediatric",
+      "erPhone": "0551-62237114 / 0551-62237028",
+      "nightNotes": "24小时儿科急诊（含内科/外科/创伤）、24小时急诊CT与检验、24小时急诊手术、PICU/NICU与儿童ECMO全面待命。",
+      "sources": [
+        {"label": "丁香园/公开急诊资料", "url": "https://www.dxy.cn"}
+      ]
+    },
+    {
+      "id": "ahch-shenzhen",
+      "name": "安徽省儿童医院（深圳路总院）",
+      "district": "肥西县",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "pediatric",
+      "erPhone": "0551-63293091 / 0551-63293033",
+      "nightNotes": "国家儿童区域医疗中心新总院，设24小时儿科急诊、产儿一体化急诊、24小时CT检验、急诊手术与PICU/NICU/ECMO。",
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心/省儿童医院公开信息", "url": "https://www.hffy.com"}
+      ]
+    },
+    {
+      "id": "ahch-sanlian",
+      "name": "安徽省儿童医院（三里庵院区/西区）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "needs_phone_check",
+      "adultEr24h": false,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": false,
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "pediatric",
+      "erPhone": "0551-65172057",
+      "nightNotes": "公开仅见西区门诊咨询电话 0551-65172057，深夜 22:00 后是否持续开放急诊及夜间CT/检验未见官方明示，务必先致电确认；无PICU/ECMO病房。",
+      "sources": [
+        {"label": "安徽健康网/公开院区信息", "url": "https://www.ahjk.com"}
+      ]
+    },
+    {
+      "id": "hfsy-huaihe",
+      "name": "合肥市第一人民医院（淮河路院区/本部）",
+      "district": "庐阳区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_adult_only",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62181616 / 总值班 0551-62183120",
+      "nightNotes": "【儿科重点提示】本部24小时成人急诊与急诊CT正常开放，但官网明确医院儿科及儿科急诊、新生儿病区主要设在滨湖院区，本部夜间儿科接诊须致电核实。",
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"}
+      ]
+    },
+    {
+      "id": "hfsy-binhu",
+      "name": "合肥市第一人民医院（滨湖院区/滨湖医院）",
+      "district": "滨湖新区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-82137015 / 总值班 0551-82138120",
+      "nightNotes": "24小时成人综合急诊 + 儿科门急诊及夜专家门诊开放，24小时急诊CT、检验、手术与NICU/成人ECMO齐备。",
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"}
+      ]
+    },
+    {
+      "id": "hfsy-shushan",
+      "name": "合肥市第一人民医院（蜀山分院）",
+      "district": "蜀山区",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "nightStatus": "needs_phone_check",
+      "adultEr24h": "needs_phone_check",
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62182803",
+      "nightNotes": "公开渠道未见分院深夜 22:00 后急诊排班及夜间急诊CT/手术明细，夜间出行前务必致电分院或总院值班电话确认。",
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"}
+      ]
+    },
+    {
+      "id": "hfey-heping",
+      "name": "合肥市第二人民医院（和平路院区/本部）",
+      "district": "瑶海区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62203666",
+      "nightNotes": "城东急救中心，24小时成人与儿科急诊、急诊CT与磁共振全天候保障。",
+      "sources": [
+        {"label": "安徽省医院协会", "url": "https://www.ahyyxh.com"}
+      ]
+    },
+    {
+      "id": "hfey-guangde",
+      "name": "合肥市第二人民医院（广德路院区/新区）",
+      "district": "瑶海区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62965102 / 0551-62965470",
+      "nightNotes": "明确公示儿科提供周一至周日全天24小时急诊服务，成人综合急诊、急诊CT、血库与急诊手术齐备。",
+      "sources": [
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "hfsanyuan-wangjiang",
+      "name": "合肥市第三人民医院（望江路院区/老院区）",
+      "district": "包河区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_adult_only",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-63669099",
+      "nightNotes": "设24小时成人综合急诊与急诊CT，夜间儿科急诊值班安排需提前致电 0551-63669099 确认（危重患儿可东行至望江东路39号省儿童医院）。",
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ]
+    },
+    {
+      "id": "hfsanyuan-shanghai",
+      "name": "合肥市第三人民医院（上海路院区/新区）",
+      "district": "包河区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_adult_only",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-68998120",
+      "nightNotes": "24小时成人急诊（胸痛/卒中专线）与急诊CT检验运行；夜间儿科急诊排班动态调整，须先致电 0551-68998120 确认。",
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"}
+      ]
+    },
+    {
+      "id": "hffy-yimin",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 益民街总院）",
+      "district": "庐阳区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "obstetrics_neonatal",
+      "erPhone": "0551-69118199 / 0551-69118719",
+      "nightNotes": "提供24小时妇产科、新生儿及儿科门急诊；非成人全科综合急诊（成人心脑外伤勿前往）。",
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心官网", "url": "https://www.hffy.com"}
+      ]
+    },
+    {
+      "id": "hffy-west",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 西区）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "obstetrics_neonatal",
+      "erPhone": "0551-62160159",
+      "nightNotes": "急诊科与产科/分娩中心24小时值守；夜间儿科急诊具体值班配置建议出发前致电 0551-62160159 核实。",
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心官网", "url": "https://www.hffy.com"}
+      ]
+    },
+    {
+      "id": "hffy-east",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 东区）",
+      "district": "瑶海区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "obstetrics_neonatal",
+      "erPhone": "0551-69118599",
+      "nightNotes": "城东妇产与儿科24小时急诊（热线 0551-69118599），非成人全科急诊。",
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心官网", "url": "https://www.hffy.com"}
+      ]
+    },
+    {
+      "id": "hffy-binhu",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院 南区/滨湖院区）",
+      "district": "滨湖新区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "obstetrics_neonatal",
+      "erPhone": "0551-68116199",
+      "nightNotes": "2024年底全面启用南区住院部与24小时急诊热线（0551-68116199），主要服务妇产及新生儿；夜间普通大龄儿童急诊建议先致电核实。",
+      "sources": [
+        {"label": "安徽省妇女儿童医学中心官网", "url": "https://www.hffy.com"}
+      ]
+    },
+    {
+      "id": "ahs2y-dangshan",
+      "name": "安徽省第二人民医院（砀山路主院区）",
+      "district": "瑶海区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-64286009",
+      "nightNotes": "设24小时急诊医学中心、24小时急诊CT、及全天候24小时眼科急诊（0551-64286009）；儿科夜间排班随季节调整，须先电话确认。",
+      "sources": [
+        {"label": "安徽省第二人民医院官网", "url": "https://www.ahs2y.com"}
+      ]
+    },
+    {
+      "id": "ahs2y-huangshan",
+      "name": "安徽省第二人民医院 黄山路院区（南区）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "needs_phone_check",
+      "adultEr24h": "needs_phone_check",
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": false,
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "ophthalmology",
+      "erPhone": "0551-63672548",
+      "nightNotes": "省二院主体急救及24h眼科急诊明确位于砀山路1868号主院区；黄山路南区夜间急诊值班须提前致电南区总值班 0551-63672548 确认。",
+      "sources": [
+        {"label": "安徽省第二人民医院官网", "url": "https://www.ahs2y.com"}
+      ]
+    },
+    {
+      "id": "pla901-changjiang",
+      "name": "联勤保障部队第901医院（原105医院）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-65966247 / 0551-65966510",
+      "nightNotes": "24小时成人与儿科综合急诊、急诊CT、检验与急诊手术室全天候运转。",
+      "sources": [
+        {"label": "公开急诊服务信息", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "ahzy1f-meishan",
+      "name": "安徽中医药大学第一附属医院（安徽省中医院）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62838661",
+      "nightNotes": "24小时急诊科、急诊CT与外科手术开放；深夜纯儿科急症可能并入急诊值班，建议出行前电话确认。",
+      "sources": [
+        {"label": "安徽省中医院公开信息", "url": "https://www.ahzyyg.com"}
+      ]
+    },
+    {
+      "id": "ahzxy-shihe",
+      "name": "安徽省中西医结合医院（史河路）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-62736748",
+      "nightNotes": "24小时急诊开放及急诊CT保障；深夜儿科急诊接诊能力建议先行致电急诊 0551-62736748 核实。",
+      "sources": [
+        {"label": "凤凰网安徽报道", "url": "https://www.ifeng.com"}
+      ]
+    },
+    {
+      "id": "ahchest-jixi",
+      "name": "安徽省胸科医院",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": true,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "chest_cardiac",
+      "erPhone": "0551-63615673",
+      "nightNotes": "设急诊医学科，主要针对胸心外科、呼吸及胸部疾病急症；非综合外伤、脑卒中或普通儿科夜间急诊。",
+      "sources": [
+        {"label": "好大夫在线", "url": "https://www.haodf.com"}
+      ]
+    },
+    {
+      "id": "hfsy4-huangshan",
+      "name": "合肥市第四人民医院（安徽省精神卫生中心）",
+      "district": "蜀山区",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": false,
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "psychiatric",
+      "erPhone": "急诊 0551-63616125 / 心理热线 0551-63666903",
+      "nightNotes": "设24小时精神专科急诊及24小时心理援助热线；无任何躯体创伤或心肺急危重症抢救能力。",
+      "sources": [
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "cas-cancer-yangqiao",
+      "name": "中国科学院合肥肿瘤医院",
+      "district": "蜀山区",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "tumor",
+      "erPhone": "0551-65595169",
+      "nightNotes": "设24小时急诊医学中心（含急诊内科/外科/创伤骨科/儿科亚专科），保障肿瘤急症及周边一般急症，非心肺ECMO中心。",
+      "sources": [
+        {"label": "中科院合肥研究院官网", "url": "https://www.cas.cn"}
+      ]
+    },
+    {
+      "id": "hfkouqiang-changjiang",
+      "name": "合肥市口腔医院（长江中路总院）",
+      "district": "庐阳区",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_specialty",
+      "adultEr24h": false,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": false,
+        "lab24h": false,
+        "bloodBank24h": false,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "dental",
+      "erPhone": "0551-62610053 / 夜间急诊 0551-62673389",
+      "nightNotes": "【合肥市口腔夜间急诊核心点】全院常态化夜间口腔急诊集中于长江中路265号总院北二楼（处理牙外伤/急性牙痛），滨湖院区夜间不开。",
+      "sources": [
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"},
+        {"label": "好大夫在线", "url": "https://www.haodf.com"}
+      ]
+    },
+    {
+      "id": "hfkouqiang-binhu",
+      "name": "合肥市口腔医院（滨湖院区/滨湖总院）",
+      "district": "滨湖新区",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_closed_at_night",
+      "adultEr24h": false,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": false,
+        "lab24h": false,
+        "bloodBank24h": false,
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "dental",
+      "erPhone": "0551-62633117",
+      "nightNotes": "【夜间停诊避坑】夜间口腔急诊不常驻滨湖院区；滨湖夜间牙外伤请前往市一院滨湖院区口腔急诊或驱车至长江中路265号市口腔总院。",
+      "sources": [
+        {"label": "好大夫在线及公开门诊信息", "url": "https://www.haodf.com"}
+      ]
+    },
+    {
+      "id": "boe-hospital",
+      "name": "合肥京东方医院",
+      "district": "新站区",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": true,
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-66981666",
+      "nightNotes": "设120急救分站、24小时急诊医学科与24小时急诊骨科，24小时CT检验手术齐备；深夜儿科急诊具体排班建议先拨 0551-66981666 核实。",
+      "sources": [
+        {"label": "合肥京东方医院官网", "url": "https://hospital.boe.com"}
+      ]
+    },
+    {
+      "id": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "district": "高新区",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "nightStatus": "needs_phone_check",
+      "adultEr24h": false,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": false,
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "pediatric",
+      "erPhone": "0551-63633120 / 0551-63632120",
+      "nightNotes": "民营儿童康复/专科医院，公开未见明确24小时急诊值班表及急诊CT/抢救团队公示；儿童夜间突发高热惊厥或危重症切勿盲目跑空。",
+      "sources": [
+        {"label": "高新区医疗机构公开热线", "url": "https://www.amap.com"}
+      ]
+    },
+    {
+      "id": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "district": "高新区",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "nightStatus": "needs_phone_check",
+      "adultEr24h": "needs_phone_check",
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": "needs_phone_check",
+        "lab24h": "needs_phone_check",
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": "needs_phone_check"
+      },
+      "nightSpecialtyType": "chest_cardiac",
+      "erPhone": "0551-65390777",
+      "nightNotes": "民营非营利心血管专科医院，夜间急性胸痛导管及急诊值守需事先致电 0551-65390777 核实；不收儿童或综合外伤。",
+      "sources": [
+        {"label": "合肥高新心血管病医院官网", "url": "https://www.gaoxinhosp.com"}
+      ]
+    },
+    {
+      "id": "feidong-rmyy",
+      "name": "肥东县人民医院（安医大一附院东城院区）",
+      "district": "肥东县",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-67776006 / 0551-67711120",
+      "nightNotes": "24小时急诊及急诊CT、儿科急诊留观运行；无ECMO与独立PICU。",
+      "sources": [
+        {"label": "肥东县人民医院官网", "url": "https://www.ahsfdxrmyy.com"}
+      ]
+    },
+    {
+      "id": "changfeng-rmyy",
+      "name": "长丰县人民医院",
+      "district": "长丰县",
+      "level": "二级",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-66671097",
+      "nightNotes": "24小时急诊与急诊CT保障；深夜儿科急诊排班需先致电确认，儿童急症亦可直奔双墩中科大附一院北区。",
+      "sources": [
+        {"label": "长丰县人民医院官网", "url": "https://www.cfxrmyy.com"}
+      ]
+    },
+    {
+      "id": "lujiang-rmyy",
+      "name": "庐江县人民医院",
+      "district": "庐江县",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": true,
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "96516 / 本部 0551-87310106 / 东区 0551-82561120",
+      "nightNotes": "急诊医学部24小时运转，设急诊CT、DR、儿科及新生儿24小时急诊。",
+      "sources": [
+        {"label": "庐江县人民医院官网", "url": "https://www.ahljyy.com"}
+      ]
+    },
+    {
+      "id": "chaohu-ayfy",
+      "name": "安徽医科大学附属巢湖医院",
+      "district": "巢湖市",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "nightStatus": "confirmed_24h_full",
+      "adultEr24h": true,
+      "pediatricEr24h": "needs_phone_check",
+      "nightDiagnostics": {
+        "ct24h": true,
+        "lab24h": true,
+        "bloodBank24h": "needs_phone_check",
+        "emergencySurgery24h": true
+      },
+      "nightSpecialtyType": "comprehensive",
+      "erPhone": "0551-82324252",
+      "nightNotes": "巢湖市唯一三甲综合医院，24小时急诊与急诊CT开放；深夜儿科急诊具体值班须先致电总机确认。",
+      "sources": [
+        {"label": "安徽省医院协会", "url": "https://www.ahyyxh.com"}
+      ]
+    },
+    {
+      "id": "zw-tianehu-kq",
+      "name": "安徽天鹅湖口腔医院",
+      "district": "政务区",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "nightStatus": "confirmed_closed_at_night",
+      "adultEr24h": false,
+      "pediatricEr24h": false,
+      "nightDiagnostics": {
+        "ct24h": false,
+        "lab24h": false,
+        "bloodBank24h": false,
+        "emergencySurgery24h": false
+      },
+      "nightSpecialtyType": "dental",
+      "erPhone": "",
+      "nightNotes": "公开营业时间 08:30–18:00，无24小时夜间口腔急诊；夜间牙外伤须至市口腔医院长江中路总院或综合三甲口腔急诊。",
+      "sources": [
+        {"label": "天鹅湖口腔公开资料", "url": "https://www.tehkq.com"}
+      ]
+    }
+  ],
+  "verificationGapResolution": [
+    {
+      "id": "hefei-changhuai-tcm",
+      "name": "合肥长淮中医医院",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "resolved_official",
+      "proposedOwnership": "private_forprofit",
+      "proposedVerificationLevel": "official",
+      "creditCodeOrRegistry": "91340100MA2N16C0XN（合肥长淮中医医院有限公司，有限责任公司/企业法人）",
+      "newFindings": "二轮工商核查确认其注册全称为“合肥长淮中医医院有限公司”，统一社会信用代码 91340100MA2N16C0XN，属于营利性企业法人民营中医医院。",
+      "remainingGap": "无（已消除法人性质缺口）",
+      "sources": [
+        {"label": "企业信用公示记录", "url": "https://www.mywotao.com"}
+      ]
+    },
+    {
+      "id": "zw-tianehu-kq",
+      "name": "安徽天鹅湖口腔医院",
+      "district": "政务区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "resolved_official",
+      "proposedOwnership": "private_forprofit",
+      "proposedVerificationLevel": "official",
+      "creditCodeOrRegistry": "安徽天鹅湖口腔医院股份有限公司（国家二级口腔专科医院）",
+      "newFindings": "官网（tehkq.com）及公开诊疗信息核实其法定主体为“安徽天鹅湖口腔医院股份有限公司”（股份有限公司，营利性民营二级口腔专科），营业时间 08:30–18:00，无夜间24h急诊。",
+      "remainingGap": "18位统一社会信用代码可在国家企业信用信息公示系统复核",
+      "sources": [
+        {"label": "安徽天鹅湖口腔医院官网", "url": "https://www.tehkq.com"},
+        {"label": "平安好医生/公开就诊信息", "url": "https://www.pinganwj.com"}
+      ]
+    },
+    {
+      "id": "chc-aolin-st",
+      "name": "合肥市蜀山区琥珀街道奥林花园社区卫生服务站",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "resolved_official",
+      "proposedOwnership": "private_nonprofit_minfei",
+      "proposedVerificationLevel": "official",
+      "creditCodeOrRegistry": "蜀山区委组织部官网（sszzb.gov.cn）载明为民办非企业单位性质社会组织",
+      "newFindings": "中共合肥市蜀山区委组织部官网（蜀山先锋网 sszzb.gov.cn）明确将其作为蜀山区民办非企业单位（社会组织）报道登记，证实其非政府办公立站点。",
+      "remainingGap": "18位 `52340104...` 代码需通过 chinanpo.mca.gov.cn 实名核验",
+      "sources": [
+        {"label": "蜀山先锋网（蜀山区委组织部）", "url": "https://www.sszzb.gov.cn"}
+      ]
+    },
+    {
+      "id": "ah-redcross-hospital",
+      "name": "安徽省红十字会医院",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未查实（二轮排查澄清：网传第三方聚合页关联的 913401003367688140 实为合肥产投集团代码，已剔除错误关联）",
+      "newFindings": "确认归属安徽省红十字会领导、医保定点二级综合医院；二轮交叉校验识别并排除了一条错误的工商代码关联。",
+      "remainingGap": "需通过国家卫健委 zgcx.nhc.gov.cn 或现场核验《医疗机构执业许可证》所有制形式（事业单位 vs 民办非企业）。",
+      "sources": [
+        {"label": "公开医保医院档案", "url": "https://www.thinkdid.com"}
+      ]
+    },
+    {
+      "id": "chc-sanlian-ss",
+      "name": "合肥市蜀山区三里庵街道社区卫生服务中心",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未查实公开18位代码（但安徽省政府采购“徽采云”电子卖场及公资平台存在作为采购人的公开记录）",
+      "newFindings": "进一步检索确认该中心在安徽省政府采购“徽采云”电子卖场及合肥公资平台有预算采购记录，且属合肥市一院医联体。",
+      "remainingGap": "公开招采摘要未展示18位统一社会信用代码（12340104 vs 52340104），仍须通过 zgcx.nhc.gov.cn / 蜀山区卫健委核验底层法人性质。",
+      "sources": [
+        {"label": "安徽省政府采购公开记录", "url": "https://www.ahggzyjt.com"}
+      ]
+    },
+    {
+      "id": "chc-hupo-ss",
+      "name": "合肥市蜀山区琥珀街道社区卫生服务中心",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未查实公开18位代码",
+      "newFindings": "确认其纳入合肥市一院紧密型城市医疗集团并通过安徽省政府采购电子卖场开展建设采购，但底层法人登记号未公开显示。",
+      "remainingGap": "仍缺18位代码（12 vs 52），待现场查验《医疗机构执业许可证》举办单位栏。",
+      "sources": [
+        {"label": "合肥市第一人民医院官网", "url": "https://www.hfyy.cn"}
+      ]
+    },
+    {
+      "id": "chc-wulidun-ss",
+      "name": "合肥市蜀山区五里墩街道社区卫生服务中心",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "企查查示法定代表人孙成云、开办资金1800万元，18位代码前缀未在公开摘要展示",
+      "newFindings": "在安徽省政府采购电子卖场有采购记录且法定代表人孙成云、开办资金1800万元有公开交叉印证，但仍缺完整18位代码。",
+      "remainingGap": "需现场或向蜀山区卫健委核验其为“12 事业单位”还是“52 民办非企业单位”。",
+      "sources": [
+        {"label": "企查查公开信息", "url": "https://www.qcc.com"},
+        {"label": "中国社区卫生协会表彰公示", "url": "https://www.chs.org.cn"}
+      ]
+    },
+    {
+      "id": "chc-nanqi-ss",
+      "name": "合肥市蜀山区南七街道社区卫生服务中心",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未查实公开18位代码（有安徽省政府采购“徽采云”履约验收记录）",
+      "newFindings": "在徽采云/安徽合肥公共资源交易电子服务系统有网上超市采购履约记录；同时市三院官网明确下设丁香/洪岗/新华民办服务站。",
+      "remainingGap": "中心本级18位代码（12 vs 52）仍待通过 zgcx.nhc.gov.cn 或蜀山区卫健委核实。",
+      "sources": [
+        {"label": "合肥市第三人民医院官网", "url": "https://www.ahhfsy.cn"},
+        {"label": "公开招标采购验收记录", "url": "https://www.jczbw.cn"}
+      ]
+    },
+    {
+      "id": "chc-anjuyuan-st",
+      "name": "合肥市蜀山区西园街道安居苑社区卫生服务站",
+      "district": "蜀山区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未查实公开18位代码",
+      "newFindings": "多平台地址信息确认为西园街道安居苑社区服务站点，但未在组织部或社会组织平台找到明确的民非 vs 中心直办定性文件。",
+      "remainingGap": "待现场查看执业许可证或向西园街道社区中心（通用医疗）核实属中心下设直办站还是民办合作站。",
+      "sources": [
+        {"label": "名录集公开信息", "url": "https://www.mingluji.com"}
+      ]
+    },
+    {
+      "id": "gaoxin-cardio",
+      "name": "合肥高新心血管病医院",
+      "district": "高新区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "private_nonprofit_minfei",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "民营非营利性三级心血管专科医院（乐普医疗旗下）",
+      "newFindings": "核实其公开咨询渠道（gaoxinhosp.com / 0551-65390777），但其夜间 22:00 后急诊导管室及普通急性胸痛急诊接诊边界未在公开网页列明。",
+      "remainingGap": "须致电 0551-65390777 核实夜间急性胸痛/ECMO值班规则。",
+      "sources": [
+        {"label": "合肥高新心血管病医院官网", "url": "https://www.gaoxinhosp.com"}
+      ]
+    },
+    {
+      "id": "jinse-tongnian",
+      "name": "合肥金色童年儿童医院",
+      "district": "高新区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "private_nonprofit_minfei",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "民营非营利性二级儿童专科医院",
+      "newFindings": "确认热线 0551-63633120 / 63632120，公开信息未见 24 小时夜间急诊值班表及危重症呼吸机 PICU 床位官方公示。",
+      "remainingGap": "须向国家卫健委执业登记库或 0551-12320 核实其夜间急诊开放时间及 PICU 实际抢救资质。",
+      "sources": [
+        {"label": "公开医疗机构信息", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "yh-chc-chezhan",
+      "name": "合肥市瑶海区车站街道社区卫生服务中心",
+      "district": "瑶海区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "public_gov",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "瑶海区历史公立街道中心（明光路274号）",
+      "newFindings": "原车站街道整建制并入胜利路街道后，2026年区划继续调整（明光路与胜利路合并为淮浦街道），公开未见最新执业牌照更名公示。",
+      "remainingGap": "待向瑶海区卫健委核实明光路274号网点最新执业登记名称与隶属。",
+      "sources": [
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "xz-chc-zhanbei",
+      "name": "合肥新站区站北社区卫生服务中心（规划及分中心服务单元）",
+      "district": "新站区",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "未见独立事业法人登记单列",
+      "newFindings": "存在安医大一附院北区协同三十头中心实施站北分中心共建与无独立法人单列两类报道，二轮检索仍未见新设独立许可证。",
+      "remainingGap": "需向新站区社会发展局或安医大一附院北区确认是否已获独立机构批复。",
+      "sources": [
+        {"label": "中安在线报道", "url": "https://www.anhuinews.com"}
+      ]
+    },
+    {
+      "id": "fd-xinan-priv",
+      "name": "肥东新安医院",
+      "district": "肥东县",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "法定代表人张育柱（地址：肥东县新安江路与桂王路交口东北角）",
+      "newFindings": "公开资料确认法定代表人张育柱及详细地址，系民营综合医院（一/二级序列）。",
+      "remainingGap": "未查实18位代码，待区分“91 企业有限公司营利性”与“52 民办非企业非营利性”。",
+      "sources": [
+        {"label": "公开机构信息", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "cf-beicheng-zxy",
+      "name": "长丰北城中西医结合医院",
+      "district": "长丰县",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "医保定点定级为一级丙等（代码 H340121...）",
+      "newFindings": "二轮核查确认其在长丰县医保定点列表中定级为“一级丙等”综合医院，地址双墩镇兴盛路与康乐路交口。",
+      "remainingGap": "仍缺工商/民政18位代码区分营利性公司 vs 民办非企业。",
+      "sources": [
+        {"label": "长丰医保定点公开信息", "url": "https://www.hfsfdz.com"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "cf-fengxia-priv",
+      "name": "长丰凤霞医院",
+      "district": "长丰县",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "公开简介自述为“非营利性综合医院”（待核验民政52代码）",
+      "newFindings": "公开招聘信息自述为双凤经济开发区“非营利性综合医院”（一级综合，含健康体检与医保定点资质）。",
+      "remainingGap": "未取得民政部门 `52340121...` 民办非企业代码原文，仍留待核验。",
+      "sources": [
+        {"label": "医疗招聘公开简介", "url": "https://www.kq520.net"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    },
+    {
+      "id": "cf-jinyuan-priv",
+      "name": "长丰金源医院",
+      "district": "长丰县",
+      "previousStatus": "needs_verification",
+      "round2Outcome": "partially_resolved_needs_verification",
+      "proposedOwnership": "needs_verification",
+      "proposedVerificationLevel": "needs_verification",
+      "creditCodeOrRegistry": "安徽省备案职业健康检查机构（双凤经开区梅冲支路半岛一号）",
+      "newFindings": "核实其经安徽省备案具备职业健康检查机构资质，同时承担健康证与常规门诊服务。",
+      "remainingGap": "仍缺卫健执业评级及工商/民政18位代码（91 vs 52）。",
+      "sources": [
+        {"label": "安徽政务职业体检备案信息", "url": "https://www.ningguo.gov.cn"},
+        {"label": "合肥本地宝", "url": "https://www.bendibao.com"}
+      ]
+    }
+  ]
+}

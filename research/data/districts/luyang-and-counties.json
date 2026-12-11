@@ -1,0 +1,3825 @@
+{
+  "regionGroup": "庐阳区、肥西县、肥东县、长丰县、庐江县、巢湖市",
+  "generatedAt": "2026-12-10",
+  "summary": {
+    "total": 109,
+    "byCategory": {
+      "综合医院": 23,
+      "妇幼保健院": 6,
+      "中医医院": 6,
+      "专科医院": 18,
+      "社区卫生服务中心": 19,
+      "乡镇卫生院": 37
+    },
+    "byOwnership": {
+      "public_gov": 88,
+      "state_enterprise": 2,
+      "private_forprofit": 7,
+      "private_nonprofit_minfei": 6,
+      "public_hospital_managed": 2,
+      "needs_verification": 4
+    }
+  },
+  "institutions": [
+    {
+      "id": "ustc-luyang-main",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）",
+      "aliases": [
+        "安徽省立医院总院",
+        "中科大附一院中区"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属、中国科学技术大学直属三甲公立综合医院",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐阳区庐江路17号",
+      "phone": "0551-62283025",
+      "canDo": [
+        "全科成人及儿科急危重症抢救，具备成人ICU、PICU/NICU及ECMO高级生命支持",
+        "国家级胸痛中心、卒中中心、创伤中心及高危孕产妇救治中心",
+        "全学科高难度手术、肿瘤综合诊疗、器官移植及疑难重症会诊"
+      ],
+      "cannotDo": [
+        "高难度传染病隔离收治需转往其感染病院（包河区繁华大道118号）",
+        "就诊与急诊负荷极高，普通感冒、轻症慢性病开药不建议占用意向抢救资源",
+        "特需门诊/VIP服务及高值自费外购耗材不在常规医保或普通部商保报销范围"
+      ],
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn/"
+        },
+        {
+          "label": "国家疾控/接种机构公开目录",
+          "url": "https://www.chinacdc.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hfsy-huaihe-luyang",
+      "name": "合肥市第一人民医院（淮河路院区）",
+      "aliases": [
+        "合肥市一院本部",
+        "合肥红十字会医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属市级三甲公立综合医院，亦为庐阳区多家社区中心医联体牵头单位",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐阳区淮河路390号",
+      "phone": "0551-62183500",
+      "canDo": [
+        "24小时成人综合急诊急救、ICU重症监护、胸痛/卒中/创伤急诊救治",
+        "各主流内外科住院手术、常规儿科与产科诊疗及体检",
+        "与庐阳区多数街道社区卫生服务中心实行双向转诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童专用ECMO或复杂PICU支持）建议优先对接安徽省儿童医院或中科大附一院",
+        "与滨湖院区（市滨湖医院）分设不同院区，部分大型专科重心在滨湖院区，就诊前需确认科室分布"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院官网",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥市卫健委公开名录",
+          "url": "https://wjw.hefei.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hffy-yimin-luyang",
+      "name": "安徽省妇女儿童医学中心（益民街院区）",
+      "aliases": [
+        "合肥市妇幼保健院总院",
+        "安徽省妇幼保健院（原冠名）"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等妇幼保健院（注：2024年底“安徽省妇幼保健院”牌子调整落户安徽省儿童医院，原益民街院区继续作为安徽省妇女儿童医学中心/合肥市妇幼保健院总院运行）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区益民街15号",
+      "phone": "0551-69118098",
+      "canDo": [
+        "24小时高危孕产妇急诊分娩、产科危重症救治及NICU新生儿重症监护",
+        "妇科肿瘤微创手术、辅助生殖及儿童常见病门诊保健",
+        "注意核实名称变化，勿与深圳路安徽省儿童医院（现同时挂牌安徽省妇幼保健院）混淆院区"
+      ],
+      "cannotDo": [
+        "非成人综合创伤、心脑血管急症（胸痛、脑卒中）救治医院",
+        "不具备成人综合ICU及大型成人普外科/神经外科急诊能力",
+        "大龄儿童极危重症（需PICU/儿童ECMO）建议直接转往安徽省儿童医院"
+      ],
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心/合肥本地宝公示",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "国家疾控/预防接种公开咨询",
+          "url": "https://www.chinacdc.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahtcm-2-luyang",
+      "name": "安徽中医药大学第二附属医院（安徽省针灸医院）",
+      "aliases": [
+        "安徽省针灸医院",
+        "安中医二附院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属三级甲等公立中医专科医院",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市庐阳区寿春路300号（另含六安路205号院门）",
+      "phone": "",
+      "canDo": [
+        "国家级/省级重点针灸康复、脑病科、骨伤疼痛及中西医结合门诊与住院",
+        "常规内科急诊及中风后遗症、颈肩腰腿痛专业康复治疗",
+        "全省/全市职工及居民医保定点住院与门诊慢病"
+      ],
+      "cannotDo": [
+        "非以大型创伤急救、心脏介入PCI或高危产科/PICU为核心的急诊中心",
+        "突发急性胸痛（心梗）、严重多发伤、儿童急危重症请优先选择120就近送往中科大附一院或市一院"
+      ],
+      "sources": [
+        {
+          "label": "丁香园/医院公开等级信息",
+          "url": "https://www.dxy.cn/"
+        },
+        {
+          "label": "安徽本地宝医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wj-anhui-luyang",
+      "name": "中国人民武装警察部队安徽省总队医院（本部）",
+      "aliases": [
+        "武警安徽总队医院",
+        "武警医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "双岗街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "军队/武警系统举办的三级甲等公立综合医院（面向社会开放并纳入地方医保定点；另有包河区金寨路276号南区/体检中心）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市庐阳区长丰路78号",
+      "phone": "",
+      "canDo": [
+        "24小时综合急诊、普通内外科、骨科、心血管、消化及常规重症监护服务",
+        "支持合肥市及省直职工/城乡居民医保及军队保障",
+        "常规住院手术及健康体检"
+      ],
+      "cannotDo": [
+        "不以高危产科及复杂儿童PICU/儿童ECMO见长，儿童危重症建议转省儿童医院或中科大附一院",
+        "高难度器官移植或极罕见疑难杂症建议转省级旗舰三甲中心"
+      ],
+      "sources": [
+        {
+          "label": "武警安徽总队医院公开诊疗指引",
+          "url": "https://www.dxy.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点三甲名单",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hf-stomatology-luyang",
+      "name": "合肥市口腔医院（长江中路院区）",
+      "aliases": [
+        "合肥市口腔医院老院区"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "三孝口街道",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立口腔专科医院老院区（总院已迁设滨湖新区，该院区在合肥医保定点公开名录登记等级为三级丙等）",
+      "commercialInsuranceNote": "属公立三级专科医院，但口腔科常规治疗（洗牙、正畸、种植牙、常规补牙）普遍属多数商业医疗险免责范围，仅意外外伤所致口腔急诊修复部分产品可赔",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区长江中路265号",
+      "phone": "0551-62635920",
+      "canDo": [
+        "口腔颌面外科、牙体牙髓、口腔种植、正畸及儿童牙病专业诊疗",
+        "口腔急性牙痛、颌面部外伤缝合等口腔专科急诊处理"
+      ],
+      "cannotDo": [
+        "非综合急救医院，无法处理心梗、脑卒中、全身多发伤或非口腔系统急危重症",
+        "大型口腔颌面全麻手术及主要住院资源已逐步向滨湖总院倾斜，疑难手术需确认院区排班"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝医保定点三级医院名录",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "易连医疗公开医院信息",
+          "url": "https://www.yilianmeiti.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahtcm-neuro-luyang",
+      "name": "安徽中医药大学神经病学研究所附属医院",
+      "aliases": [
+        "安中医神研所附院",
+        "中国肝豆状核变性中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "三孝口街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽中医药大学直属公立专科医院，医保定点公开等级为二级丙等（国家临床重点专科建设项目单位）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区长江中路357号",
+      "phone": "0551-62837061",
+      "canDo": [
+        "肝豆状核变性（Wilson病）国家级权威专病诊疗、遗传代谢性神经系统疾病诊治",
+        "帕金森病、肌张力障碍、癫痫、脑血管病康复等神经专科诊疗"
+      ],
+      "cannotDo": [
+        "不具备综合24小时急诊科、创伤中心或大型心外科/胸外科/产科能力",
+        "突发急性脑卒中溶栓/取栓时间窗抢救建议直接前往中科大附一院或市一院高级卒中中心"
+      ],
+      "sources": [
+        {
+          "label": "安徽中医药大学官网院系信息",
+          "url": "https://www.ahtcm.edu.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ah-prov-direct-luyang",
+      "name": "安徽省直机关医院（红星路院区）",
+      "aliases": [
+        "安徽省直医院",
+        "安徽省省直机关医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "综合医院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省直机关事务管理配套公立医院（另有滨湖院区位于包河区；公开医保名录曾见二级丙等与一级甲等不同批次登记，以最新执业许可证为准）",
+      "commercialInsuranceNote": "虽为公立医院，但红星路本部在公开名录中多按一级甲等/基层保健门诊运行（部分资料曾列二级丙等），商业医疗险理赔前需核实所就诊院区与保单二级门槛匹配度",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区红星路1号（省委大院内/旁）",
+      "phone": "",
+      "canDo": [
+        "省直机关及周边居民常见内科慢病门诊、基础用药及常规健康体检",
+        "基础中医理疗与慢病随访"
+      ],
+      "cannotDo": [
+        "无大型急危重症抢救室、ICU/PICU及大型外科急诊手术能力",
+        "非面向急症患者的综合急救中心，急症请直奔周边中科大附一院或市一院"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐阳区医保定点名录",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "新疆政务服务网长三角异地医保名录",
+          "url": "https://zwfw.xinjiang.gov.cn/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ah-gov-organ-luyang",
+      "name": "安徽省人民政府机关医院",
+      "aliases": [
+        "省政府机关医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "综合医院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "政府机关所属公立一级医院（医保定点公开登记一级丙等/一级甲等）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区红星路90号",
+      "phone": "0551-62601253",
+      "canDo": [
+        "机关医疗保健、常见病基础门诊及慢性病开药",
+        "省直及市医保定点门诊结算"
+      ],
+      "cannotDo": [
+        "无24小时急诊抢救、ICU/PICU及大型手术住院条件",
+        "达不到商业百万医疗险“二级及以上公立医院”要求"
+      ],
+      "sources": [
+        {
+          "label": "中国医疗保险公开定点名录",
+          "url": "https://www.zgylbx.com/"
+        },
+        {
+          "label": "合肥本地宝庐阳区医保定点名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ayfy-changjiang-opd",
+      "name": "安徽医科大学第一附属医院（长江路门诊部）",
+      "aliases": [
+        "安医大一附院长江路门诊"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "三孝口街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属三甲公立医院（安医大一附院）设立在老城区的非住院门诊部",
+      "commercialInsuranceNote": "隶属三甲公立医院，普通门诊及特检依常规条款判定；注意其仅为门诊部，无普通住院病房",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区长江中路305号",
+      "phone": "",
+      "canDo": [
+        "安医大一附院各专科专家门诊、常规化验与门诊检查开单",
+        "老城区居民复诊开药与专科会诊引导"
+      ],
+      "cannotDo": [
+        "仅为门诊部，无住院病房、无24小时急诊科、无手术室与ICU",
+        "突发急症、需要留观输液抢救或住院手术者切勿前往，应直接去绩溪路本部或中科大附一院"
+      ],
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hf-sports-yunkang",
+      "name": "合肥运康骨科医院（合肥体育医院）",
+      "aliases": [
+        "合肥体育医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "杏花村街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "合肥市属国有企业合肥产投康养集团建设运营的二级骨科/运动医学专科医院（公开报道显示登记为营利性医疗机构，与杏花村街道社区卫生服务中心体医融合共建）",
+      "commercialInsuranceNote": "高风险提示：虽为国企（合肥产投康养集团）投资建设，但在卫健系统登记多为营利性/企业办专科机构，不符合“政府办非营利性公立医院”定义，商业医疗险极可能拒赔",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区北二环与淮北路交口东北角",
+      "phone": "",
+      "canDo": [
+        "运动创伤门诊、骨科、运动康复、中医疼痛科及青少年足脊柱矫形门诊",
+        "慢性病运动干预与体质健康评估"
+      ],
+      "cannotDo": [
+        "非综合三甲急诊中心，不承担严重多发创伤、心梗、卒中或儿科危重症抢救",
+        "虽具市属国企背景但多以营利性医院注册，商业医疗险理赔极易因“非公立非营利”遭拒，自费住院/手术前务必向保司核实"
+      ],
+      "sources": [
+        {
+          "label": "合肥产投康养集团官网",
+          "url": "https://www.chantouky.com/"
+        },
+        {
+          "label": "人民网/凤凰网安徽报道",
+          "url": "https://www.people.com.cn/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-huaan-brain",
+      "name": "合肥华安脑科医院",
+      "aliases": [
+        "华安脑科医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "海棠街道",
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "营利性民营股份制/有限公司医院（工商主体“合肥华安脑科医院有限公司”，按三级专科标准建设，医保公开名录曾登记二级丙等）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区洪河路86号",
+      "phone": "",
+      "canDo": [
+        "神经内科、神经外科、脑血管病、癫痫及神经康复专科诊疗与住院",
+        "高压氧舱、神经电生理检查及脑卒中后遗症康复"
+      ],
+      "cannotDo": [
+        "非公立医院，绝大多数商业保险不报销",
+        "不具备产科、儿科PICU/ECMO及综合多发伤三甲多学科急救团队",
+        "急性缺血性卒中或脑出血黄金抢救时间窗建议优先120送公立高级卒中中心（如中科大附一院、市一院）"
+      ],
+      "sources": [
+        {
+          "label": "安徽新闻网/公开报道",
+          "url": "https://www.anhuinews.com/"
+        },
+        {
+          "label": "合肥本地宝医保定点名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-angel-obgyn",
+      "name": "合肥白领安琪儿妇产医院",
+      "aliases": [
+        "合肥安琪儿医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "双岗街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会办合资/营利性民营妇产专科医院（医保定点名录登记二级甲等，按三级妇产专科规划建设）",
+      "commercialInsuranceNote": "营利性民营专科医院，常规百万医疗险及医保补充险不予赔付（仅高端直付母婴商业险若列入合作网络方可使用）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区濉溪路118号",
+      "phone": "",
+      "canDo": [
+        "产科建档、无痛分娩、LDR家庭产房、剖宫产及产后康复服务",
+        "妇科微创诊疗、儿童常规保健与自费高端体检"
+      ],
+      "cannotDo": [
+        "非公立综合医院，不承担综合成人内科/外科急危重症救治",
+        "高危重度妊娠合并内外科危象（如重度子痫前期伴多脏器衰竭、羊水栓塞需ECMO或大血库）必须第一时间转公立三甲医院"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝医保定点二级医院名录",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "公开医疗导航信息",
+          "url": "https://www.thinkdid.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-phoenix-tumor",
+      "name": "合肥凤凰肿瘤医院",
+      "aliases": [
+        "凤凰肿瘤医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会力量举办的非营利性二级甲等肿瘤专科医院（省市医保定点）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区阜南路10号（市人才市场对面）",
+      "phone": "0551-62631178",
+      "canDo": [
+        "肿瘤内科化疗、放疗、姑息支持及老年肿瘤安宁疗护住院",
+        "纳入省市医保定点常规结算"
+      ],
+      "cannotDo": [
+        "虽登记“非营利性”但属民营非公立，商业保险重疾/医疗险常规拒赔",
+        "无综合24小时急诊科、ICU及高难度复杂胸腹肿瘤根治性外科抢救条件"
+      ],
+      "sources": [
+        {
+          "label": "中国非公立医疗机构协会公开信息",
+          "url": "https://www.cnmia.org/"
+        },
+        {
+          "label": "易连医疗公开机构信息",
+          "url": "https://www.yilianmeiti.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-baihui-hospital",
+      "name": "合肥佰惠医院",
+      "aliases": [
+        "合肥长荣医院",
+        "合肥佰惠长荣医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "林店街道",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "营利性民营二级综合医院（工商主体“合肥佰惠医院有限公司”，隶属上市企业佰泽医疗集团，医保名录曾以原名“合肥长荣医院”登记二级丙等）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区天水路36号",
+      "phone": "0551-69116973",
+      "canDo": [
+        "常见内科、外科、肿瘤康复及老年慢病住院诊疗",
+        "省市医保及异地就医定点结算"
+      ],
+      "cannotDo": [
+        "属营利性民营医院，商业保险常规拒赔",
+        "无三甲级别危重症抢救中心（ICU/PICU/胸痛/卒中绿色通道）能力"
+      ],
+      "sources": [
+        {
+          "label": "佰泽医疗集团官网/合肥佰惠医院",
+          "url": "https://www.hfbwyy.com/"
+        },
+        {
+          "label": "合肥本地宝医保定点二级医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-dongnan-surgery",
+      "name": "安徽合肥东南外科医院",
+      "aliases": [
+        "合肥东南骨科医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "林店街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办非营利性二级专科医院（医保定点名录登记二级丙等）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区阜阳北路948号（阜阳北路与耀远路交口东100米）",
+      "phone": "0551-65566011",
+      "canDo": [
+        "常规骨科、手足显微外科（断指再植等）、普通外科创伤缝合与骨科康复",
+        "省市医保及工伤定点诊疗"
+      ],
+      "cannotDo": [
+        "非公立医院，绝大多数商业医疗险及意外医疗险限制二级及以上公立医院者不予理赔（意外险购前务必核实是否限制公立）",
+        "严重复合伤、合并颅脑/胸腹脏器破裂休克须直转公立三甲创伤中心"
+      ],
+      "sources": [
+        {
+          "label": "合肥东南外科/骨科医院官网",
+          "url": "https://www.dngky.com/"
+        },
+        {
+          "label": "合肥本地宝医保定点二级医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-yibo-gangtai",
+      "name": "合肥医博肛泰肛肠医院",
+      "aliases": [
+        "合肥众好肛肠医院",
+        "合肥肛泰肛肠医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "海棠街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "营利性民营专科医院（工商主体含“有限公司”，医保定点曾以“合肥众好肛肠医院”登记二级丙等）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区蒙城北路392号（海棠花园对面）",
+      "phone": "0551-68676867",
+      "canDo": [
+        "痔疮、肛瘘、肛裂等肛肠外科常规门诊与微创手术",
+        "基础胃肠镜检查与医保定点结算"
+      ],
+      "cannotDo": [
+        "营利性民营医院，商保常规不予报销，且部分自费微创项目费用高需提前询问清单",
+        "消化道大出血休克、急性腹膜炎穿孔或结直肠恶性肿瘤根治建议转三甲公立医院"
+      ],
+      "sources": [
+        {
+          "label": "中国非公立医疗机构协会公开信息",
+          "url": "https://www.cnmia.org/"
+        },
+        {
+          "label": "合肥本地宝医保定点二级医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-xinmin-rehab",
+      "name": "合肥新民康复医院",
+      "aliases": [
+        "原合肥新民医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "双岗街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办非营利性二级康复专科医院（医保定点名录登记二级丙等/二乙）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区荷塘路60号（合瓦路附近）",
+      "phone": "0551-05667667",
+      "canDo": [
+        "脑卒中恢复期、骨科术后康复、老年慢性病康养与中医理疗",
+        "医保定点住院康复结算"
+      ],
+      "cannotDo": [
+        "虽非营利性但非公立，且康复专科医院常在商业医疗险免责条款内",
+        "无急性重症监护（ICU）及急诊抢救手术能力"
+      ],
+      "sources": [
+        {
+          "label": "中国非公立医疗机构协会公开信息",
+          "url": "https://www.cnmia.org/"
+        },
+        {
+          "label": "合肥本地宝医保定点名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-jingu-rehab",
+      "name": "合肥金谷康复医院",
+      "aliases": [
+        "金谷康复医院"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "亳州路街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民办非企业单位性质的非营利性二级康复专科医院（上市公司康华医疗曾披露其为民办非企业单位举办架构，医保定点登记二级丙等）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区亳州路片区（另有报道奥林匹克北路院点，就诊前须核实执业点）",
+      "phone": "",
+      "canDo": [
+        "康复医学、老年病长期护理与医养结合康复治疗",
+        "常规医保定点康复住院"
+      ],
+      "cannotDo": [
+        "民办非企业非公立，商业保险常规拒赔",
+        "无急诊科与急危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "香港交易所上市公司公告披露（民办非企业性质）",
+          "url": "https://www.hkexnews.hk/"
+        },
+        {
+          "label": "合肥本地宝医保定点二级医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hf-meiao-dental-ly",
+      "name": "合肥美奥口腔医院（庐阳院）",
+      "aliases": [
+        "美奥口腔庐阳店"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "海棠街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "全国连锁营利性民营口腔专科医院（二级口腔专科，医保定点部分项目）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区濉溪路254号（财富广场对面东100米）",
+      "phone": "400-150-0001",
+      "canDo": [
+        "牙齿种植、口腔正畸、美学修复及常规牙体牙髓治疗"
+      ],
+      "cannotDo": [
+        "非公立医院，常规商保不赔且种植/正畸等高值项目需全自费",
+        "不具备全身急救、复杂口腔颌面全麻大手术及危重症抢救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐阳区二级专科名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ly-chc-xiaoyaojin",
+      "name": "合肥市庐阳区逍遥津街道社区卫生服务中心",
+      "aliases": [
+        "合肥中医推拿医院",
+        "逍遥津社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（加挂合肥中医推拿医院牌子，合肥市第一人民医院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区寿春路33号（寿春路五巷百花宾馆旁）",
+      "phone": "0551-62652246",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）",
+        "中医推拿理疗、针灸等中医适宜技术特色服务"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "安徽省政府采购/公共招采主体记录",
+          "url": "https://www.xinecai.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-xiaoyaojin2",
+      "name": "合肥市庐阳区逍遥津街道第二社区卫生服务中心",
+      "aliases": [
+        "逍遥津第二社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "逍遥津街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办基层公立医疗机构（医保定点名录登记一级甲等）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区宿州路42号",
+      "phone": "0551-62115021",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝医保定点一级机构名录",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "新疆政务服务网异地医保定点目录",
+          "url": "https://zwfw.xinjiang.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-sanxiaokou",
+      "name": "合肥市庐阳区三孝口街道社区卫生服务中心",
+      "aliases": [
+        "三孝口社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "三孝口街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（医保定点登记一级丙等，市一院医联体单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区金寨路322号（部分业务点位于长江中路300号）",
+      "phone": "0551-62842440",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点及接种咨询名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-bozhoulu",
+      "name": "合肥市庐阳区亳州路街道社区卫生服务中心",
+      "aliases": [
+        "亳州路社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "亳州路街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（医保定点登记一级甲等，市一院医联体单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区亳州路92号（早期登记曾用亳州路205号）",
+      "phone": "0551-63870130",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点及社区医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-shuanggang",
+      "name": "合肥市庐阳区双岗街道社区卫生服务中心",
+      "aliases": [
+        "双岗社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "双岗街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（医保定点登记一级丙等，市一院医联体单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区合瓦路61号",
+      "phone": "0551-65625192",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点及预防接种目录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-haitang",
+      "name": "合肥市庐阳区海棠街道社区卫生服务中心",
+      "aliases": [
+        "海棠社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "海棠街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（市一院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区颖上路58号（临泉路与颖上路交口都市清华C1 / 早期义井路元一滨水城3号楼）",
+      "phone": "0551-65557768",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝预防接种及社区名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-xinglin",
+      "name": "合肥市庐阳区杏林街道社区卫生服务中心",
+      "aliases": [
+        "杏林社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "杏林街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（市一院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区阜阳路372号（临阜阳北路301号）",
+      "phone": "0551-65605950",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝社区卫生服务中心名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-xinghuacun",
+      "name": "合肥市庐阳区杏花村街道社区卫生服务中心",
+      "aliases": [
+        "杏花村社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "杏花村街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（现与合肥产投康养集团运营的合肥体育医院/运康骨科医院在体医融合体系中协同共建开诊）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区砀山路288号（近北二环与淮北路交口合肥体育医院院内协同开诊）",
+      "phone": "0551-65656239",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）",
+        "依托体医融合体提供慢性病运动干预及居家上门专项护理联动"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）",
+        "需注意与同院体医融合的营利性二级骨科专科医院（合肥运康骨科医院）区分诊疗结算主体"
+      ],
+      "sources": [
+        {
+          "label": "合肥产投康养集团公开介绍",
+          "url": "https://www.chantouky.com/"
+        },
+        {
+          "label": "合肥本地宝社区卫生服务中心名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-silihe",
+      "name": "合肥市庐阳区四里河街道社区卫生服务中心",
+      "aliases": [
+        "四里河社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "四里河街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（市一院医联体共建单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区固镇路312号（另见北二环路701号片区服务点记载）",
+      "phone": "0551-63886015",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝社区卫生服务中心名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-lindian",
+      "name": "合肥市庐阳区林店街道社区卫生服务中心",
+      "aliases": [
+        "林店社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "林店街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（市一院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区永幸河路与丽水路交口西南角荣城南苑二期综合楼1号楼（原荣凤苑28栋）",
+      "phone": "0551-62307072",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝及公共资源交易搬迁公示",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-chc-dayang",
+      "name": "合肥市庐阳区大杨镇社区卫生服务中心",
+      "aliases": [
+        "大杨镇卫生院",
+        "大杨社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "大杨镇",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性事业单位（医保定点登记一级丙等，市一院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区四里河路与防汛路交口中铁品园28号楼（原合淮路81号）",
+      "phone": "0551-65715136",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）",
+        "部分狂犬疫苗暴露处置及成人/儿童接种咨询（出发前建议电话0551-65713126核实库存）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝庐阳区社区服务中心目录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ly-thc-sanshigang",
+      "name": "合肥市庐阳区三十岗乡卫生院",
+      "aliases": [
+        "三十岗卫生院",
+        "三十岗乡社区卫生服务中心"
+      ],
+      "district": "庐阳区",
+      "subdistrict": "三十岗乡",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐阳区卫健委举办的政府办公益性乡镇卫生院（市一院医联体合作单位）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐阳区三十岗乡古城路130号",
+      "phone": "0551-65715872",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体名录",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥本地宝防汛/卫生院咨询电话公示",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-ahch-shenzhen",
+      "name": "安徽省儿童医院（深圳路院区/总院）",
+      "aliases": [
+        "安徽省妇女儿童医学中心（行政挂牌“安徽省妇幼保健院”）",
+        "复旦大学附属儿科医院安徽医院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇（紧邻经开区与滨湖科学城板块）",
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属三级甲等公立儿童专科医院（国家儿童区域医疗中心，2024年底“安徽省妇幼保健院”牌子调整落户该院）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市肥西县杭埠河大道（原深圳路）与青龙潭路交口东北角",
+      "phone": "",
+      "canDo": [
+        "全省最高级别儿童急危重症抢救：24小时儿科急诊、PICU、NICU及儿童/新生儿ECMO",
+        "儿童复杂心脏、神经、肿瘤外科手术及新生儿转运急救网络",
+        "逐步拓展妇产孕产专科承接服务"
+      ],
+      "cannotDo": [
+        "非成人内外科综合医院，成人急危重症（心梗、脑卒中、成人创伤）请勿前往",
+        "注意区分该院（位于肥西深圳路）与原合肥市妇幼保健院各院区（位于益民街/长江西路/裕溪路/云谷路）"
+      ],
+      "sources": [
+        {
+          "label": "安徽省儿童医院官方公开信息",
+          "url": "https://wjw.ah.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-rmyy-ayfy-south",
+      "name": "肥西县人民医院（安徽医科大学第一附属医院南区）",
+      "aliases": [
+        "安医大一附院肥西院区",
+        "安医大一附院南区"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "由安徽医科大学第一附属医院整体托管并挂牌“安医大一附院南区/肥西院区”（肥西县政府办县级龙头医院引入省属三甲同质化管理，国家心血管病区域医疗中心依托院区）",
+      "commercialInsuranceNote": "托管后按三甲管理且主体为公立综合医院，常规商业保险普遍认可；极少数严格核查县医院原始执业证等级的保单，至少满足二级及以上公立医院条件",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市肥西县上派镇翡翠路与云谷路/天海路交口（老院区原在上派镇中街路5号，主力已迁新址）",
+      "phone": "0551-8830598",
+      "canDo": [
+        "肥西县域最高级别综合急救：24小时成人急诊、ICU重症监护、心血管及卒中中心",
+        "承接安医大一附院派驻专家门诊、复杂三四级手术与住院诊疗",
+        "县域医共体核心龙头双向转诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童ECMO或复杂PICU支持）建议直接120送往紧邻的安徽省儿童医院深圳路总院",
+        "部分极罕见移植或疑难超大型专科仍需协调绩溪路本部会诊/转诊"
+      ],
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com/"
+        },
+        {
+          "label": "人民网安徽托管签约报道",
+          "url": "https://www.people.com.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-zyy",
+      "name": "肥西县中医院",
+      "aliases": [
+        "肥西中医院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县卫健委举办的县级公立二级甲等中医医院",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市肥西县上派镇巢湖路5号（巢湖西路）",
+      "phone": "0551-68831712",
+      "canDo": [
+        "中医骨伤、针灸推拿康复、常见内外科及中西医结合住院诊疗",
+        "24小时基础急诊与县域居民职工医保定点"
+      ],
+      "cannotDo": [
+        "不具备高级心血管介入（复杂心梗取栓/ECMO）及儿科PICU危重症救治能力",
+        "重型多发伤或急性胸痛卒中优先送安医大一附院南区（肥西县人民医院）"
+      ],
+      "sources": [
+        {
+          "label": "国家医保局公开定点等级名录",
+          "url": "https://www.nhsa.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-fybjy",
+      "name": "肥西县妇幼保健院",
+      "aliases": [
+        "肥西县妇幼保健计划生育服务中心",
+        "肥西县妇幼保健所"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "妇幼保健院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县卫健委举办的县级公立妇幼保健机构（以保健与计生指导为主，具体级次在公开名录中未定级）",
+      "commercialInsuranceNote": "属政府办非营利性公立机构，但《执业许可证》若为未定级或一级，部分严苛百万医疗险可能以未达“二级及以上”拒赔，住院/手术理赔前建议核对保单医院等级要求",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市肥西县上派镇金寨路/三河路周边",
+      "phone": "0551-8841253",
+      "canDo": [
+        "全县孕产妇系统保健管理、产前筛查、儿童保健与两癌筛查",
+        "常规妇科、产科门诊及基础妇幼公共卫生服务"
+      ],
+      "cannotDo": [
+        "高危孕产妇极危重抢救（如前置胎盘大出血、重度子痫）、新生儿NICU/PICU须转三甲综合/妇幼中心",
+        "非综合急诊机构，不接收成人急危重症"
+      ],
+      "sources": [
+        {
+          "label": "中国医疗保险公开机构目录",
+          "url": "https://www.zgylbx.com/"
+        },
+        {
+          "label": "好大夫在线公开信息",
+          "url": "https://www.haodf.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "fx-2nd-rmyy",
+      "name": "肥西县第二人民医院",
+      "aliases": [
+        "肥西县精神卫生防治中心"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县卫健委举办的县级公立二级乙等医院（加挂肥西县精神卫生防治中心，原址在小庙镇，小庙划归蜀山后迁至上派镇）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）（注意：多数商业医疗险对精神类疾病住院有免责条款）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市肥西县上派镇紫石路与散花路交口",
+      "phone": "",
+      "canDo": [
+        "全县精神障碍与心理疾病专业诊疗、住院康复及严重精神障碍社区管理",
+        "基础综合内科门诊服务"
+      ],
+      "cannotDo": [
+        "非综合外科创伤或心脑血管急性急救医院",
+        "重度躯体合并急危重症需转往安医大一附院南区"
+      ],
+      "sources": [
+        {
+          "label": "肥西公共资源交易迁建招标公告",
+          "url": "https://www.fxggzy.cn/"
+        },
+        {
+          "label": "新疆政务服务网异地医保目录",
+          "url": "https://zwfw.xinjiang.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-renkang-priv",
+      "name": "肥西仁康医院",
+      "aliases": [
+        "肥西仁康医院有限公司"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "营利性民营医院（工商注册“肥西仁康医院有限公司”，以男科、妇科及常见微创为主）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县上派镇站前路与潭冲路交叉口",
+      "phone": "",
+      "canDo": [
+        "常见男科、妇科、泌尿生殖及普通常见门诊诊疗"
+      ],
+      "cannotDo": [
+        "营利性民营医院，商业保险常规拒赔；部分特色诊疗自费比例高，需提前索要价目清单",
+        "无任何危重症急救（ICU/PICU/胸痛/卒中）与高危产科救治能力"
+      ],
+      "sources": [
+        {
+          "label": "肥西仁康医院官网",
+          "url": "https://www.fxrk120.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "fx-thc-shangpai",
+      "name": "肥西县上派镇中心卫生院",
+      "aliases": [
+        "肥西县红十字会医院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "上派镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院（承担城区及镇域社区卫生服务，设卫星点及工业园点）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县上派镇人民路",
+      "phone": "0551-62560607",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊",
+        "城区预防接种与健康证体检"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "安徽省政府网基层卫生报道",
+          "url": "https://www.ah.gov.cn/"
+        },
+        {
+          "label": "合肥本地宝卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-taohua",
+      "name": "肥西县桃花镇卫生院",
+      "aliases": [
+        "桃花社区卫生服务中心（分点）"
+      ],
+      "district": "肥西县",
+      "subdistrict": "桃花镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院（承担桃花镇及柏堰科技园片区基本公卫与接种服务）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县桃花镇顺和家园公建9栋（另设柏堰科技园分点）",
+      "phone": "0551-62063121",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝预防接种及卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-sanhe",
+      "name": "肥西县三河镇中心卫生院",
+      "aliases": [
+        "肥西县三河医院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "三河镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县三河镇东街39号",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-guanting",
+      "name": "肥西县官亭镇中心卫生院",
+      "aliases": [
+        "官亭中心卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "官亭镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县官亭镇西街112号",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-shannan",
+      "name": "肥西县山南镇中心卫生院",
+      "aliases": [
+        "山南中心卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "山南镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县山南镇水厂路119号",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "安徽医科大学医联体/本地宝名录",
+          "url": "https://www.ayfy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-huagang",
+      "name": "肥西县花岗镇中心卫生院",
+      "aliases": [
+        "花岗中心卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "花岗镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县花岗镇街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-fengle",
+      "name": "肥西县丰乐镇中心卫生院",
+      "aliases": [
+        "丰乐中心卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "丰乐镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县丰乐镇街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-zipeng",
+      "name": "肥西县紫蓬镇卫生院",
+      "aliases": [
+        "紫蓬镇卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "紫蓬镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县紫蓬镇农兴街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-yandian",
+      "name": "肥西县严店镇卫生院",
+      "aliases": [
+        "严店镇卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "严店镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县严店镇街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-gaodian",
+      "name": "肥西县高店镇卫生院",
+      "aliases": [
+        "高店镇卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "高店镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县高店镇高店街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-shishugang",
+      "name": "肥西县柿树岗乡卫生院",
+      "aliases": [
+        "柿树岗卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "柿树岗乡",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县柿树岗乡街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-thc-mingchuan",
+      "name": "肥西县铭传乡卫生院",
+      "aliases": [
+        "铭传卫生院"
+      ],
+      "district": "肥西县",
+      "subdistrict": "铭传乡",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥西县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥西县铭传乡铭传街道",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝肥西乡镇卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-rmyy-ayfy-east",
+      "name": "肥东县人民医院（安徽医科大学第一附属医院东城院区）",
+      "aliases": [
+        "安医大一附院东城院区",
+        "肥东县总医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "肥东县政府办县级公立综合医院（二级甲等），由安徽医科大学第一附属医院紧密托管并挂牌“东城院区”",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）（提示：门头挂有安医大一附院东城院区牌子，但独立法人及执业等级仍按县医院二级甲等认定，商保核保可按二级公立正常赔付）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市肥东县店埠镇瑶岗路与店忠路交口",
+      "phone": "0551-67711999",
+      "canDo": [
+        "肥东县域综合医疗与急救龙头：24小时综合急诊、成人ICU、胸痛/卒中急救与常规多学科手术",
+        "依托安医大一附院专家下沉开展常规三四级手术与重点专科诊疗",
+        "肥东县域医共体牵头总院"
+      ],
+      "cannotDo": [
+        "非三甲总院本部独立架构，不具备儿童/成人ECMO或PICU极危重症救治能力",
+        "极危重症创伤、急性复杂主动脉夹层或儿童极危重症需120转诊至合肥市区三甲总院"
+      ],
+      "sources": [
+        {
+          "label": "肥东县人民医院（安医大一附院东城院区）官网",
+          "url": "https://www.ahsfdxrmyy.com/"
+        },
+        {
+          "label": "国家医保局定点机构信息",
+          "url": "https://www.nhsa.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-zyy",
+      "name": "肥东县中医医院",
+      "aliases": [
+        "肥东中医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县卫健委举办的县级公立二级甲等中医医院",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市肥东县店埠镇包公大道与浮槎山路交叉口",
+      "phone": "",
+      "canDo": [
+        "中医骨伤、针灸推拿康复、中西医结合常见病诊疗与住院",
+        "24小时基础急诊与县域医共体中医指导"
+      ],
+      "cannotDo": [
+        "无ICU高级生命支持、儿童PICU及大型急诊创伤/心脏大血管手术能力",
+        "急性胸痛、脑卒中或严重创伤请直接前往肥东县人民医院（东城院区）或市二院/省级三甲"
+      ],
+      "sources": [
+        {
+          "label": "肥东县中医医院官网",
+          "url": "https://www.fdzyyy.com/"
+        },
+        {
+          "label": "国家医保局定点机构信息",
+          "url": "https://www.nhsa.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-fybjy",
+      "name": "肥东县妇幼保健院",
+      "aliases": [
+        "肥东县妇女儿童保健中心"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县卫健委举办的县级公立二级妇幼保健院",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市肥东县店埠镇团结大道与岱山湖路交叉口",
+      "phone": "",
+      "canDo": [
+        "产科分娩、孕产期保健、妇科常规疾病及新生儿/儿童基础保健诊疗",
+        "全县妇幼公共卫生管理与两癌筛查"
+      ],
+      "cannotDo": [
+        "不具备成人综合急危重症及儿童极危重症PICU/ECMO能力",
+        "极高危妊娠产科危象应迅速转合肥市区三甲产科中心（如安徽省妇女儿童医学中心等）"
+      ],
+      "sources": [
+        {
+          "label": "公开二级妇幼等级数据",
+          "url": "https://www.chisc.net/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "fd-3rd-rmyy",
+      "name": "肥东县第三人民医院",
+      "aliases": [
+        "肥东县精神卫生防治中心"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "专科医院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县卫健委举办的县级公立精神卫生专科医院（具体等级公开资料未明确标定，暂列未定级）",
+      "commercialInsuranceNote": "属政府办非营利性公立机构，但《执业许可证》若为未定级或一级，部分严苛百万医疗险可能以未达“二级及以上”拒赔，住院/手术理赔前建议核对保单医院等级要求（且精神专科住院多数商业险免责）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市肥东县店埠镇岱山湖路（店埠路与岱山湖路交口西200米）",
+      "phone": "0551-62525638",
+      "canDo": [
+        "全县精神疾病、心理障碍门诊与住院治疗及社区精防管理"
+      ],
+      "cannotDo": [
+        "非综合急救医院，无法救治躯体危重症（心梗、卒中、外伤、小儿急症）"
+      ],
+      "sources": [
+        {
+          "label": "肥东县第三人民医院官网",
+          "url": "https://www.fdxdsrmyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-anzhen-priv",
+      "name": "肥东安贞医院",
+      "aliases": [
+        "肥东县安贞医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "肥东经济开发区",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民办非营利性民营综合医院（医保定点，注意：与北京安贞医院及高新区北京安贞医院安徽医院无隶属关系！）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县经济开发区金阳路与荷花路交汇处",
+      "phone": "",
+      "canDo": [
+        "常见病多发病门诊、基础住院及城乡居民/职工/生育医保定点结算"
+      ],
+      "cannotDo": [
+        "严防名称混淆：与国家心血管区域医疗中心“北京安贞医院安徽医院”（位于高新区）毫无关系",
+        "属民办非企业非公立，商业保险常规拒赔；不具备三甲心脑血管危重症救治能力"
+      ],
+      "sources": [
+        {
+          "label": "肥东县本地宝及招聘公开性质披露",
+          "url": "https://www.jobmd.cn/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "fd-xinan-priv",
+      "name": "肥东新安医院",
+      "aliases": [
+        "肥东县新安医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "综合医院",
+      "level": "一级/社区",
+      "ownership": "needs_verification",
+      "ownershipDetail": "已核实为肥东县民营一级综合医院（具体为“有限公司营利性”还是“民办非企业非营利性”待进一步查验市场监管/民政档案）",
+      "commercialInsuranceNote": "高风险提示：已核实为社会办民营医院（非公立），具体营利/非营利登记性质尚待核验，但均不符合商业保险常规“公立医院”理赔要求",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县店埠镇新安江路与桂王路交口东北角",
+      "phone": "15256001089",
+      "canDo": [
+        "常见病基础门诊与一级综合医疗服务"
+      ],
+      "cannotDo": [
+        "非公立且仅为一级民营机构，商保常规不赔，无ICU/24小时危重症急救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝及职友集等级信息",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "fd-thc-dianbu",
+      "name": "肥东县店埠镇中心卫生院",
+      "aliases": [
+        "肥东县第四人民医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "店埠镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立中心卫生院（加挂“肥东县第四人民医院”牌子，县域医共体成员）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县店埠镇和平路3号（老街门诊部在老街43号）",
+      "phone": "0551-67711355",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊",
+        "城区居民预防接种与基本公共卫生"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
+        "虽挂牌“第四人民医院”，但实质为中心卫生院，切勿误当三级/二级核心急救医院"
+      ],
+      "sources": [
+        {
+          "label": "肥东县教育/政府信息公开关联通报",
+          "url": "https://www.fdjygs.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-thc-cuozhen",
+      "name": "肥东县撮镇镇中心卫生院",
+      "aliases": [
+        "肥东县第五人民医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "撮镇镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立中心卫生院（加挂“肥东县第五人民医院”牌子）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县撮镇镇泰和家园31号楼3楼（迁建新址张华路与王咀路交口东南侧）",
+      "phone": "0551-67362381",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
+        "虽挂牌“第五人民医院”，实质为乡镇中心卫生院，急危重症须直转市二院或县人民医院"
+      ],
+      "sources": [
+        {
+          "label": "肥东本地宝及政府迁建公开",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-thc-liangyuan",
+      "name": "肥东县梁园中心卫生院",
+      "aliases": [
+        "肥东县第七人民医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "梁园镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立中心卫生院（加挂“肥东县第七人民医院”牌子）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县梁园镇G329与人民路交口附近",
+      "phone": "0551-67282890",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "肥东县公开信息及接种机构目录",
+          "url": "https://www.fdjygs.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-thc-shitang",
+      "name": "肥东县石塘镇中心卫生院",
+      "aliases": [
+        "肥东县第六人民医院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "石塘镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立中心卫生院（加挂“肥东县第六人民医院”牌子）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县石塘镇店高路",
+      "phone": "0551-67456016",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "肥东本地宝及天眼查事业单位/医疗登记",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-thc-gucheng",
+      "name": "肥东县古城镇中心卫生院",
+      "aliases": [
+        "古城中心卫生院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "古城镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县古城镇政府斜对面梁古路东边",
+      "phone": "0551-67515310",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "肥东本地宝及接种目录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-thc-changlinhe",
+      "name": "肥东县长临河镇卫生院",
+      "aliases": [
+        "长临河卫生院"
+      ],
+      "district": "肥东县",
+      "subdistrict": "长临河镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "肥东县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市肥东县长临河镇星光东路与官塘路交叉口",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "肥东本地宝基层卫生院目录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-ustc-north",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）北区",
+      "aliases": [
+        "安徽省立医院北城院区",
+        "上海瑞金医院安徽医院（国家区域医疗中心）"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双墩镇",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属三甲公立医院中国科大附一院直属北城院区（国家区域医疗中心，与上海交大医学院附属瑞金医院共建）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市长丰县双墩镇阜阳北路与龙湖北路交叉口西北侧",
+      "phone": "",
+      "canDo": [
+        "合肥北部及长丰县最高水平三甲综合急救：24小时急诊、成人ICU、大型神经/消化/心血管内外科手术",
+        "依托瑞金医院与中科大附一院同质化专家团队诊治疑难杂症"
+      ],
+      "cannotDo": [
+        "极危重儿童PICU/儿童ECMO（如复杂新生儿/儿科生命支持）仍建议优先对接中科大附一院总院或安徽省儿童医院"
+      ],
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-rmyy",
+      "name": "长丰县人民医院",
+      "aliases": [
+        "长丰县第一人民医院",
+        "长丰县总医院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "水湖镇",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县卫健委举办的县级公立二级甲等综合医院（县域医共体牵头总院）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市长丰县水湖镇长寿路91号（北门下塘路98号）",
+      "phone": "0551-66671097",
+      "canDo": [
+        "长丰县北部主城区（水湖镇）核心急救中心：24小时综合急诊、ICU、常见外科与骨科手术、分娩与儿科常规病房",
+        "全县医共体向上转诊枢纽"
+      ],
+      "cannotDo": [
+        "不具备ECMO、高级儿童PICU或超大型三甲疑难心脑外科抢救能力",
+        "极危重症须沿合淮/阜阳北路快速转往省立医院北区（双墩）或市区三甲总院"
+      ],
+      "sources": [
+        {
+          "label": "长丰县人民医院官网",
+          "url": "https://www.cfxrmyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-zyy",
+      "name": "长丰县中医院",
+      "aliases": [
+        "安徽中医药大学第一附属医院长丰分院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "水湖镇",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县卫健委举办的县级公立二级乙等中医医院（与安中医一附院医联体合作）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市长丰县水湖镇长淮路与南一环路交叉口",
+      "phone": "0551-66674999",
+      "canDo": [
+        "中医特色专科、针灸推拿康复、常见内外科诊疗及24小时基础急诊"
+      ],
+      "cannotDo": [
+        "无重症高级生命支持（ECMO/PICU）及复杂创伤外科急救能力",
+        "突发心梗、脑卒中、重度外伤优先送长丰县人民医院或省立医院北区"
+      ],
+      "sources": [
+        {
+          "label": "长丰县中医院官网",
+          "url": "https://www.cfxzyy.com/"
+        },
+        {
+          "label": "就医160公开等级信息",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-fybjy",
+      "name": "长丰县妇幼保健院",
+      "aliases": [
+        "长丰县妇幼保健计划生育服务中心"
+      ],
+      "district": "长丰县",
+      "subdistrict": "水湖镇",
+      "category": "妇幼保健院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县卫健委举办的县级公立非营利性妇幼保健机构（未定级）",
+      "commercialInsuranceNote": "属政府办非营利性公立机构，但《执业许可证》若为未定级或一级，部分严苛百万医疗险可能以未达“二级及以上”拒赔，住院/手术理赔前建议核对保单医院等级要求",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市长丰县水湖镇长寿路89号",
+      "phone": "0551-66856710",
+      "canDo": [
+        "妇女儿童保健、孕产管理、出生医学证明办理及基础妇幼门诊服务"
+      ],
+      "cannotDo": [
+        "无成人急危重症抢救及高难度儿科PICU/ECMO能力，高危产科须转县人民医院或省立医院北区"
+      ],
+      "sources": [
+        {
+          "label": "寻医问药/就医160公开信息",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "cf-shuangfeng-hosp",
+      "name": "长丰县双凤工业区医院（双凤医院）",
+      "aliases": [
+        "合肥市第一人民医院双凤院区（合作）",
+        "双凤医院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县公立二级甲等综合医院（与合肥市第一人民医院建立紧密型医联体托管帮扶合作）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市长丰县双凤工业区双凤大道中段（凤庆路与金梅路交口东南角）",
+      "phone": "0551-66371566",
+      "canDo": [
+        "北城双凤片区24小时综合急诊、常见内外科、骨科与工伤职业健康体检（健康证咨询0551-66396130）",
+        "依托市一院医联体开展双向转诊与专家下沉"
+      ],
+      "cannotDo": [
+        "极危重症、复杂脑血管/心血管介入与儿童PICU请直转紧邻的省立医院北区（双墩）或市一院本部"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体公示",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "就医160公开等级信息",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-2nd-rmyy",
+      "name": "长丰县第二人民医院",
+      "aliases": [
+        "长丰县杨庙中心卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "杨庙镇",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县公立二级乙等医院（同时承担杨庙镇中心卫生院职能，与合肥市第一人民医院建立紧密型城镇医联体）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市长丰县杨庙镇合淮路345号",
+      "phone": "0551-66891029",
+      "canDo": [
+        "县域中部片区基本内外科住院、常规急诊处置、公共卫生与医联体转诊"
+      ],
+      "cannotDo": [
+        "无三甲级别ICU/PICU/高级介入中心，急危重症应转往县人民医院或省立医院北区"
+      ],
+      "sources": [
+        {
+          "label": "合肥市第一人民医院医联体公示",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "就医160公开等级信息",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-ankang-police",
+      "name": "合肥市公安局安康医院",
+      "aliases": [
+        "合肥安康医院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "专科医院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "公安系统公立特殊监管专科医院（医保公开登记一级甲等；注：实际位于长丰县双凤开发区，非庐阳区）",
+      "commercialInsuranceNote": "特殊公安监管医疗场所，不面向普通市民常规商保住院就医",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤工业开发区金梅路5号",
+      "phone": "",
+      "canDo": [
+        "承担公安监管及强制医疗等特殊医疗收治任务"
+      ],
+      "cannotDo": [
+        "不对普通社会公众开放常规门诊、急诊与择期住院，切勿误闯"
+      ],
+      "sources": [
+        {
+          "label": "新疆政务服务网医保目录",
+          "url": "https://zwfw.xinjiang.gov.cn/"
+        },
+        {
+          "label": "合肥本地宝医保定点名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-beicheng-rehab",
+      "name": "合肥北城康复医院",
+      "aliases": [
+        "产投康养北城康复医院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "市属国有企业合肥产投康养集团投资建设运营的二级康复专科医院",
+      "commercialInsuranceNote": "高风险提示：虽属市属国企康养平台举办且定位二级康复专科，但非传统政府卫健委直属非营利性公立综合医院，商保理赔前务必向保险公司确认是否在认可医院列表及康复医院免责条款内",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤开发区幸福庄园·北城健康养生园内",
+      "phone": "",
+      "canDo": [
+        "神经康复、骨科术后康复、老年医养结合及慢病长期照护"
+      ],
+      "cannotDo": [
+        "无急危重症急诊科（ICU/PICU/胸痛/卒中急救）",
+        "非政府卫健委直属综合公立医院，商业百万医疗险/意外险康复费用极易受限或拒赔"
+      ],
+      "sources": [
+        {
+          "label": "合肥产投康养集团官网",
+          "url": "https://www.chantouky.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "cf-guangan-tcm",
+      "name": "长丰北城广安中医院",
+      "aliases": [
+        "北城广安中医院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双墩镇/双凤片区",
+      "category": "中医医院",
+      "level": "一级/社区",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "社会办非营利性一级民营中医综合医院（医保定点）",
+      "commercialInsuranceNote": "高风险拒赔提示：虽为“非营利性”且可刷医保，但法律性质属民办非企业单位（社会办医），非“公立医院”，绝大多数商业医疗险明确拒赔",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤开发区京祥名都小区北门",
+      "phone": "",
+      "canDo": [
+        "常见病中医/全科基础门诊及医保定点刷卡开药"
+      ],
+      "cannotDo": [
+        "非公立且仅为一级民营机构，商保不赔，无任何危重症急救能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝长丰医疗机构名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "cf-beicheng-zxy",
+      "name": "长丰北城中西医结合医院",
+      "aliases": [],
+      "district": "长丰县",
+      "subdistrict": "双墩镇",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "needs_verification",
+      "ownershipDetail": "已核实为长丰县双墩镇民营中西医结合医院（具体等级与“有限公司营利性”vs“民办非企业”法人登记待核验）",
+      "commercialInsuranceNote": "高风险提示：已核实为社会办民营医院（非公立），具体营利/非营利登记性质尚待核验，但均不符合商业保险常规“公立医院”理赔要求",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双墩镇北城世纪城五期雅徽苑商铺S101-1",
+      "phone": "",
+      "canDo": [
+        "周边居民基础门诊与中西医结合理疗服务"
+      ],
+      "cannotDo": [
+        "属民营机构，商业医疗险常规拒赔；不具备急危重症抢救与大型手术能力"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝长丰医院地址名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "cf-fengxia-priv",
+      "name": "长丰凤霞医院",
+      "aliases": [],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "needs_verification",
+      "ownershipDetail": "已核实为双凤开发区民营医院（具体等级与营利/民非性质待进一步核验卫健及民政登记）",
+      "commercialInsuranceNote": "高风险提示：已核实为社会办民营医院（非公立），具体营利/非营利登记性质尚待核验，但均不符合商业保险常规“公立医院”理赔要求",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤工业区凤霞路东侧17栋",
+      "phone": "",
+      "canDo": [
+        "工业区常见病基础门诊诊疗"
+      ],
+      "cannotDo": [
+        "属民营机构，商保常规拒赔，无急救抢救室与ICU"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝长丰医院地址名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "cf-jinyuan-priv",
+      "name": "长丰金源医院",
+      "aliases": [],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "综合医院",
+      "level": "未定级",
+      "ownership": "needs_verification",
+      "ownershipDetail": "已核实为双凤开发区民营医院（具体等级与营利/民非性质待进一步核验卫健及民政登记）",
+      "commercialInsuranceNote": "高风险提示：已核实为社会办民营医院（非公立），具体营利/非营利登记性质尚待核验，但均不符合商业保险常规“公立医院”理赔要求",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤开发区梅冲支路半岛一号A55号",
+      "phone": "",
+      "canDo": [
+        "常见病基础门诊诊疗"
+      ],
+      "cannotDo": [
+        "属民营机构，商保常规拒赔，无急救抢救室与ICU"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝长丰医院地址名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "needs_verification"
+    },
+    {
+      "id": "cf-chc-shuihu",
+      "name": "长丰县水湖镇社区卫生服务中心",
+      "aliases": [
+        "长丰县公共卫生综合服务中心",
+        "水湖镇卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "水湖镇",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县卫健委举办的政府办公益性社区卫生服务中心（长丰县域医共体成员）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县水湖镇长丰路与繁湖大道交叉口东北140米",
+      "phone": "0551-66690606",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "国家疾控接种机构公开信息",
+          "url": "https://www.chinacdc.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-chc-shuangfeng",
+      "name": "长丰县双凤社区卫生服务中心",
+      "aliases": [
+        "双凤社区卫生服务中心"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双凤经济开发区",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县政府及经开区卫健部门举办的政府办基层公立社区卫生服务中心",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双凤经济开发区润梅路西150米附近",
+      "phone": "0551-66866223",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "预防接种公开咨询名录",
+          "url": "https://www.medcmz.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "cf-thc-shuangdun",
+      "name": "长丰县双墩中心卫生院",
+      "aliases": [
+        "双墩镇卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "双墩镇",
+      "category": "乡镇卫生院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县政府举办的公益性公立中心卫生院（官方等级登记二级丙等）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）（虽挂卫生院名，但官方已定二级丙等，理赔仍需核对执业证二级认定）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县双墩镇双墩路201号（双墩路与文民路交口）",
+      "phone": "0551-66378489",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
+        "急危重症请就近前往紧邻的省立医院北区（双墩）"
+      ],
+      "sources": [
+        {
+          "label": "就医160及合肥本地宝公开名录",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-thc-xiatang",
+      "name": "长丰县下塘中心卫生院",
+      "aliases": [
+        "下塘镇中心卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "下塘镇",
+      "category": "乡镇卫生院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县政府举办的公益性公立中心卫生院（官方等级登记二级丙等）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县下塘镇振兴路（老合水路迎凤桥北100米）",
+      "phone": "0551-66471120",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "就医160及合肥本地宝公开名录",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-thc-zhuangmu",
+      "name": "长丰县庄墓中心卫生院",
+      "aliases": [
+        "庄墓镇中心卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "庄墓镇",
+      "category": "乡镇卫生院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县政府举办的公益性公立中心卫生院（官方等级登记二级丙等）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县庄墓镇公平巷与206国道交叉口东北50米",
+      "phone": "0551-66571035",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "就医160及合肥本地宝公开名录",
+          "url": "https://www.91160.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-thc-gangji",
+      "name": "长丰县岗集中心卫生院",
+      "aliases": [
+        "岗集镇中心卫生院"
+      ],
+      "district": "长丰县",
+      "subdistrict": "岗集镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市长丰县岗集镇合淮路西侧",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝长丰卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-rmyy",
+      "name": "庐江县人民医院",
+      "aliases": [
+        "庐江县总医院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "庐城镇",
+      "category": "综合医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县卫健委举办的县级公立综合医院（已晋升/按三级综合医院运行，省立医院对口支援合作单位）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐江县庐城镇文明中路32号（本部）/ 城东大道12号（东区）",
+      "phone": "",
+      "canDo": [
+        "庐江县最高级别综合急危重症救治中心：24小时急诊、ICU、胸痛/卒中中心、全县核心住院手术与高危孕产妇救治",
+        "县域医共体牵头总院"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童ECMO或复杂PICU支持）或超大型罕见病手术需转合肥市区省级三甲医院（如安徽省儿童医院、中科大附一院）"
+      ],
+      "sources": [
+        {
+          "label": "庐江县人民医院官网",
+          "url": "https://www.ahljyy.com/"
+        },
+        {
+          "label": "国家卫健委县级医院能力公示",
+          "url": "https://www.nhc.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-zyy",
+      "name": "庐江县中医院",
+      "aliases": [
+        "庐江县中医院医疗集团总院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "庐城镇",
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县卫健委举办的县级公立二级甲等中医医院（县域医共体第二医疗集团牵头总院）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市庐江县庐城镇周瑜大道350号",
+      "phone": "0551-87322954",
+      "canDo": [
+        "24小时基础急诊（急救0551-87311999）、中医骨伤、针灸推拿康复及综合内外科住院",
+        "统筹白山、盛桥、金牛、汤池等集团分院双向转诊"
+      ],
+      "cannotDo": [
+        "无ECMO、高级PICU或超大型三甲疑难急症救治条件，极危重症优先送庐江县人民医院或转合肥市区"
+      ],
+      "sources": [
+        {
+          "label": "庐江县中医院官网",
+          "url": "https://www.ljxzyy.com/"
+        },
+        {
+          "label": "国家医保局公开定点名录",
+          "url": "https://www.nhsa.gov.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-fybjy",
+      "name": "庐江县妇幼保健院",
+      "aliases": [
+        "庐江县妇女儿童保健中心"
+      ],
+      "district": "庐江县",
+      "subdistrict": "庐城镇",
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县卫健委举办的县级公立二级妇幼保健院",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐江县庐城镇汤池路以东（五中斜对面）",
+      "phone": "",
+      "canDo": [
+        "全县孕产妇保健、产科分娩、妇科常规手术及儿童保健门诊"
+      ],
+      "cannotDo": [
+        "非综合急救中心，极高危产科危象及儿童急危重症须转庐江县人民医院或合肥市区省级中心"
+      ],
+      "sources": [
+        {
+          "label": "分支云/县区公开机构信息",
+          "url": "https://www.fenzhiyun.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "lj-3rd-rmyy",
+      "name": "庐江县第三人民医院（庐江县精神病医院）",
+      "aliases": [
+        "庐江县精神病医院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "庐城镇",
+      "category": "专科医院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县卫健委举办的县级公立精神卫生专科医院（全县唯一精神卫生专科医院，具体评定等级未明确公示）",
+      "commercialInsuranceNote": "属政府办非营利性公立机构，但《执业许可证》若为未定级或一级，部分严苛百万医疗险可能以未达“二级及以上”拒赔，住院/手术理赔前建议核对保单医院等级要求（且多数商保排除精神障碍住院）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐江县庐城镇庐白路54号",
+      "phone": "0565-7321324",
+      "canDo": [
+        "全县精神疾病、心理障碍专科收治与康复及686项目指导"
+      ],
+      "cannotDo": [
+        "不接诊躯体急危重症（心梗、卒中、外伤、小儿急症）"
+      ],
+      "sources": [
+        {
+          "label": "好大夫在线及公共医疗名录",
+          "url": "https://www.haodf.com/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "lj-thc-lucheng",
+      "name": "庐江县庐城镇卫生院",
+      "aliases": [
+        "庐城镇社区卫生服务中心"
+      ],
+      "district": "庐江县",
+      "subdistrict": "庐城镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立基层卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县庐城镇塔山西路270号",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江县卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-baishan",
+      "name": "庐江县白山中心卫生院（庐江县中医院医疗集团白山分院）",
+      "aliases": [
+        "白山中心卫生院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "白山镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院（纳入庐江县中医院医疗集团管理）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县白山镇环巢湖大道连接线与新盛同路交口西北角（另登记白石路54号）",
+      "phone": "0551-87396020",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "庐江县中医院医疗集团公示",
+          "url": "https://www.ljxzyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-shengqiao",
+      "name": "庐江县盛桥中心卫生院",
+      "aliases": [
+        "盛桥分院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "盛桥镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县盛桥镇庐巢路28号",
+      "phone": "0551-87206599",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-jinniu",
+      "name": "庐江县金牛中心卫生院（庐江县第二中医院）",
+      "aliases": [
+        "庐江县中医院医疗集团金牛分院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "金牛镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院（加挂庐江县第二中医院牌子，隶属中医院医疗集团）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县金牛镇金广路38号",
+      "phone": "18019566120",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "庐江县中医院医疗集团公示",
+          "url": "https://www.ljxzyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-tangchi",
+      "name": "庐江县汤池中心卫生院（庐江县中医院医疗集团汤池分院）",
+      "aliases": [
+        "汤池分院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "汤池镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院（纳入庐江县中医院医疗集团）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县汤池镇西大街",
+      "phone": "0551-87381031",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "庐江县中医院医疗集团公示",
+          "url": "https://www.ljxzyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-nihe",
+      "name": "庐江县泥河中心卫生院",
+      "aliases": [
+        "泥河卫生院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "泥河镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县泥河镇街道",
+      "phone": "0551-87779332",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-leqiao",
+      "name": "庐江县乐桥中心卫生院",
+      "aliases": [
+        "乐桥卫生院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "乐桥镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县乐桥镇兴华西路56号",
+      "phone": "0551-87766772",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-wanshan",
+      "name": "庐江县万山镇卫生院",
+      "aliases": [
+        "万山分院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "万山镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立一级甲等乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县万山镇街道东街19号",
+      "phone": "",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "庐江县中医院医疗集团及本地宝名录",
+          "url": "https://www.ljxzyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-fanshan",
+      "name": "庐江县矾山镇卫生院",
+      "aliases": [
+        "矾山卫生院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "矾山镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县矾山镇乐华路2号",
+      "phone": "0551-87611001",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-thc-guohe",
+      "name": "庐江县郭河镇卫生院",
+      "aliases": [
+        "郭河分院"
+      ],
+      "district": "庐江县",
+      "subdistrict": "郭河镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县政府举办的公益性公立乡镇卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市庐江县郭河镇街道",
+      "phone": "0551-87951515",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝庐江卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-ayfy",
+      "name": "安徽医科大学附属巢湖医院",
+      "aliases": [
+        "原巢湖市第一人民医院",
+        "安徽省精神医学中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "凤凰山街道",
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校安徽医科大学直属三级甲等公立综合医院（同时挂牌安徽省精神医学中心）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市巢湖市巢湖北路64号",
+      "phone": "0551-82324173",
+      "canDo": [
+        "环巢湖及合肥东部最高级别三甲公立急救中心：24小时急诊、成人ICU、胸痛/卒中/创伤急诊救治",
+        "安徽省精神医学中心承担区域重型精神心理危急症诊疗",
+        "各主要内外科住院及三四级手术"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童专用ECMO或复杂儿童专科PICU）仍建议通过120高速转往合肥市区安徽省儿童医院或中科大附一院"
+      ],
+      "sources": [
+        {
+          "label": "安徽医科大学官网附属医院名录",
+          "url": "https://www.ahmu.edu.cn/"
+        },
+        {
+          "label": "安徽省医院协会公开资料",
+          "url": "https://www.ahyyxh.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-hf8y",
+      "name": "合肥市第八人民医院",
+      "aliases": [
+        "巢湖市人民医院",
+        "合肥市中西医结合医院",
+        "原巢湖市第二人民医院",
+        "原巢湖市中医院（已并入整合）"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "卧牛山街道",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属市级公立综合医院（已整合原巢湖市中医院；医保与公开等级历来为二级甲等，正推进三级综合医院建设）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市巢湖市人民路319号",
+      "phone": "0565-2393799",
+      "canDo": [
+        "巢湖市区核心综合急救与中西医结合诊疗：24小时急诊、ICU、常见内外科、中医专科住院",
+        "巢湖市域紧密型医共体牵头医院之一"
+      ],
+      "cannotDo": [
+        "复杂极危重症（如需要ECMO、高难度儿科PICU）建议直接送安医大附属巢湖医院或转合肥市区三甲总院",
+        "原位于东风路十字街5号的巢湖市中医院已整体并入本院，勿再跑空"
+      ],
+      "sources": [
+        {
+          "label": "好大夫在线/百科沿革信息",
+          "url": "https://www.haodf.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-bone-hosp",
+      "name": "合肥市骨科医院",
+      "aliases": [
+        "原巢湖市骨科医院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "凤凰山街道",
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "公立二级骨科专科医院（安徽省唯一公立骨科专科医院，正规划争创三级）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市巢湖市巢湖北路58号",
+      "phone": "",
+      "canDo": [
+        "骨创伤、脊柱、关节置换、手足显微外科及骨科康复专业诊疗与手术"
+      ],
+      "cannotDo": [
+        "非综合急救医院，急性胸痛、脑卒中、儿科急危重症及合并内脏大出血休克须转安医大附属巢湖医院"
+      ],
+      "sources": [
+        {
+          "label": "健康安徽及医疗机构公开目录",
+          "url": "https://www.jkah.org.cn/"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ch-fybjy",
+      "name": "巢湖市妇幼保健院",
+      "aliases": [
+        "巢湖市妇幼保健计划生育服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "卧牛山街道",
+      "category": "妇幼保健院",
+      "level": "未定级",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市卫健委举办的公立非营利性妇幼保健机构（公开名录未标定级次）",
+      "commercialInsuranceNote": "属政府办非营利性公立机构，但《执业许可证》若为未定级或一级，部分严苛百万医疗险可能以未达“二级及以上”拒赔，住院/手术理赔前建议核对保单医院等级要求",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市巢湖市东风西路463号",
+      "phone": "0551-82337431",
+      "canDo": [
+        "妇女儿童保健、产前检查、预防接种咨询及基础妇幼门诊"
+      ],
+      "cannotDo": [
+        "高危孕产妇大出血、重度子痫及危重早产儿抢救请优先选择安医大附属巢湖医院或市八院"
+      ],
+      "sources": [
+        {
+          "label": "国家疾控中心公开咨询名录",
+          "url": "https://www.chinacdc.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-aixin-priv",
+      "name": "合肥巢湖爱心医院",
+      "aliases": [
+        "巢湖宋庆龄爱心医院",
+        "安徽医科大学临床医学院附属合肥巢湖爱心医院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "卧牛山街道",
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "民营股份制二级甲等综合医院（隶属北京爱康集团，医保定点，与卧牛山街道社区卫生服务中心共建医联体）",
+      "commercialInsuranceNote": "明确拒赔高风险：属营利性民营股份制/有限公司医院，绝大多数商业医疗险与重疾险均将其排除在保障医院范围之外（除非保单明确约定覆盖特定民营医院）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市巢湖市健康西路28号",
+      "phone": "0551-82680000",
+      "canDo": [
+        "肿瘤内科、妇产科、神经内科、骨科、血液透析及常见综合门急诊与住院",
+        "省市医保定点结算"
+      ],
+      "cannotDo": [
+        "明确属民营股份制营利性医院，商业医疗险常规拒赔（切勿因挂“临床医学院附属”误认为公立医院）",
+        "极危重症请直接选择安医大附属巢湖医院"
+      ],
+      "sources": [
+        {
+          "label": "合肥巢湖爱心医院官网",
+          "url": "https://www.chsqlaxyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-yafu",
+      "name": "巢湖市亚父街道社区卫生服务中心",
+      "aliases": [
+        "亚父社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "亚父街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市卫健委举办的政府办公益性社区卫生服务中心",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市世纪大道45号-26-27号",
+      "phone": "0551-82812832",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖接种与社区名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-woniushan",
+      "name": "巢湖市卧牛山街道社区卫生服务中心",
+      "aliases": [
+        "卧牛山社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "卧牛山街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的政府办基层公立社区卫生服务中心（在业务上与合肥市第八人民医院及合肥巢湖爱心医院开展医联体共建协作）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市健康西路28号 / 爱心路以东",
+      "phone": "0551-82635950",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）",
+        "与同处健康西路28号片区的民营“合肥巢湖爱心医院”注意区分结算主体"
+      ],
+      "sources": [
+        {
+          "label": "央广网及合肥本地宝巢湖医共体名录",
+          "url": "https://www.cnr.cn/"
+        },
+        {
+          "label": "合肥巢湖爱心医院医联体揭牌公告",
+          "url": "https://www.chsqlaxyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-fenghuangshan",
+      "name": "巢湖市凤凰山街道社区卫生服务中心",
+      "aliases": [
+        "凤凰山社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "凤凰山街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性社区卫生服务中心",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市凤凰山街道巢湖北路凤凰之家27号楼",
+      "phone": "0551-82323213",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖社区医院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-tianhe",
+      "name": "巢湖市天河街道社区卫生服务中心",
+      "aliases": [
+        "天河社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "天河街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性社区卫生服务中心（合肥市第八人民医院医共体分院）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市水上公园路（七中天河分校旁）",
+      "phone": "0551-82625421",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "央广网及合肥本地宝巢湖社区名录",
+          "url": "https://www.cnr.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-bantang",
+      "name": "巢湖市半汤街道社区卫生服务中心",
+      "aliases": [
+        "半汤社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "半汤街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性社区卫生服务中心（安医大附属巢湖医院医共体分院）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市半汤街道紫薇路",
+      "phone": "0551-82289758",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "央广网及合肥本地宝巢湖社区名录",
+          "url": "https://www.cnr.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-chc-zhongmiao",
+      "name": "巢湖市中庙街道社区卫生服务中心",
+      "aliases": [
+        "中庙社区卫生服务中心"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "中庙街道",
+      "category": "社区卫生服务中心",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性社区卫生服务中心（安医大附属巢湖医院医共体分院）",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市中庙街道烔中路山口",
+      "phone": "0551-88570527",
+      "canDo": [
+        "常见病、多发病全科门诊诊疗与基本药物开药",
+        "高血压、糖尿病等慢性病长期处方与随访管理",
+        "国家基本公共卫生服务（居民健康档案、65岁以上老年人免费体检、家庭医生签约）",
+        "儿童及成人常规预防接种（具体疫苗品种与开诊日以现场/电话确认为准）"
+      ],
+      "cannotDo": [
+        "无ICU/PICU、无呼吸机与ECMO等高级生命支持，不具备危重症抢救能力",
+        "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
+        "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
+      ],
+      "sources": [
+        {
+          "label": "央广网及合肥本地宝巢湖社区名录",
+          "url": "https://www.cnr.cn/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-thc-zhegao",
+      "name": "巢湖市柘皋镇中心卫生院",
+      "aliases": [
+        "柘皋中心卫生院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "柘皋镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市柘皋镇远景河路与探花路交叉口",
+      "phone": "0551-88319898",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-thc-huailin",
+      "name": "巢湖市槐林镇中心卫生院",
+      "aliases": [
+        "槐林中心卫生院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "槐林镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市槐林镇港口路8号",
+      "phone": "0551-88722022",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-thc-tongyang",
+      "name": "巢湖市烔炀镇中心卫生院",
+      "aliases": [
+        "烔炀中心卫生院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "烔炀镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市烔炀镇烔炀路76号",
+      "phone": "0551-88511032",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-thc-xiage",
+      "name": "巢湖市夏阁镇中心卫生院",
+      "aliases": [
+        "夏阁中心卫生院"
+      ],
+      "district": "巢湖市",
+      "subdistrict": "夏阁镇",
+      "category": "乡镇卫生院",
+      "level": "一级/社区",
+      "ownership": "public_gov",
+      "ownershipDetail": "巢湖市政府举办的公益性公立中心卫生院",
+      "commercialInsuranceNote": "虽为政府办纯公立机构，但官方等级为一级/基层医疗机构，常规百万医疗险及绝大多数商业住院/门急诊险均不予报销（仅少数专项普惠门急诊险除外）",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省合肥市巢湖市夏阁镇下八路（兴农街71号）",
+      "phone": "0551-82153128",
+      "canDo": [
+        "农村及乡镇常见病、多发病门诊与基础住院诊疗",
+        "慢性病管理、居民健康档案、预防接种及基本公共卫生服务",
+        "县域紧密型医共体内向上级县医院/三甲医院双向转诊"
+      ],
+      "cannotDo": [
+        "无重症监护室（ICU/PICU）与复杂大型外科手术条件",
+        "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
+        "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
+      ],
+      "sources": [
+        {
+          "label": "合肥本地宝巢湖卫生院名录",
+          "url": "https://m.bendibao.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}
