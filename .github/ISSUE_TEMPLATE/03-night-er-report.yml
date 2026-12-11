@@ -1,0 +1,32 @@
+name: "夜间急诊（22:00-07:00）与特种急救一线实测"
+description: "反馈深夜儿科/成人急诊实际接诊情况、急诊 CT/血库/有创呼吸机或狂犬血清/抗蛇毒血清实况"
+title: "[夜间/特种实测] "
+labels:
+  - night-er
+body:
+  - type: input
+    id: hospital_campus
+    attributes:
+      label: 医院全称及具体院区
+      placeholder: 例如：安徽省儿童医院 三里庵院区（西区）
+    validations:
+      required: true
+  - type: input
+    id: observed_time
+    attributes:
+      label: 实测日期与时间段
+      placeholder: 例如：2026-12-10 23:30
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 实际接诊与后台设备情况
+      placeholder: 请尽量明确：24h 儿科急诊是否接诊、是否有急诊 CT/血气检验/血库、是否有儿童/成人有创呼吸机，或狂犬免疫球蛋白/抗蛇毒血清当晚是否配备
+    validations:
+      required: true
+  - type: textarea
+    id: phone_note
+    attributes:
+      label: 急诊核实电话或现场补充说明（选填）
+      placeholder: 例如：经总值班电话 0551-xxxxxxxx 确认……

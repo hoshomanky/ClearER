@@ -3,6 +3,11 @@
 > **ClearER** 致力于打破普通家庭在急危重症救治、医院选择、公私属性辨别、夜间急诊边界与商业保险理赔中的信息壁垒。  
 > 核心原则：**面向公众救死扶伤的医疗机构不该有秘密；凡经多渠道核查仍缺失关键法定资质或夜间急救边界的，一律诚实标红警示「信息不透明 · 存在风险」。**
 
+## 在线体验
+
+- **正式在线访问（Cloudflare Workers）**：https://clean-er.fangxiaowan999.workers.dev/
+- **GitHub 开源仓库**：https://github.com/hoshomanky/ClearER
+
 ---
 
 ## 为什么做 ClearER？
@@ -99,10 +104,11 @@ npm run preview -- --port 4173
 
 ## 参与共建与数据纠错
 
-医疗机构的夜间急诊排班、托管合作关系、搬迁停诊与统一社会信用代码均可能动态变化。欢迎合肥市民、患者家属、一线医护人员与志愿者协助完善：
+医疗机构的夜间急诊排班、托管合作关系、搬迁停诊与统一社会信用代码均可能动态变化。无论您是否会写代码，都欢迎通过以下方式协助完善（详见 [共建与核验规范 CONTRIBUTING.md](./CONTRIBUTING.md)）：
 
-1. 在网站任意医院详情抽屉中点击 **「提交纠错 / 补充信息」** 生成标准 JSON；
-2. 附上官方出处（如国家卫健委执业登记查询 `zgcx.nhc.gov.cn`、医院官网公告、18 位统一社会信用代码或现场《医疗机构执业许可证》核对信息），通过 GitHub Issue 或 Pull Request 提交更新。
+1. **零代码提交 Issue 表单**：前往 [ClearER Issue 模板选择页](https://github.com/hoshomanky/ClearER/issues/new/choose)，直接填写「认领新城市」「医院纠错/补充 18 位信用代码」或「夜间急诊一线实测」；
+2. **使用网站内置纠错器**：在任意医院详情抽屉中点击 **「提交纠错 / 补充信息」** 生成标准 JSON，附上官方出处（国家卫健委 `zgcx.nhc.gov.cn`、医院官网公告、18 位信用代码或现场《医疗机构执业许可证》核对信息）后提交 Issue 或 Pull Request；
+3. **本地校验后提 PR**：修改 `research/data/` 后运行 `npm run compile-data && npm run validate-data && npm run build`，仓库 CI 会自动校验数据与构建。
 
 ---
 

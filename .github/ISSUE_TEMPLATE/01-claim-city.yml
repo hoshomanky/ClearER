@@ -1,0 +1,52 @@
+name: "认领新城市 / 扩展安徽或全国地市数据"
+description: "认领安徽省内其余 15 个地级市或全国其他城市，按 L1/L2/L3 标准共建医疗透明名录"
+title: "[城市认领] "
+labels:
+  - city-claim
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢您参与 ClearER 共建！建议按 **L1（核心救命网）→ L2（夜间与特种急救）→ L3（社区医院公私属性）** 逐步点亮一个城市。
+  - type: input
+    id: province
+    attributes:
+      label: 所在省份 / 直辖市
+      placeholder: 例如：安徽省 / 江苏省 / 浙江省
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: 认领城市
+      placeholder: 例如：芜湖市 / 蚌埠市 / 阜阳市
+    validations:
+      required: true
+  - type: dropdown
+    id: target_tier
+    attributes:
+      label: 计划认领的覆盖层级
+      options:
+        - "L1 核心救命网（全部三级医院 + 县级龙头医院 + PICU/有创呼吸机/ECMO）"
+        - "L2 特种急救与夜间急诊（22:00-07:00 儿科急诊、犬伤、抗蛇毒血清等）"
+        - "L3 基层社区医院全量公私属性（政府办 vs 托管 vs 民办非企业）"
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: 认领人身份与可投入方向（选填）
+      placeholder: 例如：本地居民熟悉城区布局 / 临床医护可把关专科边界 / 前端或数据整理开发者
+  - type: textarea
+    id: sources_plan
+    attributes:
+      label: 计划采信的官方与权威数据来源
+      description: 须遵循“不编造、查不到即标红 opaque_risk”原则，请说明拟核查的官方渠道
+      placeholder: 例如：市卫健委官网、国家卫健委执业登记查询 zgcx.nhc.gov.cn、各医院官网急诊公示、市医保定点名录
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明或当地最突出的就医痛点（选填）
+      placeholder: 例如：当地哪些县医院无儿科夜诊、有哪些跨省转诊通道、或存在哪些易混淆命名医院

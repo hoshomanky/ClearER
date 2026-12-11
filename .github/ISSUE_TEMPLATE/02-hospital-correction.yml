@@ -1,0 +1,40 @@
+name: "医院信息纠错 / 补充 18 位信用代码"
+description: "提交医院迁址停诊、公私举办性质、18 位统一社会信用代码、PICU/ECMO/呼吸机能力或网站导出的 JSON"
+title: "[数据纠错] "
+labels:
+  - data-correction
+body:
+  - type: input
+    id: hospital_name
+    attributes:
+      label: 医疗机构全称及具体院区
+      placeholder: 例如：合肥市蜀山区三里庵街道社区卫生服务中心 / 中国科大附一院南区
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 所在城市与区县
+      placeholder: 例如：合肥市 蜀山区
+    validations:
+      required: true
+  - type: input
+    id: credit_code
+    attributes:
+      label: 18 位统一社会信用代码（选填）
+      description: 12 开头多为事业单位，52 开头为民政登记民办非企业单位，91 开头为营利性企业公司
+      placeholder: 例如：52340104675892318D
+  - type: textarea
+    id: correction_detail
+    attributes:
+      label: 纠错或补充内容
+      placeholder: 请说明需要修正的举办性质、停诊改造状态、24h 儿科/成人急诊、有创呼吸机或能力红线
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 官方核验依据链接或网站导出 JSON
+      description: 请附上卫健委查询截图文字说明、医院官网公告链接、现场《执业许可证》核对信息或网站内生成的纠错 JSON
+    validations:
+      required: true

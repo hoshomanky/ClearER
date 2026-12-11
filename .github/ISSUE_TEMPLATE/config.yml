@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读共建标准与数据核验规范 (CONTRIBUTING.md)
+    url: https://github.com/hoshomanky/ClearER/blob/main/CONTRIBUTING.md
+    about: 提交新城市认领或医院纠错前，请先阅读三层金字塔共建标准与“不编造/不透明必标红”铁律

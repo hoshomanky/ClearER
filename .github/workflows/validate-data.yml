@@ -1,0 +1,38 @@
+name: Validate Data & Build
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate research & compiled JSON datasets
+        run: npm run validate-data
+
+      - name: Re-compile unified dataset
+        run: npm run compile-data
+
+      - name: Re-validate compiled JSON after build
+        run: npm run validate-data
+
+      - name: Typecheck TypeScript
+        run: npx tsc --noEmit
+
+      - name: Build production bundle
+        run: npm run build
