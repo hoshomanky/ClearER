@@ -43,8 +43,14 @@ function formatCapabilitySummary(inst: UnifiedInstitution): string {
   const parts: string[] = [];
   if (inst.capabilities?.ecmoPediatric === true) parts.push('儿童ECMO');
   if (inst.capabilities?.picu === true) parts.push('PICU');
+  if (inst.capabilities?.ventilatorPediatricInvasive === 'confirmed') {
+    parts.push('儿童有创呼吸机');
+  }
   if (inst.capabilities?.nicu === true) parts.push('NICU');
   if (inst.capabilities?.ecmoAdult === true) parts.push('成人ECMO');
+  if (inst.capabilities?.ventilatorAdultInvasive === 'confirmed') {
+    parts.push('成人有创呼吸机');
+  }
   if (inst.capabilities?.chestPainCenter) parts.push('胸痛中心');
   if (inst.capabilities?.strokeCenter) parts.push('卒中中心');
   if (inst.nightPediatricEr24h === true) parts.push('24h儿科急诊');
@@ -253,6 +259,9 @@ export function TriageWorkspace({
             <p className="leading-snug">
               <span className="font-semibold">{activeMeta.label}：</span>
               {activeMeta.alert ?? activeMeta.description}
+              {(triageMode === 'pediatric_critical' ||
+                triageMode === 'neonatal_nicu') &&
+                ' 切记区分成人有创呼吸机与儿童/新生儿专用有创呼吸机，仅配成人呼吸机的分院无法直接承担婴幼儿机械通气。'}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0 tabular-nums text-[13px]">

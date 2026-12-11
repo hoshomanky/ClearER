@@ -9,6 +9,7 @@ import { PolicyTrapsView } from './components/PolicyTrapsView';
 import { ClinicianGuideView } from './components/ClinicianGuideView';
 import { FamilyCardView } from './components/FamilyCardView';
 import { CityBenchmarkView } from './components/CityBenchmarkView';
+import { AnhuiProvinceView } from './components/AnhuiProvinceView';
 import { HospitalDetailDrawer } from './components/HospitalDetailDrawer';
 import { ContributeModal } from './components/ContributeModal';
 
@@ -59,6 +60,12 @@ export function App() {
             selectedInstitution={selectedInstitution}
             onSelectInstitution={setSelectedInstitution}
             onNavigateView={setActiveView}
+          />
+        )}
+
+        {activeView === 'anhui' && (
+          <AnhuiProvinceView
+            onJumpToHefeiWorkspace={() => setActiveView('triage')}
           />
         )}
 

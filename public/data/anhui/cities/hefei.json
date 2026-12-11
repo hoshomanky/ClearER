@@ -1,0 +1,2735 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "hefei",
+  "cityName": "合肥市",
+  "region": "central",
+  "populationWan": 1000.2,
+  "coverageTier": "L3",
+  "roleSummary": "安徽省医疗核心极核与唯一 L3 全量建档城市（全城 254 家机构）。拥有 5 家国家区域医疗中心、3 个儿童 ECMO 救治体系与 13 家成人 ECMO 核心院区，同时作为皖中及全省危重症终极转运枢纽。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "南京",
+      "travelTime": "高铁约 50 分钟",
+      "whenToUse": "需当日往返的高阶风湿免疫、肾脏病、复杂骨科及儿科协同会诊。",
+      "targetHospitals": [
+        "江苏省人民医院",
+        "南京鼓楼医院",
+        "东部战区总医院",
+        "南京市儿童医院"
+      ]
+    },
+    {
+      "targetCity": "上海",
+      "travelTime": "高铁约 1.5-2 小时",
+      "whenToUse": "极低龄儿童罕见危重病、复杂恶性肿瘤 MDT 及大型心肺脑疑难手术（且复旦儿科/上海六院/仁济已在肥共建安徽医院）。",
+      "targetHospitals": [
+        "复旦大学附属儿科医院",
+        "上海交通大学医学院附属瑞金医院",
+        "上海市第六人民医院",
+        "复旦大学附属肿瘤医院"
+      ]
+    },
+    {
+      "targetCity": "杭州",
+      "travelTime": "高铁约 1.5-2 小时",
+      "whenToUse": "终末期肝病器官移植、重症感染及复杂儿童微创外科救治。",
+      "targetHospitals": [
+        "浙江大学医学院附属第一医院",
+        "浙江大学医学院附属第二医院",
+        "浙江大学医学院附属儿童医院"
+      ]
+    },
+    {
+      "targetCity": "武汉",
+      "travelTime": "高铁约 1.5-2 小时",
+      "whenToUse": "疑难血液病、复杂心脏外科及大器官移植评估。",
+      "targetHospitals": [
+        "华中科技大学同济医学院附属同济医院",
+        "华中科技大学同济医学院附属协和医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "ayfy-jixi",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "安徽医科大学第一附属医院（绩溪路院区）",
+      "aliases": [
+        "安医大一附院本部",
+        "安医一附院",
+        "安医大一附院",
+        "安医附院本部"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院（公益二类事业单位）",
+      "commercialInsuranceNote": "符合绝大多数百万医疗险及高端商业医疗险“二级及以上公立医院普通部”理赔条款（不含国际部/特需部，需确认具体保单除外责任）。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区绩溪路218号",
+      "phone": "0551-62923373",
+      "coordinates": {
+        "lat": 31.849515,
+        "lng": 117.262347
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": true,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安医大一附院绩溪路本部配备成人多学科 ICU 有创呼吸机、独立 PICU 儿童专用有创呼吸机（含低龄患儿 ECMO 支持）及 NICU 新生儿呼吸机。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人与儿童综合急诊及危重症抢救",
+        "成人及儿童ECMO生命支持与CRRT（曾有2岁患儿ECMO联合CRRT成功救治公开记录）",
+        "成人ICU、PICU、NICU全科重症监护",
+        "国家级胸痛中心、高级卒中中心、创伤中心、危重孕产妇救治"
+      ],
+      "cannotDo": [
+        "勿将“安医大一附院东城院区（肥东县人民医院）”等医联体合作分院误等同于本部同等ECMO/PICU配置",
+        "急诊高峰期门急诊候诊压力大，非危重常见病勿占用急诊抢救通道"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "合肥本地宝医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "安徽医科大学第一附属医院官网（ayfy.com）院区电话与急诊信息",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "新浪新闻：安医大一附院ECMO串联CRRT救治2岁低龄患儿报道",
+          "url": "https://news.sina.com.cn"
+        },
+        {
+          "label": "Bigemap地理坐标参考（GCJ-02转WGS-84）",
+          "url": "https://www.bigemap.net"
+        },
+        {
+          "label": "安医大一附院官网",
+          "url": "https://www.ayfy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahzy1f-meishan",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "安徽中医药大学第一附属医院（安徽省中医院）",
+      "aliases": [
+        "省中医院",
+        "安中医一附院",
+        "安徽省中医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等中医医院（公益二类事业单位）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款；自费中成药、院内制剂或特需针灸理疗需留意保单报销限制。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区梅山路117号",
+      "phone": "0551-62838661",
+      "coordinates": {
+        "lat": 31.855493,
+        "lng": 117.254718
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人与儿童综合急诊（中西医结合急救）",
+        "成人ICU重症监护、胸痛中心、卒中中心、产科急救",
+        "中医优势病种（脑病、肾病、肿瘤、骨伤、康复及冬病夏治等）住院与门诊"
+      ],
+      "cannotDo": [
+        "纯心肺极危重症需ECMO/PICU终极生命支持时，优先就近直奔紧邻的安医大一附院绩溪路本部或安徽省儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实消缺：安徽中医药大学及第一附属医院官网明确披露重症医学科(内科ICU)常规开展ECMO(体外膜肺氧合)技术(ecmoAdult=true)，同时保留“极危重儿童PICU/儿童ECMO仍需直奔紧邻的安医大一附院本部或省儿童医院”边界提示。",
+      "sources": [
+        {
+          "label": "安徽中医药大学第一附属医院/公开报道",
+          "url": "https://www.ahzyyg.com"
+        },
+        {
+          "label": "合肥本地宝",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "高德地图POI坐标及公开电话信息",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "安徽省中医院公开信息",
+          "url": "https://www.ahzyyg.com"
+        },
+        {
+          "label": "安徽中医药大学第一附属医院官网：重症医学科ECMO技术开展简介",
+          "url": "https://www.ahtcm.edu.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "pla901-changjiang",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "中国人民解放军联勤保障部队第901医院",
+      "aliases": [
+        "901医院",
+        "原解放军第105医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "军队公立三级甲等综合性医院（原105医院，面向社会开放及医保定点）",
+      "commercialInsuranceNote": "属于公立三甲医院，常规商业医疗险认可（个别保单对军队医院特需或涉外服务有条款说明，投保/理赔前可核对“军队公立三甲”口径）。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市蜀山区长江西路424号（五里墩立交西北角）",
+      "phone": "0551-65966247 / 0551-65966510",
+      "coordinates": {
+        "lat": 31.858515,
+        "lng": 117.248014
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人与儿童急诊及严重创伤救治",
+        "成人ICU、胸痛中心、卒中中心、产科急救",
+        "心脏外科体外循环及成人ECMO生命支持"
+      ],
+      "cannotDo": [
+        "非专业儿童ECMO/PICU中心，极危重低龄患儿优先选择安徽省儿童医院或安医大一附院本部"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "合肥本地宝医院名录",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "维基百科/公开资料：联勤保障部队第901医院地址及三级甲等定位",
+          "url": "https://zh.wikipedia.org"
+        },
+        {
+          "label": "公开急诊服务信息",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ahchest-jixi",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "安徽省胸科医院（安徽省结核病防治研究所）",
+      "aliases": [
+        "安徽省胸科医院",
+        "安徽省结核病防治研究所"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等专科医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区绩溪路397号",
+      "phone": "0551-63615673",
+      "coordinates": {
+        "lat": 31.845509,
+        "lng": 117.258507
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "安徽省胸科医院配备胸心外科与呼吸 ICU 成人有创呼吸机及呼吸 ECMO 支持；无儿童 PICU 呼吸机，不接收普通社会综合急救。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "胸心外科、呼吸与危重症医学科（RICU）、肺部疾病与结核病专科诊疗",
+        "胸心及呼吸系统重症ECMO生命支持"
+      ],
+      "cannotDo": [
+        "非全科社会综合急诊医院，急性脑卒中、多发复合外伤、儿科或产科急症勿送往此院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "丁香园医院库",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "好大夫在线",
+          "url": "https://www.haodf.com"
+        },
+        {
+          "label": "好大夫在线/丁香园：安徽省胸科医院三甲专科与急诊/重症介绍",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "ustc-west",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "中国科学技术大学附属第一医院 西区（安徽省肿瘤医院）",
+      "aliases": [
+        "安徽省立医院西区",
+        "安徽省肿瘤医院"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等医院分院区（中科大附一院西区/肿瘤专科院区）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款（含恶性肿瘤住院/放化疗保障）。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区环湖东路107号",
+      "phone": "0551-65327777",
+      "coordinates": {
+        "lat": 31.857505,
+        "lng": 117.220514
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "西区（安徽省肿瘤医院）配备成人肿瘤重症监护室有创呼吸机，不设综合社会急诊及儿科/新生儿 PICU 呼吸机。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "各类恶性肿瘤手术、放疗、化疗、靶向及免疫治疗",
+        "肿瘤重症ICU监护及肿瘤急症处理"
+      ],
+      "cannotDo": [
+        "非社会大众综合急救医院，切勿因挂“省立医院”牌子而在急性心梗、脑卒中、车祸外伤或儿童急症时送往西区"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "中国科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中国科大附一院官网院区分布",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "安徽省医院协会",
+          "url": "https://www.ahyyxh.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cas-cancer-yangqiao",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "中国科学院合肥肿瘤医院",
+      "aliases": [
+        "中科院肿瘤医院",
+        "科学岛肿瘤医院",
+        "中科院合肥肿瘤医院"
+      ],
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "中国科学院合肥物质科学研究院举办的公立研究型三级肿瘤专科医院（非营利性）",
+      "commercialInsuranceNote": "属公立三级专科医院，常规商业医疗险认可公立三级普通部（特需/临床试验项目按条款核验）。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区仰桥路68号（原址科学岛环湖东路350号已迁新址）",
+      "phone": "0551-65595169",
+      "coordinates": {
+        "lat": 31.854965,
+        "lng": 117.190481
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "肿瘤精准放疗、多学科肿瘤诊疗与临床研究",
+        "院内急诊医学中心保障肿瘤相关急症及成人ICU基础监护"
+      ],
+      "cannotDo": [
+        "非心肺脑全科危重症ECMO中心，亦非儿童急危重症救治医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网证实设急诊医学中心及儿科亚专科，但未公开披露22:00-07:00夜间儿科值班、夜间CT及输血急诊手术独立接诊范围，专科边界尚不透明。",
+      "sources": [
+        {
+          "label": "中国科学院合肥物质科学研究院官网",
+          "url": "https://www.cas.cn"
+        },
+        {
+          "label": "中国科学院官方报道：中科院合肥肿瘤医院新院区搬迁与急诊医学中心介绍",
+          "url": "https://www.cas.cn"
+        },
+        {
+          "label": "中科院合肥研究院官网",
+          "url": "https://www.cas.cn"
+        },
+        {
+          "label": "中国科学院合肥物质科学研究院/肿瘤医院官网：急诊医学中心与儿科介绍",
+          "url": "https://www.cas.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ahch-sanlian",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "安徽省儿童医院（复旦大学附属儿科医院安徽医院）三里庵院区",
+      "aliases": [
+        "安徽省儿童医院西区",
+        "三里庵儿童医院",
+        "安徽省妇女儿童医学中心三里庵院区"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等儿童专科医院分院区（仅设门急诊与留观，核心ICU/ECMO不在此区）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "合肥市蜀山区淠河路14号",
+      "phone": "0551-65172057",
+      "coordinates": {
+        "lat": 31.857815,
+        "lng": 117.243017
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "三里庵西区不设 PICU 与住院有创呼吸机急救单元，儿童呼吸衰竭请直奔望江东路本院或深圳路总院。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时儿童常见病门急诊与输液留观初筛"
+      ],
+      "cannotDo": [
+        "无儿童ECMO、无独立PICU/NICU终极生命支持病房！极危重患儿（休克、呼吸衰竭、暴发性心肌炎）切勿在此停留，须直奔望江东路39号本院、深圳路总院或安医大一附院绩溪路本部"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未在官网公开三里庵院区(淠河路14号)22:00-07:00儿科急诊开放状态与夜间影像检验排班，且与市妇幼西区“西区”称谓混杂，夜间就诊存在跑空风险。",
+      "sources": [
+        {
+          "label": "高德POI及公开院区资料",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心公告",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网（hffy.com）院区与急诊设置说明",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "好大夫在线：安徽省儿童医院西区（三里庵院区）地址信息",
+          "url": "https://www.haodf.com"
+        },
+        {
+          "label": "安徽健康网/公开院区信息",
+          "url": "https://www.ahjk.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心/省儿童医院公开院区信息",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽健康网/好大夫在线：三里庵院区淠河路14号咨询信息",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hffy-west",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "蜀山区",
+      "name": "安徽省妇女儿童医学中心（合肥市妇幼保健院）西区",
+      "aliases": [
+        "合肥市妇幼保健院西院"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院分院区（2024年起市妇幼规范停用原“安徽省妇幼保健院”牌子，统一称安徽省妇女儿童医学中心）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市蜀山区长江西路与石镜路交叉口（地铁2号线桂庄站旁）",
+      "phone": "0551-62160159",
+      "coordinates": {
+        "lat": 31.850832,
+        "lng": 117.100371
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "城西片区妇产科门急诊、儿童门急诊初筛及常规分娩产科服务"
+      ],
+      "cannotDo": [
+        "无成人心肺ECMO、无大龄儿童ECMO；极高危孕产妇及危重新生儿重症转运依托益民街总院联动"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网未明确区分西区夜间24小时急诊究竟仅保障产科/新生儿还是全覆盖大龄儿童内外科急诊，且夜间急诊CT信息缺失，存在就诊跑空风险。",
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心（合肥市妇幼保健院）官网",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网院区介绍",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网：西区地址与急诊联系方式",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ustc-south",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "政务区",
+      "name": "中国科学技术大学附属第一医院 南区（安徽省脑科医院/安徽省心血管医院）",
+      "aliases": [
+        "安徽省立医院南区",
+        "政务区省立医院",
+        "安徽省脑科医院",
+        "安徽省心血管医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三级甲等医院核心南区院区（政务文化新区非独立法定行政区，行政归属蜀山区荷叶地街道）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市政务区天鹅湖路1号",
+      "phone": "0551-62284132 / 0551-62284067",
+      "coordinates": {
+        "lat": 31.815253,
+        "lng": 117.242984
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "南区具备成人有创/无创呼吸机与心外/神外/综合 ICU，但不设独立儿科急诊与儿童 PICU 呼吸机，儿童危重请去庐江路总院。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人心脑血管及综合急诊急救",
+        "极强成人VA-ECMO、主动脉夹层、急性心肌梗死及急性脑卒中救治",
+        "成人ICU重症监护"
+      ],
+      "cannotDo": [
+        "并非儿童急危重症中心（无儿童ECMO/PICU），儿童危重请前往安徽省儿童医院或安医大一附院绩溪路本部"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "中国科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中国科大附一院官网院区导航",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "中科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ayfy-gaoxin",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "高新区",
+      "name": "安徽医科大学第一附属医院 高新院区",
+      "aliases": [
+        "安医一附院高新院区",
+        "安医大一附院高新院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院高新院区（非独立法人外包，直属一体化三甲院区）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市高新区皖水路120号",
+      "phone": "0551-65908549",
+      "coordinates": {
+        "lat": 31.848415,
+        "lng": 117.13152
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人与儿童综合急诊（城西与高新区最核心综合急救中心）",
+        "成人ECMO生命支持与成人ICU、NICU",
+        "胸痛中心、卒中中心、创伤中心与产科急救"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿专门PICU与儿童ECMO实战救治仍集中于安医大一附院绩溪路本部及安徽省儿童医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "安医大一附院全院(2022年2月2岁重度烧伤患儿VA-ECMO+CRRT)具备儿童ECMO实战能力，高新院区设新生儿病区、小儿外科与成人ECMO，但官网未明确区分独立PICU与儿童ECMO救治究竟常驻高新院区还是集中于绩溪路本部，分院区边界不透明。",
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "安徽医科大学第一附属医院官网：高新院区24小时急诊电话",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "安医大一附院官网",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "安医大一附院官网：高新院区新生儿及小儿外科设置",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "新浪网：安医大一附院PICU成功为2岁烧伤患儿实施VA-ECMO报道",
+          "url": "https://www.sina.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "gaoxin-cardio",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "高新区",
+      "name": "合肥高新心血管病医院",
+      "aliases": [
+        "合肥高心医院",
+        "乐普医疗旗下合肥心血管医院"
+      ],
+      "category": "专科医院",
+      "level": "三级未定等",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "【已核实官方代码】统一社会信用代码52340000553252232X（“52”明确为安徽省民政厅登记的民办非企业单位，非营利性医疗机构，2009年12月登记成立，安徽省卫健委核发三级心血管病专科医院执业许可），2016年8月起加入A股上市公司乐普医疗集团。设有急诊科、胸痛中心、卒中中心及ICU/CCU，官网设24小时咨询投诉渠道且新闻报道载明对A型主动脉夹层实行“夹层不过夜”24小时MDT救治；但非心血管综合急症夜间边界仍建议致电0551-65390777确认。",
+      "commercialInsuranceNote": "非营利性民营医院，不属于“公立医院”；常规商业医疗险限制“公立医院”时通常不予报销，但部分合作商保或心脑血管专项险可核实准入。",
+      "emergencyTier": "specialty_er",
+      "address": "合肥市高新区科学大道98号",
+      "phone": "0551-65390777",
+      "coordinates": {
+        "lat": 31.846946,
+        "lng": 117.180466
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": true,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "心血管专科 ICU/CCU 配备成人有创呼吸机与心脏 ECMO；不接诊儿科及儿童呼吸危重症，夜间急诊边界待核。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "心血管内科/外科微创介入、人工心脏（LVAD）、中国房颤中心及胸痛急救",
+        "配备成人ECMO与心脏专科ICU（CCU）"
+      ],
+      "cannotDo": [
+        "非综合全科医院（勿与中科大附一院南区“安徽省心血管医院”混淆）；无儿童ECMO、产科或综合外伤抢救能力"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "该院为民营非营利三级心血管专科医院，不承担综合成人外伤或全科急诊(adultEr24h=false)；虽宣传胸痛中心与“夹层不过夜”绿色通道，但官网缺乏可检索的22:00-07:00夜间急诊及导管室全天候值守明示，第三方平台营业时间仅标08:00-17:00且混用长江西路663号与科学大道98号地址，夜间突发胸痛自行前往存在延误风险。 官网未公开22:00-07:00夜间急诊及急诊PCI/导管室全天候排班，第三方就诊页仅示日间门诊时段(08:00-17:00)且存在长江西路663号与科学大道98号多址混用，夜间急救边界不透明。 法人性质与18位统一社会信用代码（52340000553252232X，安徽省民政厅民办非企业单位）及三级心血管病专科资质已交叉核实；另提示就医注意：该院属心血管专科医院，虽设胸痛中心及24小时大血管急诊绿色通道，但夜间非心血管内科/外伤急症接诊范围未在官网详列。",
+      "sources": [
+        {
+          "label": "丁香园医院库",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "公开心血管专科资料",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "合肥高新心血管病医院官网",
+          "url": "https://www.gaoxinhosp.com"
+        },
+        {
+          "label": "丁香园/乐普医疗公开资料：合肥高新心血管病医院三级专科与ECMO设备信息",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "统一社会信用代码52340000553252232X公开记录",
+          "url": "https://www.csdn.net"
+        },
+        {
+          "label": "丁香园医院库（安徽省民政厅民非登记及三级专科信息）",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "凤凰网（主动脉夹层24小时MDT绿色通道报道）",
+          "url": "https://www.ifeng.com"
+        },
+        {
+          "label": "凤凰网安徽/丁香园：高新心血管病医院胸痛与主动脉夹层救治信息",
+          "url": "https://www.ifeng.com"
+        },
+        {
+          "label": "凤凰网安徽：高新心血管病医院主动脉夹层绿色通道报道",
+          "url": "https://www.ifeng.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ay2f-furong",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "经开区",
+      "name": "安徽医科大学第二附属医院（芙蓉路院区）",
+      "aliases": [
+        "安医二附院",
+        "安医大二附院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委直属/安徽医科大学直属公立三级甲等综合医院（紧邻政务区南部与经开区核心）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "合肥市经开区芙蓉路678号",
+      "phone": "0551-63869500",
+      "coordinates": {
+        "lat": 31.792166,
+        "lng": 117.206919
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安医大二附院芙蓉路院区明确设置成人 ICU、独立 PICU（儿童有创呼吸机）及 NICU，并配重症转运呼吸机；低龄儿童 ECMO 常规开展能力待进一步官方公示。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人与儿童综合急诊（经开区与城南极强三甲急救枢纽）",
+        "成熟成人ECMO（心跳骤停ECPR抢救有公开成功记录）",
+        "设有PICU、NICU、成人ICU及胸痛/卒中/创伤/危重孕产妇五大中心"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿专门ECMO团队公开案例较安徽省儿童医院、安医大一附院本部少，低龄患儿复杂ECMO建议同步对接两家省级儿童ECMO中心"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开报道确认该院具成人ECMO/ECPR及PICU儿童重症监护能力，但官网及省级ECMO调研均未见独立常规开展低龄儿童ECMO的明确临床案例或公示，极危重患儿家庭无法凭公开信息判断是否需直奔省儿童医院或安医大一附院本部。",
+      "sources": [
+        {
+          "label": "安徽医科大学第二附属医院/人民网报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "合肥本地宝",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "人民网：安医大二附院ECMO联合多学科成功抢救心跳骤停患者报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "安医大二附院公开急诊信息",
+          "url": "https://www.lehuo361.com"
+        },
+        {
+          "label": "中新网：安医大二附院PICU儿童重症监护救治报道",
+          "url": "https://www.chinanews.com.cn"
+        },
+        {
+          "label": "蚌埠医科大学/安徽省ECMO技术开展情况调研文献",
+          "url": "https://www.bbmu.edu.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bh-ahch-wangjiang",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "包河区",
+      "name": "安徽省儿童医院（望江路院区）",
+      "aliases": [
+        "复旦大学附属儿科医院安徽医院望江路院区",
+        "安徽省儿童医院本院",
+        "复旦大学附属儿科医院安徽医院",
+        "安徽省妇幼保健院（2024年12月新落户）"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等儿童专科医院（国家儿童区域医疗中心，政府办省级公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”要求；特需门诊/VIP病房通常除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区望江东路39号",
+      "phone": "0551-62237114",
+      "coordinates": {
+        "lat": 31.829002,
+        "lng": 117.274703
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": true,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "国家儿童区域医疗中心及安徽省儿童/新生儿急救中心，常规配备儿童与新生儿专用有创呼吸机、PICU/NICU 及携带呼吸机与 ECMO 的移动 ICU 转运车；不接诊成人。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时儿童急诊、儿童重症监护（PICU）与新生儿重症监护（NICU）",
+        "儿童ECMO、CRRT、机械通气等极危重症生命支持",
+        "儿童疑难重症、小儿内外科、遗传代谢与罕见病多学科救治"
+      ],
+      "cannotDo": [
+        "不接诊成人急危重症（胸痛、脑卒中、成人严重创伤请勿前往）",
+        "无成人ICU及成人24小时急诊",
+        "注意东侧望江东路416号为民营合肥长庚医院，急诊勿走错"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "国家卫健委医疗机构公开信息",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "安徽省儿童医院公开救治与院区信息",
+          "url": "https://www.ahch.org.cn"
+        },
+        {
+          "label": "国家卫健委/公开报道：安徽省儿童医院望江东路院区信息",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "新华网：安徽省儿童医院成功实施儿童ECMO联合CRRT救治案例",
+          "url": "https://www.news.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "丁香园/公开急诊资料",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-ustc-infection",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "包河区",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）感染病院",
+      "aliases": [
+        "合肥市传染病医院",
+        "安徽省立医院感染病院"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫健委与中科大共建省属公立三级甲等医院直属感染病专科院区（省级公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商保“二级及以上公立医院普通部”条件，但传染病住院及特定免责条款需核对保单。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区繁华大道118号（住院部）/ 宿松路218号（门诊部）",
+      "phone": "0551-63362999",
+      "coordinates": {
+        "lat": 31.789491,
+        "lng": 117.269499
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "感染病院按重大传染病定点医院规范配备成人 ICU 有创呼吸机与 ECMO；无儿科 PICU 呼吸机，22:00-07:00 接诊规则未在官网明示。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "法定传染病、重症肝炎、肝衰竭、复杂感染与发热待查专科救治",
+        "人工肝支持、结核及疑难感染性疾病的专业隔离诊疗与住院"
+      ],
+      "cannotDo": [
+        "非综合外伤、急性胸痛（心梗）或脑卒中急救医院",
+        "不承担常规骨科、产科或综合急诊手术，普通突发危重症请去总院或综合性三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网与中科大公开资料确认感染病院重症监护病房(ICU)按重大传染病定点医院规范配置ECMO等生命支持设备(仅限传染病重症，非普通社会大众外伤/心脑急诊)；但官网未公开披露22:00-07:00发热门诊及传染病急诊夜间接诊规则，存在夜间求诊不确定性。",
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "合肥市卫健委公开医疗机构信息",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "中国科大附一院官网：感染病院地址及总值班电话",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中科大附一院官网：感染病院重症医学与定点救治介绍",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "中国科学技术大学公开资料：感染病院ICU设备与ECMO配置",
+          "url": "https://www.ustc.edu.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-hfsy-wangjiang",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "包河区",
+      "name": "合肥市第三人民医院（望江路院区）",
+      "aliases": [
+        "合肥市三院老院区",
+        "安徽医科大学合肥第三临床学院",
+        "合肥市职业病防治院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院（市属公益二类事业单位），包河区城市医疗集团牵头单位。",
+      "commercialInsuranceNote": "符合绝大多数商业保险“二级及以上公立医院普通部”要求；特需服务除外。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市包河区望江东路204号",
+      "phone": "0551-63669099",
+      "coordinates": {
+        "lat": 31.832268,
+        "lng": 117.261947
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "望江路院区自 2026 年 7 月起升级改造期间全面停诊所有医疗服务，急诊与重症呼吸机支持已分流至上海路院区。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时成人急诊、胸痛/卒中急救绿色通道与常见急症溶栓/抢救",
+        "内外科住院、常规骨科/普外科手术、职业病专科及职业健康体检",
+        "包河区紧密型城市医疗集团向上转诊核心承接院区之一"
+      ],
+      "cannotDo": [
+        "极危重ECMO支持与超复杂多脏器移植建议优先对接上海路新区或中科大附一院总院/安医大一附院",
+        "无独立大规模儿童PICU，儿童极危重症直奔紧邻的安徽省儿童医院（望江东路39号）"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "重大口径变更警示：合肥市第三人民医院官网于2026年7月17日发布《关于望江路院区升级改造期间停诊所有医疗服务的公告》，望江路院区已暂停全部门急诊与住院医疗服务(ecmoAdult与24h急诊在改造期间均不可用)，医疗业务全面分流至上海路院区，但部分旧名录与地图仍显示望江路24小时接诊，极易导致急危重患者跑空。 官网已公告2026年7月起望江路院区全面停诊升级改造，但第三方地图与旧名录仍将其标为24小时急诊接诊点，存在严重误导与夜间跑空风险。",
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "合肥市第三人民医院官网（ahhfsy.cn）两院区地址与急诊电话",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "合肥市第三人民医院官网：2026年7月17日望江路院区升级改造停诊公告",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "合肥市第三人民医院官网：望江路院区升级改造停诊所有医疗服务公告",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bh-hfsy-shanghai",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "包河区",
+      "name": "合肥市第三人民医院（上海路院区）",
+      "aliases": [
+        "合肥市三院新区",
+        "合肥市第三人民医院新院区",
+        "市三院上海路新区",
+        "合肥市中医院（西区挂牌部分）"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等综合医院新总院区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "符合绝大多数商业保险“二级及以上公立医院普通部”要求；特需病房除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区淝河镇鱼梁路2号（龙川路与上海路交汇处）",
+      "phone": "0551-68998120",
+      "coordinates": {
+        "lat": 31.803414,
+        "lng": 117.320387
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时综合急诊、胸痛中心、卒中中心、创伤中心综合抢救与重症监护（ICU）",
+        "大型现代化住院部、多学科微创与急诊手术、核医学与影像检查",
+        "承接淝河、骆岗、大圩等包河东部/南部急诊与住院转诊"
+      ],
+      "cannotDo": [
+        "儿童及新生儿极危重需ECMO/PICU救治时仍优先转往安徽省儿童医院",
+        "高危特重传染病需转诊中科大附一院感染病院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "上海路院区24小时成人急诊明确，但官网未公开披露22:00-07:00儿科急诊值班安排，望江路院区停诊后该院区夜间儿科接诊边界仍不透明。",
+      "sources": [
+        {
+          "label": "合肥市第三人民医院官网",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "合肥市第三人民医院官网：上海路院区2024年4月开诊与胸痛卒中急诊电话",
+          "url": "https://www.ahhfsy.cn"
+        },
+        {
+          "label": "好大夫在线：合肥市第三人民医院ICU与ECMO技术介绍",
+          "url": "https://www.haodf.com"
+        },
+        {
+          "label": "合肥市第三人民医院官网：上海路院区急诊与儿科信息",
+          "url": "https://www.ahhfsy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-hfsy-binhu",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "滨湖新区",
+      "name": "合肥市第一人民医院（滨湖院区）",
+      "aliases": [
+        "合肥市滨湖医院",
+        "合肥滨湖医院",
+        "市一院南区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院滨湖核心院区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求（注意国际医疗部/特需病房通常除外）。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市包河区（滨湖新区）长沙路3200号",
+      "phone": "0551-82138120",
+      "coordinates": {
+        "lat": 31.75443,
+        "lng": 117.307923
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "滨湖新区及包河南部最高等级24小时综合急诊与危重症救治中心",
+        "胸痛中心、卒中中心、创伤中心、成人ICU、NICU及ECMO支持能力",
+        "全学科大型手术、血液透析、产科及眼视光等综合诊疗"
+      ],
+      "cannotDo": [
+        "儿童极危重需PICU或儿童ECMO支持时，优先由120转往安徽省儿童医院（望江路/深圳路总院）"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网列明滨湖院区设儿科病区、新生儿病区(NICU)及成人ICU(含成人ECPR/ECMO)，但未公开披露是否独立设置儿童重症监护室(PICU)及是否开展低龄儿童ECMO。极危重患儿夜间送诊存在专科救治边界不清与二次转院延误风险。",
+      "sources": [
+        {
+          "label": "合肥市第一人民医院官网",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "合肥市卫健委公开名录",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "合肥市第一人民医院官网：滨湖院区地址与24小时值班电话",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "合肥市第一人民医院官网：滨湖院区儿科（儿科病区与NICU）科室介绍",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "人民网：合肥市滨湖医院ECPR与新生儿脑损伤亚低温救治报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "合肥市第一人民医院官网：滨湖院区儿科与危重新生儿救治中心",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "人民网：合肥市滨湖医院ECPR救治与夜间儿科门诊报道",
+          "url": "https://www.people.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bhxq-hffy-binhu",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "滨湖新区",
+      "name": "安徽省妇女儿童医学中心（南区）",
+      "aliases": [
+        "合肥市妇幼保健院滨湖院区",
+        "安徽省妇女儿童医学中心滨湖院区",
+        "合肥市妇幼保健院南区"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院（安徽省妇女儿童医学中心直属南区，公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；产科VIP/特需套间除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市包河区滨湖科学城云谷路与江城路交口西北角",
+      "phone": "0551-68116199",
+      "coordinates": {
+        "lat": 31.716457,
+        "lng": 117.289469
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时高危孕产妇急诊、产科分娩、新生儿救治（NICU）与妇科急症",
+        "儿童门急诊初筛与妇幼健康全周期保健"
+      ],
+      "cannotDo": [
+        "不接诊成人男性或非妇产科综合急危重症（成人心梗/脑卒中/骨科外伤请去市一院滨湖院区）",
+        "儿童极危重需ECMO支持时转诊安徽省儿童医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "南区急诊热线公开，但官网未公开说明22:00-07:00是否接诊非新生儿期大龄儿童急诊及是否具备夜间急诊CT支持，信息不完整。",
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网：南区地址、电话（0551-68116199）及2024年12月5日南区住院部全面启用公告",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网：南区住院部与急诊热线",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hfey-heping",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "瑶海区",
+      "name": "合肥市第二人民医院（和平路院区）",
+      "aliases": [
+        "安徽医科大学附属合肥医院本部",
+        "合肥市二院和平路院区",
+        "安徽医科大学附属合肥医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等综合医院本部（市属公益二类事业单位），瑶海区“1+X”紧密型城市医疗集团牵头单位。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区和平路246号",
+      "phone": "0551-62203666",
+      "coordinates": {
+        "lat": 31.866415,
+        "lng": 117.325867
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时综合急诊、胸痛中心、卒中中心、创伤中心、成人ICU与NICU",
+        "东区核心三甲综合外科、介入导管室、血透及各学科重症住院",
+        "瑶海区紧密型城市医疗集团总牵头院区"
+      ],
+      "cannotDo": [
+        "儿童极危重需PICU或儿童ECMO支持时，优先转诊安徽省儿童医院或中科大附一院总院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "学术期刊与安徽省ECMO调研证实合肥市第二人民医院具备成人ECMO/ECPR救治能力，且和平路院区设急诊中心与ICU，但官网及公开新闻均未披露ECMO设备与值守团队究竟常驻和平路老院区还是广德路新院区，危重患者夜间赴和平路院区存在分院区间转运风险。",
+      "sources": [
+        {
+          "label": "合肥市第二人民医院官网",
+          "url": "https://www.hfey.cn"
+        },
+        {
+          "label": "合肥市卫健委公开信息",
+          "url": "https://wjw.hefei.gov.cn"
+        },
+        {
+          "label": "合肥市第二人民医院公开简介：国家级胸痛/高级卒中中心与院区电话",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "本地宝：合肥市第二人民医院24小时儿科急诊公示",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "安徽省医院协会",
+          "url": "https://www.ahyyxh.com"
+        },
+        {
+          "label": "中国临床医学/学术文献：合肥市第二人民医院ECPR及ECMO救治研究",
+          "url": "https://www.whuhzzs.com"
+        },
+        {
+          "label": "皖南医学院公开资料：和平路院区与广德路院区ICU概况",
+          "url": "https://www.wnmc.edu.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hfey-guangde",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "瑶海区",
+      "name": "合肥市第二人民医院（广德路院区）",
+      "aliases": [
+        "合肥市二院新区",
+        "合肥市第二人民医院东区",
+        "市二院东区/新区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等综合医院新区（市属公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区广德路与乐水路交叉口",
+      "phone": "0551-62965102 / 0551-62965470",
+      "coordinates": {
+        "lat": 31.855835,
+        "lng": 117.356635
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "合肥东部大型现代化三甲急诊与重症中心（24小时急诊、ICU、胸痛/卒中急救）",
+        "大规模综合内外科病房、肿瘤及微创外科诊疗"
+      ],
+      "cannotDo": [
+        "极端疑难儿童危重症（需儿童ECMO）需转诊安徽省儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "合肥市第二人民医院官网",
+          "url": "https://www.hfey.cn"
+        },
+        {
+          "label": "公开资料：合肥市第二人民医院广德路院区地址电话及ECMO设备配备",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "合肥本地宝",
+          "url": "https://www.bendibao.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-hffy-east",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "瑶海区",
+      "name": "安徽省妇女儿童医学中心（东区）",
+      "aliases": [
+        "合肥市妇幼保健院东区",
+        "原合肥市第五人民医院"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属公立三级甲等妇幼保健院东区（合并原合肥市五院资源，公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；VIP产科套间除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市瑶海区裕溪路中段（红旗建材批发市场斜对面）",
+      "phone": "0551-69118599",
+      "coordinates": {
+        "lat": 31.864902,
+        "lng": 117.332351
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时孕产妇急救、高危分娩、NICU及妇产科急症手术",
+        "瑶海及东部区域儿童常见病门急诊与基础综合服务"
+      ],
+      "cannotDo": [
+        "非成人男性胸痛/脑卒中/严重复合创伤急救主力医院（请前往相邻市二院和平路或广德路院区）"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网：东区地址与联系电话",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "yh-ahs2y-dangshan",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "瑶海区",
+      "name": "安徽省第二人民医院（砀山路主院区）",
+      "aliases": [
+        "安徽省二院总院",
+        "安徽医学高等专科学校附属医院",
+        "安徽省二院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属公立三级甲等综合医院总院（省级公益二类事业单位；地处北二环砀山路1868号，执业登记归属瑶海区嘉山路街道，服务北城及新站/庐阳周边）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市瑶海区北二环砀山路1868号",
+      "phone": "0551-64286009",
+      "coordinates": {
+        "lat": 31.89596,
+        "lng": 117.305416
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急诊、胸痛中心、卒中中心、创伤中心、成人ICU",
+        "省级三甲全学科手术、职业病临床及预防接种门诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（需儿童ECMO/PICU）优先转安徽省儿童医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "主院区24小时成人与眼科急诊明确，但官网未公开22:00-07:00儿科急诊是否独立值守及夜间收治年龄边界。",
+      "sources": [
+        {
+          "label": "安徽省第二人民医院官网",
+          "url": "https://www.ahsph.cn"
+        },
+        {
+          "label": "本地宝医院行政区划信息",
+          "url": "https://www.bendibao.com"
+        },
+        {
+          "label": "安徽省第二人民医院官网（ahs2y.com）总院地址及急诊电话",
+          "url": "https://www.ahs2y.com"
+        },
+        {
+          "label": "安徽省第二人民医院官网",
+          "url": "https://www.ahs2y.com"
+        },
+        {
+          "label": "安徽省第二人民医院官网：砀山路主院区急诊医学中心与儿科设置",
+          "url": "https://www.ahs2y.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-ayfy-north",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "新站区",
+      "name": "安徽医科大学第一附属医院（北区）",
+      "aliases": [
+        "安徽省公共卫生临床中心",
+        "安医大一附院北区",
+        "原安医大四附院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "省属公立三级甲等综合性医院（由安徽医科大学第一附属医院一体化直属管理，与安徽省公共卫生临床中心合署，省级公益二类事业单位）。",
+      "commercialInsuranceNote": "完全符合商业保险“二级及以上公立医院普通部”要求；特需部门除外。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市新站区淮海大道100号",
+      "phone": "0551-66332120",
+      "coordinates": {
+        "lat": 31.94141,
+        "lng": 117.337471
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "新站区及合肥北部最高等级24小时综合急诊、成人ICU、胸痛/卒中/创伤抢救",
+        "高水平综合内外科手术、感染与公共卫生重症救治",
+        "紧密托管三十头等新站区基层社区卫生服务中心并承接转诊"
+      ],
+      "cannotDo": [
+        "如遇儿童极危重需儿童ECMO支持，优先转往安徽省儿童医院或安医大一附院绩溪路本部协同"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "安医大一附院北区（安徽省公共卫生临床中心）官网",
+          "url": "https://www.ahsphcc.cn"
+        },
+        {
+          "label": "安医大一附院北区服务平台",
+          "url": "https://www.ayfybq.cn"
+        },
+        {
+          "label": "安徽省公共卫生临床中心/安医大一附院北区官网（ahsphcc.cn）",
+          "url": "https://www.ahsphcc.cn"
+        },
+        {
+          "label": "人民网：安医大一附院北区急诊ECMO与重症救治报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "安徽省公共卫生临床中心官网",
+          "url": "https://www.ahsphcc.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xz-boe-hospital",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "新站区",
+      "name": "合肥京东方医院",
+      "aliases": [
+        "京东方医院"
+      ],
+      "category": "综合医院",
+      "level": "三级未定等",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "大型社会办营利性三级综合性医院（京东方科技集团全资投资建设，通过JCI国际认证，省市医保定点A级单位）。",
+      "commercialInsuranceNote": "【商保高风险核心案例】虽然硬件与急诊实力接近三甲水平且为合肥市医保定点A级单位，但属企业投资的“营利性民营三级医院”；绝大多数普通百万医疗险/住院险明确限定“公立医院普通部”，直接拒赔！仅在高端商业医疗险直付网络或明确扩展至“医保定点民营三级医院”的特定保单内可用。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市新站区东方大道1266号（东方大道与文忠路交口西北侧）",
+      "phone": "0551-66981666",
+      "coordinates": {
+        "lat": 31.947945,
+        "lng": 117.372638
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时综合急诊、胸痛/卒中中心、ICU、心血管/骨科/神经/肿瘤/妇儿多学科手术",
+        "省市医保定点报销、预防接种门诊及规范化国际化诊疗流程"
+      ],
+      "cannotDo": [
+        "普通大众商保（限定公立二级及以上普通部）通常拒赔，入住前务必向保险公司客服核实是否在特约赔付清单内",
+        "极罕见极危重多脏器ECMO或省级重点专病疑难转诊可对接安医大一附院北区/省立总院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网已确认成人急诊与急诊骨科7x24小时开放，但未公开妇儿中心儿科22:00-07:00夜间急诊独立值班规则，存在儿童夜间就医不确定性。",
+      "sources": [
+        {
+          "label": "合肥京东方医院官网",
+          "url": "https://www.boe.com"
+        },
+        {
+          "label": "安徽医科大学公开招聘及设立信息",
+          "url": "https://www.ahmu.edu.cn"
+        },
+        {
+          "label": "合肥京东方医院官网（boe.com）：24h热线、120分站及ICU/ECMO介绍",
+          "url": "https://hospital.boe.com"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "合肥京东方医院官网",
+          "url": "https://hospital.boe.com"
+        },
+        {
+          "label": "合肥京东方医院官网：24小时急诊科与妇儿中心介绍",
+          "url": "https://hospital.boe.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ustc-luyang-main",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "庐阳区",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）",
+      "aliases": [
+        "安徽省立医院总院",
+        "中科大附一院中区",
+        "安徽省立医院",
+        "中科大附一院总院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属、中国科学技术大学直属三甲公立综合医院",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐阳区庐江路17号",
+      "phone": "0551-62283120",
+      "coordinates": {
+        "lat": 31.859677,
+        "lng": 117.284958
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": true,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "中科大附一院（安徽省立医院）庐江路总院同时具备成人综合 ICU 有创呼吸机、独立 PICU 儿童专用有创呼吸机、NICU 新生儿呼吸机与重症转运呼吸机。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "全科成人及儿科急危重症抢救，具备成人ICU、PICU/NICU及ECMO高级生命支持",
+        "国家级胸痛中心、卒中中心、创伤中心及高危孕产妇救治中心",
+        "全学科高难度手术、肿瘤综合诊疗、器官移植及疑难重症会诊"
+      ],
+      "cannotDo": [
+        "高难度传染病隔离收治需转往其感染病院（包河区繁华大道118号）",
+        "就诊与急诊负荷极高，普通感冒、轻症慢性病开药不建议占用意向抢救资源",
+        "特需门诊/VIP服务及高值自费外购耗材不在常规医保或普通部商保报销范围"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn/"
+        },
+        {
+          "label": "国家疾控/接种机构公开目录",
+          "url": "https://www.chinacdc.cn/"
+        },
+        {
+          "label": "中国科学技术大学附属第一医院（安徽省立医院）官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "国家卫健委医疗机构信息参考",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "中科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hfsy-huaihe-luyang",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "庐阳区",
+      "name": "合肥市第一人民医院（淮河路院区）",
+      "aliases": [
+        "合肥市一院本部",
+        "合肥红十字会医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属市级三甲公立综合医院，亦为庐阳区多家社区中心医联体牵头单位",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐阳区淮河路390号",
+      "phone": "0551-62183120",
+      "coordinates": {
+        "lat": 31.869684,
+        "lng": 117.274744
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人综合急诊急救、ICU重症监护、胸痛/卒中/创伤急诊救治",
+        "各主流内外科住院手术、常规儿科与产科诊疗及体检",
+        "与庐阳区多数街道社区卫生服务中心实行双向转诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童专用ECMO或复杂PICU支持）建议优先对接安徽省儿童医院或中科大附一院",
+        "与滨湖院区（市滨湖医院）分设不同院区，部分大型专科重心在滨湖院区，就诊前需确认科室分布"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "人民网证实淮河路本部急危重症医学部常规开展VA-ECMO辅助PCI及暴发性心肌炎ECMO抢救(ecmoAdult=true)；但存在儿科急诊口径冲突：官网明确儿科专科资源与夜间儿科专家门诊集中于滨湖院区，未单独公示本部22:00-07:00儿科急诊值班安排(原数据误标pediatricEr24h=true)。 官网称24小时急诊覆盖常见急症，同时又明确儿科重点门急诊及夜专家门诊集中于滨湖院区，未公示本部深夜儿科专科排班，与此前数据集误标pediatricEr24h=true存在口径冲突。",
+      "sources": [
+        {
+          "label": "合肥市第一人民医院官网",
+          "url": "https://www.hfyy.cn/"
+        },
+        {
+          "label": "合肥市卫健委公开名录",
+          "url": "https://wjw.hefei.gov.cn/"
+        },
+        {
+          "label": "合肥市第一人民医院官网（hfyy.cn）院区地址与服务电话",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "合肥市第一人民医院官网",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "人民网：合肥市第一人民医院本部VA-ECMO救治心梗与暴发性心肌炎报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "合肥市第一人民医院官网：本部与滨湖院区儿科布局信息",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "合肥市第一人民医院官网：本部急诊与滨湖儿科布局",
+          "url": "https://www.hfyy.cn"
+        },
+        {
+          "label": "人民网：市一院滨湖院区夜间儿科专家门诊报道",
+          "url": "https://www.people.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hffy-yimin-luyang",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "庐阳区",
+      "name": "安徽省妇女儿童医学中心（益民街院区）",
+      "aliases": [
+        "合肥市妇幼保健院总院",
+        "安徽省妇幼保健院（原冠名）",
+        "合肥市妇幼保健院",
+        "原挂牌“安徽省妇幼保健院”（2024年初已停止使用该省牌并更名）"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫生健康委员会直属公立三级甲等妇幼保健院（注：2024年底“安徽省妇幼保健院”牌子调整落户安徽省儿童医院，原益民街院区继续作为安徽省妇女儿童医学中心/合肥市妇幼保健院总院运行）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省合肥市庐阳区益民街15号",
+      "phone": "0551-69118719",
+      "coordinates": {
+        "lat": 31.865994,
+        "lng": 117.279475
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时高危孕产妇急诊分娩、产科危重症救治及NICU新生儿重症监护",
+        "妇科肿瘤微创手术、辅助生殖及儿童常见病门诊保健",
+        "注意核实名称变化，勿与深圳路安徽省儿童医院（现同时挂牌安徽省妇幼保健院）混淆院区"
+      ],
+      "cannotDo": [
+        "非成人综合创伤、心脑血管急症（胸痛、脑卒中）救治医院",
+        "不具备成人综合ICU及大型成人普外科/神经外科急诊能力",
+        "大龄儿童极危重症（需PICU/儿童ECMO）建议直接转往安徽省儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "安徽省妇女儿童医学中心/合肥本地宝公示",
+          "url": "https://m.bendibao.com/"
+        },
+        {
+          "label": "国家疾控/预防接种公开咨询",
+          "url": "https://www.chinacdc.cn/"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网（hffy.com）：更名及各院区急诊热线",
+          "url": "https://www.hffy.com"
+        },
+        {
+          "label": "安徽省健康服务业协会：2024年12月安徽省妇幼保健院落户安徽省儿童医院及市妇幼更名说明",
+          "url": "https://www.jkah.org.cn"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心官网",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-ahch-shenzhen",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "肥西县",
+      "name": "安徽省儿童医院（深圳路院区/总院）",
+      "aliases": [
+        "安徽省妇女儿童医学中心（行政挂牌“安徽省妇幼保健院”）",
+        "复旦大学附属儿科医院安徽医院",
+        "复旦大学附属儿科医院安徽医院总院",
+        "安徽省儿童医学中心",
+        "安徽省妇幼保健院（2024年12月成立落户）"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省卫生健康委员会直属三级甲等公立儿童专科医院（国家儿童区域医疗中心，2024年底“安徽省妇幼保健院”牌子调整落户该院）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市肥西县杭埠河大道（原深圳路）与青龙潭路交口东北角",
+      "phone": "0551-63293091",
+      "coordinates": {
+        "lat": 31.690996,
+        "lng": 117.164854
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": true,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安徽省儿童医院总院（深圳路），设独立 PICU、NICU 与儿童/新生儿专用有创呼吸机及重症转运团队；不接诊成人。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "全省最高级别儿童急危重症抢救：24小时儿科急诊、PICU、NICU及儿童/新生儿ECMO",
+        "儿童复杂心脏、神经、肿瘤外科手术及新生儿转运急救网络",
+        "逐步拓展妇产孕产专科承接服务"
+      ],
+      "cannotDo": [
+        "非成人内外科综合医院，成人急危重症（心梗、脑卒中、成人创伤）请勿前往",
+        "注意区分该院（位于肥西深圳路）与原合肥市妇幼保健院各院区（位于益民街/长江西路/裕溪路/云谷路）"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "安徽省儿童医院官方公开信息",
+          "url": "https://wjw.ah.gov.cn/"
+        },
+        {
+          "label": "人民网：安徽省儿童医院总院（深圳路院区）及国家区域医疗中心介绍",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "安徽省健康服务业协会：2024年12月安徽省妇幼保健院成立并落户安徽省儿童医院报道",
+          "url": "https://www.jkah.org.cn"
+        },
+        {
+          "label": "维基百科：合肥轨道交通省儿童医院新区站坐标参考",
+          "url": "https://zh.wikipedia.org"
+        },
+        {
+          "label": "安徽省妇女儿童医学中心/省儿童医院公开信息",
+          "url": "https://www.hffy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fx-rmyy-ayfy-south",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "肥西县",
+      "name": "肥西县人民医院（安徽医科大学第一附属医院南区）",
+      "aliases": [
+        "安医大一附院肥西院区",
+        "安医大一附院南区",
+        "肥西县人民医院新院区（紧密型合作/统筹院区）"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "由安徽医科大学第一附属医院整体托管并挂牌“安医大一附院南区/肥西院区”（肥西县政府办县级龙头医院引入省属三甲同质化管理，国家心血管病区域医疗中心依托院区）",
+      "commercialInsuranceNote": "托管后按三甲管理且主体为公立综合医院，常规商业保险普遍认可；极少数严格核查县医院原始执业证等级的保单，至少满足二级及以上公立医院条件",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市肥西县上派镇翡翠路与云谷路/天海路交口（老院区原在上派镇中街路5号，主力已迁新址）",
+      "phone": "0551-63236777",
+      "coordinates": {
+        "lat": 31.746056,
+        "lng": 117.158327
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "肥西县域最高级别综合急救：24小时成人急诊、ICU重症监护、心血管及卒中中心",
+        "承接安医大一附院派驻专家门诊、复杂三四级手术与住院诊疗",
+        "县域医共体核心龙头双向转诊"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童ECMO或复杂PICU支持）建议直接120送往紧邻的安徽省儿童医院深圳路总院",
+        "部分极罕见移植或疑难超大型专科仍需协调绩溪路本部会诊/转诊"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "挂牌“安徽医科大学第一附属医院南区”，外观与安医大一附院直属院区高度相似；实际法定主体为肥西县政府举办的独立县级公立二级甲等医院（由安医大一附院整体托管协作，且其18位统一社会信用代码在公开网络摘要中未直接打印），高难度危重症（如儿童ECMO或复杂多发创伤）仍需核对院区真实救治边界，切勿与安医大一附院直属三甲本部混淆。 已核实消缺：安医大一附院官网2024年1月、2025年5月及2026年3月多次公开报道南区(肥西)重症医学科三病区成功开展VA-ECMO/ECPR及ECMO辅助肺栓塞取栓救治，成人ECMO能力确凿(ecmoAdult=true)；儿童极危重仍需转往紧邻的省儿童医院深圳路总院。",
+      "sources": [
+        {
+          "label": "安徽医科大学第一附属医院官网",
+          "url": "https://www.ayfy.com/"
+        },
+        {
+          "label": "人民网安徽托管签约报道",
+          "url": "https://www.people.com.cn/"
+        },
+        {
+          "label": "安徽医科大学第一附属医院官网：南区24小时急诊电话",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "维基百科：安医大一附院南区及肥西地址参考",
+          "url": "https://zh.wikipedia.org"
+        },
+        {
+          "label": "安医大一附院官网",
+          "url": "https://www.ayfy.com"
+        },
+        {
+          "label": "安医大一附院官网：南区重症医学科三病区VA-ECMO/ECPR救治报道",
+          "url": "https://www.ayfy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "fd-rmyy-ayfy-east",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "肥东县",
+      "name": "肥东县人民医院（安徽医科大学第一附属医院东城院区）",
+      "aliases": [
+        "安医大一附院东城院区",
+        "肥东县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "肥东县政府办县级公立综合医院（二级甲等），由安徽医科大学第一附属医院紧密托管并挂牌“东城院区”",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）（提示：门头挂有安医大一附院东城院区牌子，但独立法人及执业等级仍按县医院二级甲等认定，商保核保可按二级公立正常赔付）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市肥东县店埠镇瑶岗路与店忠路交口",
+      "phone": "0551-67776006 / 0551-67711120",
+      "coordinates": {
+        "lat": 31.869922,
+        "lng": 117.462346
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "肥东县域综合医疗与急救龙头：24小时综合急诊、成人ICU、胸痛/卒中急救与常规多学科手术",
+        "依托安医大一附院专家下沉开展常规三四级手术与重点专科诊疗",
+        "肥东县域医共体牵头总院"
+      ],
+      "cannotDo": [
+        "非三甲总院本部独立架构，不具备儿童/成人ECMO或PICU极危重症救治能力",
+        "极危重症创伤、急性复杂主动脉夹层或儿童极危重症需120转诊至合肥市区三甲总院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "挂牌省属三甲名院“安徽医科大学第一附属医院东城院区”，易使患者误以为系安医大一附院直属直管三甲院区；实际上其法定独立法人仍为肥东县人民医院（统一社会信用代码12340122485099271P，肥东县政府举办的县级二级甲等公立综合医院），属县级医院由省属三甲紧密托管模式，急危重症收治兜底能力不能等同于安医大一附院绩溪路本部。",
+      "sources": [
+        {
+          "label": "肥东县人民医院（安医大一附院东城院区）官网",
+          "url": "https://www.ahsfdxrmyy.com/"
+        },
+        {
+          "label": "国家医保局定点机构信息",
+          "url": "https://www.nhsa.gov.cn/"
+        },
+        {
+          "label": "肥东县人民医院官网（ahsfdxrmyy.com）：地址及2025年胸痛中心再认证",
+          "url": "https://www.ahsfdxrmyy.com"
+        },
+        {
+          "label": "肥东县人民医院官网",
+          "url": "https://www.ahsfdxrmyy.com"
+        },
+        {
+          "label": "肥东县人民医院官网（信用代码12340122485099271P公示）",
+          "url": "https://www.ahsfdxrmyy.com/"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-ustc-north",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "长丰县",
+      "name": "中国科学技术大学附属第一医院（安徽省立医院）北区",
+      "aliases": [
+        "安徽省立医院北城院区",
+        "上海瑞金医院安徽医院（国家区域医疗中心）",
+        "上海市第六人民医院安徽医院",
+        "国家创伤区域医疗中心"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属三甲公立医院中国科大附一院直属北城院区（国家区域医疗中心，与上海交大医学院附属瑞金医院共建）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市长丰县双墩镇阜阳北路与龙湖北路交叉口西北侧",
+      "phone": "0551-62224100 / 0551-62224094",
+      "coordinates": {
+        "lat": 31.956527,
+        "lng": 117.266487
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "合肥北部及长丰县最高水平三甲综合急救：24小时急诊、成人ICU、大型神经/消化/心血管内外科手术",
+        "依托瑞金医院与中科大附一院同质化专家团队诊治疑难杂症"
+      ],
+      "cannotDo": [
+        "极危重儿童PICU/儿童ECMO（如复杂新生儿/儿科生命支持）仍建议优先对接中科大附一院总院或安徽省儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "已核实消缺：人民网报道证实中科大附一院北区急诊重症医学科成功实施VV-ECMO救治重症肺炎ARDS患者(ecmoAdult=true)；同时官网与新浪安徽报道证实北区门诊2楼5区已正式开设24小时儿科急诊，同步修正此前pediatricEr24h误标为false的口径冲突。",
+      "sources": [
+        {
+          "label": "中国科学技术大学附属第一医院官网",
+          "url": "https://www.ahslyy.com.cn/"
+        },
+        {
+          "label": "中国科大附一院官网：北区开诊与电话公示",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "四川在线/官方新闻：国家创伤区域医疗中心2023年8月全面开诊",
+          "url": "https://www.scol.com.cn"
+        },
+        {
+          "label": "中科大附一院官网",
+          "url": "https://www.ahslyy.com.cn"
+        },
+        {
+          "label": "新浪安徽北区24h儿科急诊报道",
+          "url": "https://www.sina.com.cn"
+        },
+        {
+          "label": "人民网：中科大附一院北区急诊重症医学科VV-ECMO救治报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "中科大附一院官网及新浪安徽：北区24小时儿科急诊开设信息",
+          "url": "https://www.ahslyy.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cf-rmyy",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "长丰县",
+      "name": "长丰县人民医院",
+      "aliases": [
+        "长丰县第一人民医院",
+        "长丰县总医院",
+        "长丰县医院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "长丰县卫健委举办的县级公立二级甲等综合医院（县域医共体牵头总院）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市长丰县水湖镇长寿路91号（北门下塘路98号）",
+      "phone": "0551-66671097",
+      "coordinates": {
+        "lat": 32.479968,
+        "lng": 117.152358
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "长丰县北部主城区（水湖镇）核心急救中心：24小时综合急诊、ICU、常见外科与骨科手术、分娩与儿科常规病房",
+        "全县医共体向上转诊枢纽"
+      ],
+      "cannotDo": [
+        "不具备ECMO、高级儿童PICU或超大型三甲疑难心脑外科抢救能力",
+        "极危重症须沿合淮/阜阳北路快速转往省立医院北区（双墩）或市区三甲总院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网仅明确急诊科24小时值班制，未单独公示22:00-07:00儿科急诊独立值守与夜间血库保障，夜间儿科边界不透明。",
+      "sources": [
+        {
+          "label": "长丰县人民医院官网",
+          "url": "https://www.cfxrmyy.com/"
+        },
+        {
+          "label": "长丰县人民医院官网（cfxrmyy.com）：地址及24小时值班电话",
+          "url": "https://www.cfxrmyy.com"
+        },
+        {
+          "label": "长丰县人民医院官网",
+          "url": "https://www.cfxrmyy.com"
+        },
+        {
+          "label": "长丰县人民医院官网：急诊科24小时值班与科室信息",
+          "url": "https://www.cfxrmyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "lj-rmyy",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "庐江县",
+      "name": "庐江县人民医院",
+      "aliases": [
+        "庐江县总医院",
+        "庐江县医院"
+      ],
+      "category": "综合医院",
+      "level": "三级未定等",
+      "ownership": "public_gov",
+      "ownershipDetail": "庐江县卫健委举办的县级公立综合医院（已晋升/按三级综合医院运行，省立医院对口支援合作单位）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市庐江县庐城镇文明中路32号（本部）/ 城东大道12号（东区）",
+      "phone": "0551-82561120",
+      "coordinates": {
+        "lat": 31.253513,
+        "lng": 117.32332
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "庐江县最高级别综合急危重症救治中心：24小时急诊、ICU、胸痛/卒中中心、全县核心住院手术与高危孕产妇救治",
+        "县域医共体牵头总院"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童ECMO或复杂PICU支持）或超大型罕见病手术需转合肥市区省级三甲医院（如安徽省儿童医院、中科大附一院）"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "庐江县人民医院官网",
+          "url": "https://www.ahljyy.com/"
+        },
+        {
+          "label": "国家卫健委县级医院能力公示",
+          "url": "https://www.nhc.gov.cn/"
+        },
+        {
+          "label": "庐江县人民医院官网（ahljyy.com）：院区地址、急诊电话及急诊小区设置",
+          "url": "https://www.ahljyy.com"
+        },
+        {
+          "label": "高德地图POI坐标（GCJ-02转WGS-84）",
+          "url": "https://www.amap.com"
+        },
+        {
+          "label": "庐江县人民医院官网",
+          "url": "https://www.ahljyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-ayfy",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "巢湖市",
+      "name": "安徽医科大学附属巢湖医院",
+      "aliases": [
+        "原巢湖市第一人民医院",
+        "安徽省精神医学中心"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校安徽医科大学直属三级甲等公立综合医院（同时挂牌安徽省精神医学中心）",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险、重疾险“二级及以上公立医院普通部”要求（特需部/国际部/VIP病房除外）",
+      "emergencyTier": "critical_center",
+      "address": "安徽省合肥市巢湖市巢湖北路64号",
+      "phone": "0551-82324252",
+      "coordinates": {
+        "lat": 31.610153,
+        "lng": 117.872752
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "环巢湖及合肥东部最高级别三甲公立急救中心：24小时急诊、成人ICU、胸痛/卒中/创伤急诊救治",
+        "安徽省精神医学中心承担区域重型精神心理危急症诊疗",
+        "各主要内外科住院及三四级手术"
+      ],
+      "cannotDo": [
+        "儿童极危重症（如需要儿童专用ECMO或复杂儿童专科PICU）仍建议通过120高速转往合肥市区安徽省儿童医院或中科大附一院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "急诊科与EICU 24小时运行明确，但官网未公开22:00-07:00儿科急诊独立接诊安排与夜间血库开放细节，夜间儿科透明度不足。 已核实成人ECMO能力：人民网公开报道证实安医大附属巢湖医院(安医大第四附属医院)急诊科与重症医学科成功实施ECMO救治重症肺炎合并重度ARDS患者(ecmoAdult=true)；另提示该院夜间儿科急诊独立值班边界尚未在官网明示。",
+      "sources": [
+        {
+          "label": "安徽医科大学官网附属医院名录",
+          "url": "https://www.ahmu.edu.cn/"
+        },
+        {
+          "label": "安徽省医院协会公开资料",
+          "url": "https://www.ahyyxh.com/"
+        },
+        {
+          "label": "安徽医院协会/丁香园：安医大附属巢湖医院三甲及移交安医大信息",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "安徽省医院协会",
+          "url": "https://www.ahyyxh.com"
+        },
+        {
+          "label": "人民网：安医大附属巢湖医院ECMO成功救治重度ARDS患者报道",
+          "url": "https://www.people.com.cn"
+        },
+        {
+          "label": "安医大附属巢湖医院官网",
+          "url": "https://www.aychfy.com"
+        },
+        {
+          "label": "人民网：安医大附属巢湖医院24小时急诊科与EICU介绍",
+          "url": "https://www.people.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "ch-hf8y",
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "district": "巢湖市",
+      "name": "合肥市第八人民医院",
+      "aliases": [
+        "巢湖市人民医院",
+        "合肥市中西医结合医院",
+        "原巢湖市第二人民医院",
+        "原巢湖市中医院（已并入整合）"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "合肥市卫健委直属市级公立综合医院（已整合原巢湖市中医院；医保与公开等级历来为二级甲等，正推进三级综合医院建设）",
+      "commercialInsuranceNote": "符合常规商业医疗险“二级及以上公立医院普通部”门槛（须注意确认实际就诊部门非特需/外购自费耗材合规性）",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省合肥市巢湖市人民路319号",
+      "phone": "0565-2393799",
+      "coordinates": {
+        "lat": 31.604147,
+        "lng": 117.866743
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "巢湖市区核心综合急救与中西医结合诊疗：24小时急诊、ICU、常见内外科、中医专科住院",
+        "巢湖市域紧密型医共体牵头医院之一"
+      ],
+      "cannotDo": [
+        "复杂极危重症（如需要ECMO、高难度儿科PICU）建议直接送安医大附属巢湖医院或转合肥市区三甲总院",
+        "原位于东风路十字街5号的巢湖市中医院已整体并入本院，勿再跑空"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "sources": [
+        {
+          "label": "好大夫在线/百科沿革信息",
+          "url": "https://www.haodf.com/"
+        },
+        {
+          "label": "微医/公开医疗机构名录：合肥市第八人民医院地址与二甲资质",
+          "url": "https://www.wedoctor.com"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

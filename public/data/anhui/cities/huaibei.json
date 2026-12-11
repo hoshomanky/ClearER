@@ -1,0 +1,554 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "huaibei",
+  "cityName": "淮北市",
+  "region": "anhui-north",
+  "populationWan": 193.2,
+  "coverageTier": "L1",
+  "roleSummary": "常住人口193.2万的皖北能源与工业城市，核心急救呈“公立三甲+央企控股改制三甲”双柱格局：淮北市人民医院（相山主院区）与淮北矿工总医院（华润医疗收购改制的非营利性国企背景三甲，已公开实现ECMO救治突破），下辖濉溪县医院为核心县域三级医院，并依托约27分钟高铁直连徐州形成跨省极速走廊。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "徐州",
+      "travelTime": "高铁最快约27分钟（淮北站/淮北北站至徐州东/徐州站）",
+      "whenToUse": "极端心肺衰竭需大队列儿童ECMO、新生儿极危重外科急症或复杂多学科创伤时，经高铁约半小时快速进入徐州淮海经济区医疗中心。",
+      "targetHospitals": [
+        "徐州医科大学附属医院",
+        "徐州市儿童医院",
+        "徐州市中心医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约1小时15至40分钟",
+      "whenToUse": "需安徽省内医保联动及省立/安医/省儿童医院省级专科会诊时南下转诊。",
+      "targetHospitals": [
+        "安徽省儿童医院",
+        "中国科学技术大学附属第一医院（安徽省立医院）"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "hb-peoples-xiangshan",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "相山区",
+      "name": "淮北市人民医院（相山院区/主院区）",
+      "aliases": [
+        "淮北市人民医院本部"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮北市卫健委直属公立三级甲等综合医院（未参与华润改制）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮北市相山区淮海西路66号",
+      "phone": "0561-3055021",
+      "coordinates": {
+        "lat": 33.961,
+        "lng": 116.788
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "市级公立龙头三甲，设综合ICU及儿科，常规开展包括儿童有创呼吸机辅助通气在内的危重症抢救，并参与省级ECMO质控；但公开渠道未见独立ECMO大量成功病例公告及PICU独立建制详情，故ECMO与PICU标为unknown。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "淮北市相山区核心24小时成人与儿童急诊、胸痛、卒中与创伤救治",
+        "成人ICU有创机械通气与儿童呼吸衰竭抢救"
+      ],
+      "cannotDo": [
+        "极危重患者如需立即启动ECMO，请拨打总机核实当班备勤情况，并同步对比淮北矿工总医院或27分钟高铁赴徐州"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "虽然参加省级ECMO质控，但公开新闻缺少独立ECMO开机例数及独立PICU/NICU具体分层呼吸机台数披露。",
+      "sources": [
+        {
+          "label": "丁香园（淮北市人民医院）",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "好大夫在线（淮北市人民医院）",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hb-peoples-lieshan",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "烈山区",
+      "name": "淮北市人民医院（烈山院区）",
+      "aliases": [
+        "淮北市东部新区院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮北市属公立三甲医院分院区",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮北市烈山区沱河路与宁山路交叉口西南角",
+      "phone": "0561-3055021（总院联动）",
+      "coordinates": {
+        "lat": 33.882,
+        "lng": 116.805
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "分院区设门急诊及综合住院支持，核心高精尖ICU与儿童危重症团队仍在淮海西路66号相山主院区。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "烈山区就近常规门急诊处置与初稳转运"
+      ],
+      "cannotDo": [
+        "极危重创伤、心肺衰竭或危重儿童需直奔相山主院区或矿工总医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "分院区夜间儿科急救与呼吸机配置未单独向社会披露明细。",
+      "sources": [
+        {
+          "label": "好大夫在线（淮北市人民医院多院区）",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hb-kuanggong",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "相山区",
+      "name": "淮北矿工总医院（华润医疗旗下）",
+      "aliases": [
+        "淮矿总医院",
+        "华润淮北矿工总医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "原淮北矿务局职工医院，经华润医疗（现华润健康）收购重组，属央企控股改制的非营利性企业医院（三级甲等）",
+      "commercialInsuranceNote": "现为非营利性三甲医院且为基本医保定点，但因经过央企控股改制，部分商业医疗险理赔审核会查验“公立/非营利性质”登记证明，投保理赔前建议与保险公司核验单位名称。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮北市相山区长山北路1号（民生巷旁）",
+      "phone": "0561-3068204 / 0561-3068218",
+      "coordinates": {
+        "lat": 33.963,
+        "lng": 116.798
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "淮北地区规模领先的三甲综合医院，创伤外科、ICU实力雄厚，已公开报道首次成功应用ECMO技术抢救危重患者；院内设PICU与NICU救治单元及高档成人/儿童有创呼吸机，低龄儿童独立ECMO尚无公开实证。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "公开证实开展成人ECMO体外生命支持抢救",
+        "24小时严重创伤、胸痛、卒中、成人ICU及儿童PICU/NICU重症监护"
+      ],
+      "cannotDo": [
+        "需清晰辨识其“华润健康旗下非营利改制三甲”产权身份，个别严苛商保需事前确认",
+        "低龄婴幼儿如需ECMO仍建议高铁27分钟迅速送往徐州市儿童医院或南下合肥"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "央企华润医疗收购背景易使患者误判为纯政府举办公立医院或营利性民营医院（实为非营利三甲）；低龄儿童ECMO未见公开实例。",
+      "sources": [
+        {
+          "label": "华润医疗官网",
+          "url": "https://www.crhealthcare.com.hk"
+        },
+        {
+          "label": "丁香园（淮北矿工总医院）",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hb-tcm",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "相山区",
+      "name": "淮北市中医医院",
+      "aliases": [
+        "淮北市中医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮北市属公立三级甲等中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮北市相山区翠峰路",
+      "phone": "0561-3198120（24小时急诊）",
+      "coordinates": {
+        "lat": 33.954,
+        "lng": 116.784
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设安徽省中医特色专科重症医学科（ICU），具备成人呼吸机及卒中救治能力；非独立儿童PICU有创机械通气枢纽。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时中西医结合急诊（含0561-3198120急救调度）、脑卒中及成人ICU"
+      ],
+      "cannotDo": [
+        "不具备ECMO或极危重儿童PICU终极支持条件"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "翠峰路具体门牌号在部分公开索引未统一，且儿科重症有创呼吸机独立配备能力未在官网明确列明。",
+      "sources": [
+        {
+          "label": "淮北市中医医院官网",
+          "url": "https://www.ahshbszyyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hb-mch",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "相山区",
+      "name": "淮北市妇幼保健院",
+      "aliases": [
+        "淮北市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮北市属公立三级妇幼保健院",
+      "commercialInsuranceNote": "符合公立三级专科医院普通部常规疾病条款，常规产科分娩与保健除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省淮北市相山区长山路10号",
+      "phone": "0561-3116988（24小时服务热线） / 0561-3116968（新生儿科）",
+      "coordinates": {
+        "lat": 33.958,
+        "lng": 116.797
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设专门新生儿科及新生儿重症监护病房（NICU，电话0561-3116968），以及儿一/儿二病区；大龄儿童PICU专用有创呼吸机未获公开证实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "危重新生儿（NICU）救治、高危孕产妇分娩与常规儿科诊疗"
+      ],
+      "cannotDo": [
+        "不接诊成人内科/外科急危重症及多发外伤",
+        "大龄儿童极危重呼吸衰竭请紧邻就近对比长山北路1号淮北矿工总医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "与紧邻的淮北矿工总医院仅隔一条街道，极易混淆；儿一/儿二病区是否配备独立儿童PICU有创呼吸机尚未在官网细化说明。",
+      "sources": [
+        {
+          "label": "淮北市妇幼保健院官网",
+          "url": "https://www.hbfybj.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hb-fourth-peoples",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "烈山区",
+      "name": "淮北市第四人民医院",
+      "aliases": [
+        "淮北四院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮北市属公立二级综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”基础条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮北市烈山区",
+      "phone": "120 / 需通过市卫健委或114核实分机",
+      "coordinates": {
+        "lat": 33.886,
+        "lng": 116.801
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "设常规内、外、骨、中医等临床科室，无独立儿童PICU、NICU及ECMO支持能力，危重患儿及成人大重症需直奔矿工总医院或市人民医院。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "常见病基础门急诊与常规骨伤、内科住院"
+      ],
+      "cannotDo": [
+        "不具备高阶ICU、儿童PICU及胸痛/卒中中心救治能力"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开资料中具体精确街区门牌号、24小时急诊专线及成人有创呼吸机设备情况透明度较低。",
+      "sources": [
+        {
+          "label": "淮北市人民政府医疗名录",
+          "url": "https://www.huaibei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hb-chaoyang",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "相山区",
+      "name": "淮北朝阳医院",
+      "aliases": [
+        "朝阳医院（淮北）"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "社会办医疗机构/营利性民营综合医院（医保定点）",
+      "commercialInsuranceNote": "高风险警示：属民营医院（非公立医院）！绝大多数百万医疗险要求“二级及以上公立医院普通部”，在此就诊极可能遭遇商业保险拒赔或仅限基本医保结算。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省淮北市相山区淮海东路与南湖路交叉口南100米",
+      "phone": "0561-3951000",
+      "coordinates": {
+        "lat": 33.952,
+        "lng": 116.812
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": "unknown",
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "民营社会办医，主打常见病诊疗、康复与体检；未证实儿童PICU、NICU及成人高阶ICU呼吸机救治配置。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "常见病综合门诊、基础住院及健康体检服务"
+      ],
+      "cannotDo": [
+        "危急重症切勿盲目送往，商业医疗险持有人尤其注意非公立性质带来的拒赔风险"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "商业保险对“民营综合医院”存在普遍理赔除外条款，且该院急危重症夜间值守与抢救硬件未充分公开披露。",
+      "sources": [
+        {
+          "label": "淮北朝阳医院官网",
+          "url": "https://www.hbcyyy.com"
+        },
+        {
+          "label": "淮北市人民政府公告",
+          "url": "https://www.huaibei.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hb-suixi-peoples",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "濉溪县",
+      "name": "濉溪县医院（濉溪县人民医院）",
+      "aliases": [
+        "濉溪县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "濉溪县属公立三级综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮北市濉溪县溪河路20号（溪河路与淮海路交叉口西侧）",
+      "phone": "0561-6829227（公开监督热线）",
+      "coordinates": {
+        "lat": 33.621,
+        "lng": 116.768
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "国家标准版胸痛中心、安徽省五星防治卒中中心（三级卒中中心）、市级特色新生儿专科（NICU），公开确认配备成人及儿童有创呼吸机；不开展ECMO。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "濉溪县域24小时标准胸痛、高级卒中溶栓/取栓及成人ICU抢救",
+        "新生儿重症（NICU）及儿童呼吸衰竭初稳机械通气"
+      ],
+      "cannotDo": [
+        "不具备ECMO，需要体外生命支持或极低龄儿童高阶PICU时需北上淮北矿工总医院或高铁入徐州"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立PICU专职床位及ECMO转运设备配备详情，且缺乏对外直通的24小时急诊公开专线。",
+      "sources": [
+        {
+          "label": "淮北市人民政府及医院公开信息",
+          "url": "https://www.huaibei.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hb-suixi-tcm",
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "district": "濉溪县",
+      "name": "濉溪县中医医院（白杨路院区）",
+      "aliases": [
+        "濉溪县中医院"
+      ],
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "濉溪县属公立中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮北市濉溪县经济开发区白杨路1号（另设沱河路109号院区）",
+      "phone": "0561-6077185（卒中咨询） / 0561-6828306",
+      "coordinates": {
+        "lat": 33.635,
+        "lng": 116.782
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "设二级医院卒中中心及常规中西医急诊；不设独立儿童PICU、NICU及儿童有创呼吸机。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "县域常规中西医结合急诊及二级医院脑卒中救治"
+      ],
+      "cannotDo": [
+        "极危重成人及儿童呼吸衰竭应前往濉溪县医院或淮北市区三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "双院区（白杨路与沱河路）分工及成人ICU有创呼吸机配置数量未公开详述。",
+      "sources": [
+        {
+          "label": "濉溪县中医医院官网",
+          "url": "https://www.sxxzyyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

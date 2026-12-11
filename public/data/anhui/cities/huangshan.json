@@ -1,0 +1,659 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "huangshan",
+  "cityName": "黄山市",
+  "region": "anhui-south",
+  "populationWan": 131.7,
+  "coverageTier": "L1",
+  "roleSummary": "皖南山地旅游大市与华东毒蛇咬伤救治重镇。黄山市人民医院是全市唯一明确备案并加入省联盟的公立三甲成人ECMO中心，且常规储备抗蛇毒血清；祁门县蛇伤研究所附属蛇伤医院拥有国家级非遗“祁门蛇伤疗法”与最全血清谱，构筑皖南蛇伤防线。黄山首康医院属佰泽医疗旗下民营三级医院，需明确商保及PICU核验边界；经黄山北站高铁73至100分钟直达杭州，是极危重儿童与顶尖专科跨省黄金救命通道。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "杭州",
+      "travelTime": "高铁约1小时13分-1小时40分（黄山北站至杭州东站/杭州西站）",
+      "whenToUse": "儿童ECMO、独立PICU重症、复杂先天性心脏病、大面积烧伤或需要浙大一院/二院/浙大儿院极高阶生命支持时",
+      "targetHospitals": [
+        "浙江大学医学院附属第一医院",
+        "浙江大学医学院附属第二医院",
+        "浙江大学医学院附属儿童医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约1小时20分-1小时50分（黄山北站至合肥南站）",
+      "whenToUse": "安徽省内医保直结转诊或安医大一附院/中科大附一院/省儿童医院协同救治时",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（安徽省立医院）",
+        "安徽医科大学第一附属医院",
+        "安徽省儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "hs-rmyy",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "屯溪区",
+      "name": "黄山市人民医院（屯溪总院）",
+      "aliases": [
+        "黄山市黄山人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "黄山市政府举办的公立三级甲等综合医院（另于黄山路3号设口腔院区，急救综合主院区位于栗园路4号）。",
+      "commercialInsuranceNote": "政府办纯公立三甲，医保与各类商业医疗险全面认可。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省黄山市屯溪区栗园路4号",
+      "phone": "18955911716",
+      "coordinates": {
+        "lat": 29.711,
+        "lng": 118.318
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网确认重症医学科为省级重点学科建设单位，已通过国家限制类技术ECMO备案并加入省ECMO专科联盟；设有NICU新生儿监护与抗蛇毒血清定点储备，但独立大龄儿童PICU与儿童有创呼吸机未见明确单列。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时导诊（18955911716）、成人ECMO体外膜肺氧合与省重点学科级成人ICU支持",
+        "黄山市抗蛇毒血清定点救治（抗蝮蛇/抗五步蛇血清，建议行前电询）",
+        "新生儿NICU及胸痛、卒中、多发伤全市总托底"
+      ],
+      "cannotDo": [
+        "未公开证实独立儿童PICU及儿童ECMO独立开机能力，极危重患儿可经黄山北站75分钟高铁直转杭州浙大儿院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "成人ECMO备案与抗蛇毒血清均获官网和国家平台实证，但儿童独立PICU与儿童有创呼吸机配置未明确单列，且口腔院区（黄山路3号）与总院（栗园路4号）地址在部分第三方导航存在混用。",
+      "sources": [
+        {
+          "label": "黄山市人民医院官网",
+          "url": "https://www.hssyy.com"
+        },
+        {
+          "label": "国家医保信息平台抗蛇毒血清记录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hs-zyy",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "屯溪区",
+      "name": "黄山市中医医院（黎阳新院区）",
+      "aliases": [
+        "新安医学传承创新中心"
+      ],
+      "category": "中医医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "黄山市属公立三级中医医院（新院区2023年底落成启用）。",
+      "commercialInsuranceNote": "政府办公立三级中医院，医保及主流商业医疗险认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市屯溪区黎阳镇鸿祥山路1号",
+      "phone": "12345",
+      "coordinates": {
+        "lat": 29.708,
+        "lng": 118.288
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": "unknown",
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "新院区启用后对外公开直拨24小时急诊电话及ICU有创呼吸机规模仍不充分，不作为心肺/儿科危重症首诊医院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "新安医学特色中西医结合门急诊与常规中医住院诊疗"
+      ],
+      "cannotDo": [
+        "不开展ECMO，无独立PICU/NICU，急性胸痛/卒中/严重呼吸衰竭请直赴黄山市人民医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官方公开页面缺少独立的24小时急诊值班直拨电话及ICU呼吸机配置明细。",
+      "sources": [
+        {
+          "label": "黄山市中医医院及地方产业/医疗公开报道",
+          "url": "https://www.hshzyy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hs-shoukang-gaoxin",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "屯溪区",
+      "name": "黄山首康医院（高新院区）",
+      "aliases": [
+        "黄山高新区中心医院",
+        "佰泽医疗黄山首康医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "民营三级综合医院，原早期登记为非营利性社会办医，2020年加入上市医疗集团佰泽医疗（Bayzed Health）。",
+      "commercialInsuranceNote": "重要商保提示：为黄山市及屯溪区医保定点医院，但属于佰泽医疗集团控股运营的民营三级医院；凡购买严格要求“公立二级及以上医院”的百万医疗险或住院险，入院前务必联系保险公司核实民营非营利性医院理赔资格，避免自费赔付受阻。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市屯溪区黄山高新区梅林大道58号",
+      "phone": "0559-2310909",
+      "coordinates": {
+        "lat": 29.736,
+        "lng": 118.272
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "院方官网披露设有标准版胸痛/卒中/创伤中心与层流ICU病房及儿科住院病区；但公开资料未确认ECMO独立开展实绩，亦未确认独立PICU与儿童有创呼吸机。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "黄山高新区及屯溪西区24小时成人急诊、胸痛/卒中/创伤抢救与层流ICU成人机械通气"
+      ],
+      "cannotDo": [
+        "未公开证实ECMO及独立PICU能力，极危重患者（尤其商业保险严格限公立者）应审慎核实或选黄山市人民医院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "常挂牌“黄山高新区中心医院”而弱化民营集团背景；2020年并入佰泽医疗集团后产权为社会办医，且ECMO/PICU独立实绩未公开明确。",
+      "sources": [
+        {
+          "label": "黄山首康医院官网",
+          "url": "https://www.hsskyy.com"
+        },
+        {
+          "label": "佰泽医疗集团官网院区介绍",
+          "url": "https://www.bayzedhealthcare.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hs-shoukang-xinyuan",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "屯溪区",
+      "name": "黄山首康医院（新园院区）",
+      "aliases": [
+        "首康医院新园分院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "佰泽医疗旗下民营三级医院黄山首康医院位于屯溪老城区的新园分院。",
+      "commercialInsuranceNote": "民营集团分院，医保定点但商保理赔受“公立医院”条款限制，就诊前需确认保单约定。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市屯溪区新园东路82号",
+      "phone": "0559-2111703",
+      "coordinates": {
+        "lat": 29.713,
+        "lng": 118.334
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": "unknown",
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "重症层流ICU与核心急救资源主要集中于梅林大道高新主院区，新园院区未单独公开有创呼吸机及夜间急诊规模。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "屯溪城区常规综合门诊、住院及向梅林大道高新院区联动转诊"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU，极危重急症应去黄山市人民医院或高新院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "分院区急诊与ICU呼吸机配置未单独公示。",
+      "sources": [
+        {
+          "label": "黄山首康医院官网院区分布",
+          "url": "https://www.hsskyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hs-sanyuan",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "徽州区",
+      "name": "黄山市第三人民医院（徽州区人民医院）",
+      "aliases": [
+        "徽州区人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "徽州区属公立二级综合医院（同时挂牌黄山市第三人民医院）。",
+      "commercialInsuranceNote": "公立二级综合医院，医保定点；商保需核实二级公立覆盖条件。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市徽州区岩寺镇永佳大道592号",
+      "phone": "0559-3511120",
+      "coordinates": {
+        "lat": 29.827,
+        "lng": 118.338
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网公布24小时急救热线0559-3511120；紧邻黄山北站与屯溪市区，极危重症可直接快速转入黄山市人民医院或上高铁转杭州。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "徽州区24小时基层急救首诊与转运过渡"
+      ],
+      "cannotDo": [
+        "无ECMO、无独立PICU/NICU"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立成人ICU有创呼吸机配置台数及毒蛇血清库存。",
+      "sources": [
+        {
+          "label": "黄山市第三人民医院官网",
+          "url": "https://www.hssdsyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hs-huangshanqu",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "黄山区",
+      "name": "黄山区人民医院",
+      "aliases": [
+        "原太平县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "黄山区属公立二级甲等综合医院，黄山风景区北大门及太平湖片区核心急救医院。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保及主流商保通常认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市黄山区甘棠镇太平中路",
+      "phone": "0559-8532032",
+      "coordinates": {
+        "lat": 30.295,
+        "lng": 118.129
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "黄山风景区北大门首要急救依托，具备成人急诊创伤（登山坠伤/突发心脑血管事件）与成人ICU呼吸支持；儿童有创呼吸机未单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "黄山风景区北线登山游客创伤、高空救援伤及突发心脑急症24小时首诊抢救"
+      ],
+      "cannotDo": [
+        "无ECMO，重型颅脑/复合伤与儿童危重症需稳定后转黄山市人民医院或合肥/芜湖"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "山区景区北大门关键节点，但官网未公开儿童有创呼吸机及抗蛇毒血清常备型号。",
+      "sources": [
+        {
+          "label": "黄山市公开医疗急救电话名录",
+          "url": "https://www.gdzyy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hs-shexian",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "歙县",
+      "name": "歙县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "歙县属公立二级甲等综合医院，按三级标准推进建设。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保及常规商保认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市歙县徽城镇歙州大道",
+      "phone": "0559-6531260",
+      "coordinates": {
+        "lat": 29.867,
+        "lng": 118.431
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时急救值班电话0559-6531260，具备成人ICU及呼吸机支持；儿童PICU与有创呼吸机未公开单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "歙县全境24小时成人急诊、山区创伤及急性心脑血管病初筛稳定"
+      ],
+      "cannotDo": [
+        "无ECMO，独立儿童PICU未确认；东部乡镇距杭州千岛湖方向较近，可与120协同评估"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露儿童有创呼吸机及抗蛇毒血清常备品种。",
+      "sources": [
+        {
+          "label": "歙县公开医疗机构信息",
+          "url": "https://www.qyiliao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hs-xiuning",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "休宁县",
+      "name": "休宁县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "休宁县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保定点，主流商保一般认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市休宁县海阳镇齐云山大道",
+      "phone": "0559-7516925",
+      "coordinates": {
+        "lat": 29.789,
+        "lng": 118.187
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时值班电话0559-7516925；毗邻屯溪城区，重度呼吸衰竭及儿童重症可就近转入黄山市人民医院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "休宁县域及齐云山片区24小时基础急诊救治与转运前处置"
+      ],
+      "cannotDo": [
+        "无ECMO、无独立PICU/NICU"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "成人ICU有创呼吸机数量及血清库存未公开详列。",
+      "sources": [
+        {
+          "label": "国家医保信息及应急名录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hs-qimen",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "祁门县",
+      "name": "祁门县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "祁门县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保定点，主流商保一般认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市祁门县祁山镇",
+      "phone": "0559-4521873",
+      "coordinates": {
+        "lat": 29.857,
+        "lng": 117.717
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时值班电话0559-4521873；蛇伤高发山区若发生毒蛇咬伤，同县设有专门的安徽省祁门蛇伤研究所附属医院可供协同。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "祁门县域24小时综合急诊、外伤处理与重症基础呼吸稳定"
+      ],
+      "cannotDo": [
+        "无ECMO、无独立PICU/NICU"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "成人有创呼吸机床位及直属血清储备未单独公布。",
+      "sources": [
+        {
+          "label": "国家医保及应急值班名录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hs-qimen-sheshang",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "祁门县",
+      "name": "安徽省祁门蛇伤研究所附属医院（祁门蛇伤医院）",
+      "aliases": [
+        "祁门蛇伤研究所",
+        "祁门蛇伤医院"
+      ],
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "公立科研与专科医疗机构，中国首家集蛇伤研究、治疗和药物生产于一体的机构，“祁门蛇伤疗法”国家级非物质文化遗产保护单位。",
+      "commercialInsuranceNote": "公立专科医疗机构，医保报销依地方目录执行；商保非蛇伤综合ICU住院理赔前需核对专科医院等级认定。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省黄山市祁门县祁山镇",
+      "phone": "120",
+      "coordinates": {
+        "lat": 29.854,
+        "lng": 117.711
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "华东及皖南核心毒蛇咬伤救治枢纽，抗蝮蛇/五步蛇/银环蛇/眼镜蛇血清谱及“祁门蛇药”体系最全；非综合心肺ICU中心，极危重呼吸肌麻痹需协同综合医院机械通气。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "皖南及周边省份各类剧毒蛇（五步蛇、蝮蛇、银环蛇等）咬伤血清与中西医结合特效救治"
+      ],
+      "cannotDo": [
+        "不承担普通胸痛、卒中、重度创伤及儿童PICU/ECMO综合危重症抢救"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "毒蛇咬伤血清与专科救治能力为区域标杆，但非综合三甲ICU，银环蛇等神经毒致呼吸肌麻痹危象需提前确认呼吸机及联动综合医院抢救能力。",
+      "sources": [
+        {
+          "label": "国家级非遗网及国家医保抗蛇毒血清目录",
+          "url": "https://www.ihchina.cn"
+        },
+        {
+          "label": "国家医保信息平台血清采购名录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hs-yixian",
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "district": "黟县",
+      "name": "黟县人民医院（黄山市人民医院黟县分院）",
+      "aliases": [
+        "黄山市人民医院黟县分院"
+      ],
+      "category": "综合医院",
+      "level": "二乙",
+      "ownership": "public_gov",
+      "ownershipDetail": "黟县公立二级乙等综合医院，挂牌黄山市人民医院黟县分院。",
+      "commercialInsuranceNote": "公立二乙医院，医保定点；投保“仅限二级甲等及以上公立医院”的商业医疗险可能不覆盖住院理赔，需转黄山市人民医院。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省黄山市黟县碧阳镇",
+      "phone": "0559-5522731",
+      "coordinates": {
+        "lat": 29.925,
+        "lng": 117.941
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时值班电话0559-5522731；作为二乙县级医院，重度呼吸衰竭及危重创伤需依托黄山市人民医院医联体上转屯溪。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "黟县及宏村/西递景区周边基础急诊首诊、止血固定与上转前稳态处理"
+      ],
+      "cannotDo": [
+        "无ECMO、无独立PICU/NICU，高阶危重症须立即转往黄山市人民医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "二乙资质及成人有创呼吸机配置数量未公开详细披露，且宏村/西递游客容易误以为景区县医院具备三甲抢救能力。",
+      "sources": [
+        {
+          "label": "黄山市人民医院医联体及国家卫健信息",
+          "url": "https://www.hssyy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

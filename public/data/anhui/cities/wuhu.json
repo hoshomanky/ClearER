@@ -1,0 +1,789 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "wuhu",
+  "cityName": "芜湖市",
+  "region": "anhui-south",
+  "populationWan": 379.7,
+  "coverageTier": "L1",
+  "roleSummary": "皖南医疗龙头与省域副中心。弋矶山医院承担皖江及皖南成人ECMO、PICU与疑难重症托底，2025年7月江北院区开诊并与北京天坛医院安徽医院协同建设国家神经系统区域医疗中心；芜湖市一院（挂牌市儿童医学中心）与皖医二附院等补齐市区及经开区危重分流，跨省30至45分钟高铁直达南京医疗高地。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "南京",
+      "travelTime": "高铁约30-45分钟（芜湖站/芜湖南站至南京南站）",
+      "whenToUse": "儿童ECMO、罕见儿科心脏/肿瘤手术、复杂移植及需国家级顶尖专科手术且生命体征允许高铁转运时",
+      "targetHospitals": [
+        "江苏省人民医院",
+        "南京鼓楼医院",
+        "南京市儿童医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约40-50分钟（芜湖站至合肥南站）",
+      "whenToUse": "省内医保直结转诊、疑难儿科重症及血液/肿瘤协同救治",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（安徽省立医院）",
+        "安徽医科大学第一附属医院",
+        "安徽省儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "wh-yijishan-benbu",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "镜湖区",
+      "name": "皖南医学院第一附属医院（弋矶山医院）本部",
+      "aliases": [
+        "弋矶山医院",
+        "皖医一附院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属公立三甲综合医院，皖南医学院直属第一附属医院，省内及皖南地区急危重症区域医疗中心。",
+      "commercialInsuranceNote": "省级公立三甲，医保与主流商业医疗险普遍认可，无民营或基层限制。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省芜湖市镜湖区赭山西路2号",
+      "phone": "0553-96519",
+      "coordinates": {
+        "lat": 31.352,
+        "lng": 118.362
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "本部综合ICU、PICU及NICU均配备成人/儿童/新生儿有创及转运呼吸机，具备成人ECMO跨区域转运救治能力；儿童ECMO独立常规开展边界未见公开专项单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "成人VV/VA-ECMO体外膜肺氧合与跨院转运",
+        "成人及儿童多发伤、胸痛、卒中24小时急诊手术与ICU/PICU/NICU机械通气",
+        "皖南地区各县市危重患儿及危重成人转诊托底"
+      ],
+      "cannotDo": [
+        "儿童ECMO独立例数未公开披露，极危重婴幼儿体外生命支持需先电话核实或联动南京/合肥",
+        "抗蛇毒血清常备品种随季节变化，蛇伤就诊前需急诊电话确认库存"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "成人ECMO、PICU与NICU已获公开核验，但儿童ECMO是否独立常规开展及抗蛇毒血清实时库存未在官方公开页逐项单列。",
+      "sources": [
+        {
+          "label": "芜湖市人民政府及公开科研/临床注册信息",
+          "url": "https://www.wuhu.gov.cn"
+        },
+        {
+          "label": "国家临床试验注册中心院址登记",
+          "url": "https://www.chictr.org.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-yijishan-jiangbei",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "鸠江区",
+      "name": "皖南医学院第一附属医院（弋矶山医院）江北院区",
+      "aliases": [
+        "弋矶山医院江北院区",
+        "江北产业集中区院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "弋矶山医院一院多区新建主战区（2025年7月16日开诊），省属公立三甲分院。",
+      "commercialInsuranceNote": "公立三甲分院，医保与商保按三甲公立标准执行，急诊需确认夜间专科排班开放情况。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市鸠江区苏州路6号（江北产业集中区大龙湾片区）",
+      "phone": "0553-96519",
+      "coordinates": {
+        "lat": 31.418,
+        "lng": 118.295
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "2025年7月新开诊院区具备综合成人急诊与ICU呼吸支持；儿童PICU、新生儿NICU及独立ECMO机组是否已全天候独立驻守未见明确官方披露。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "江北片区成人急诊首诊与基础生命支持",
+        "依托弋矶山医院本部开展跨江绿色通道联动转诊"
+      ],
+      "cannotDo": [
+        "不可默认其已具备与赭山西路本部同等的24小时儿童PICU与ECMO独立开机能力",
+        "极危重儿童或需ECMO患者应直接前往赭山西路本部"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新建院区处于开诊初期，官网及公开报道未单列江北院区独立PICU、儿童有创呼吸机及ECMO夜间值守能力。",
+      "sources": [
+        {
+          "label": "芜湖市人民政府江北院区开诊报道",
+          "url": "https://www.wuhu.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-tiantan-anhui",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "三山经开区",
+      "name": "首都医科大学附属北京天坛医院安徽医院",
+      "aliases": [
+        "北京天坛医院安徽医院",
+        "国家神经系统疾病区域医疗中心"
+      ],
+      "category": "专科/区域医疗中心",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "国家区域医疗中心建设项目，由安徽省人民政府与首都医科大学附属北京天坛医院合作共建，依托弋矶山医院运营。",
+      "commercialInsuranceNote": "国家区域医疗中心公立三甲共建项目，医保正常结算；商保核验需注意其当前门急诊与住院结算主体是否挂靠弋矶山医院。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省芜湖市三山经开区（长江南路以北、峨桥路以东、高岗埠路以南、官河路以西围合地块）",
+      "phone": "0553-96519",
+      "coordinates": {
+        "lat": 31.217,
+        "lng": 118.233
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": "unknown",
+        "chestPainCenter": false,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "聚焦神经系统疾病（卒中、神经重症与神经外科）的国家区域医疗中心，配备成人神经重症有创呼吸机；非神经专科、儿童PICU及独立24小时综合急诊分诊边界需经弋矶山医院热线核实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "急性脑卒中、重型颅脑疾患及北京天坛医院派驻专家协同神经外科/神经重症诊疗",
+        "与弋矶山医院本部双向转诊衔接"
+      ],
+      "cannotDo": [
+        "不承担普通儿童呼吸危重症、新生儿NICU或毒蛇咬伤等综合儿科/外伤急救",
+        "胸痛或严重创伤首诊请优先前往弋矶山医院本部或芜湖市一/二院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "2025年底基本建成并依托弋矶山医院推进常态化专家坐诊与启用，新院址夜间综合急诊及独立儿科呼吸支持未公开单列，易被误当作全科综合急诊中心。",
+      "sources": [
+        {
+          "label": "芜湖市人民政府国家区域医疗中心建设信息",
+          "url": "https://www.wuhu.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-yiyuan-chizhushan",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "鸠江区",
+      "name": "芜湖市第一人民医院（赤铸山主院区）",
+      "aliases": [
+        "芜湖市第一人民医院",
+        "芜湖市儿童医学中心"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "芜湖市属公立三级甲等综合医院，挂牌“芜湖市儿童医学中心”。",
+      "commercialInsuranceNote": "市属公立三甲医院，医保与商业保险普遍认可。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省芜湖市鸠江区赤铸山东路1号",
+      "phone": "0553-2676666",
+      "coordinates": {
+        "lat": 31.363,
+        "lng": 118.426
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网明确披露ICU及儿科PICU/NICU配备德尔格等有创及无创呼吸机，承担芜湖市儿童医学中心与新生儿急救转运核心职能；ECMO开展边界未见明确例数披露。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人与儿童急诊、儿童PICU及新生儿NICU有创机械通气",
+        "城东及政务区胸痛、卒中、创伤三大中心综合急救",
+        "芜湖市危重新生儿与儿童重症核心收治"
+      ],
+      "cannotDo": [
+        "公开渠道未确认独立成人/儿童ECMO常规开机能力，极危重体外生命支持需联动弋矶山医院或南京"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "PICU/NICU及儿童有创呼吸机已在院方官网核实，但ECMO是否独立常规开展及抗蛇毒血清库存未公开明确。",
+      "sources": [
+        {
+          "label": "芜湖市第一人民医院官网",
+          "url": "https://www.whfph.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-yiyuan-jingkai",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "鸠江区",
+      "name": "芜湖市第一人民医院（经开院区）",
+      "aliases": [
+        "市一院经开院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "芜湖市第一人民医院在芜湖经济技术开发区设立的分院区，公立三甲管理体系。",
+      "commercialInsuranceNote": "市属公立三甲分院，医保与商保按公立三甲规则执行。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖经济技术开发区越秀路12号",
+      "phone": "0553-2280666",
+      "coordinates": {
+        "lat": 31.429,
+        "lng": 118.372
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": false,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "经开院区设有独立急诊医学科与EICU，满足经开区成人急危重症呼吸支持；儿童PICU与新生儿有创呼吸机主要集中于赤铸山主院区。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "芜湖经开区24小时成人急诊、创伤抢救与EICU基础呼吸机支持",
+        "儿童常见急诊分诊及向赤铸山主院区儿童医学中心转运"
+      ],
+      "cannotDo": [
+        "独立PICU、NICU有创呼吸机及ECMO未确认部署于经开院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "院方官网确认经开院区设独立急诊与EICU，但未单独公示经开院区儿科夜间急诊及儿童/新生儿有创呼吸机配置。",
+      "sources": [
+        {
+          "label": "芜湖市第一人民医院经开院区介绍",
+          "url": "https://www.whfph.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-eryuan",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "镜湖区",
+      "name": "芜湖市第二人民医院",
+      "aliases": [
+        "芜湖市二院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "芜湖市属老牌公立三级甲等综合医院。",
+      "commercialInsuranceNote": "市属公立三甲综合医院，医保及主流商保认可度高。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省芜湖市镜湖区渡春路6号",
+      "phone": "0553-3909060",
+      "coordinates": {
+        "lat": 31.337,
+        "lng": 118.374
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "急诊科（24小时服务台0553-3909060）及综合ICU成人呼吸机配置完善；独立PICU、儿童有创呼吸机与独立ECMO开展例数未见明确官网细目。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "镜湖老城区24小时成人急诊、胸痛、卒中与综合ICU生命支持"
+      ],
+      "cannotDo": [
+        "未公开证实独立PICU及儿童/成人ECMO独立常备能力，儿童危重优先去弋矶山医院或市一院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网公布24小时急诊电话与综合ICU配置，但未单列独立PICU床位、儿童专用有创呼吸机及ECMO具体开展记录。",
+      "sources": [
+        {
+          "label": "芜湖市第二人民医院官网",
+          "url": "https://www.whsph.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-wy2fy",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "镜湖区",
+      "name": "皖南医学院第二附属医院",
+      "aliases": [
+        "皖医二附院",
+        "皖南医科大学第二附属医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院。",
+      "commercialInsuranceNote": "省属公立三甲综合医院，医保及主流商业保险普遍直赔或报销。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省芜湖市镜湖区康复路10号",
+      "phone": "0553-2871935",
+      "coordinates": {
+        "lat": 31.348,
+        "lng": 118.395
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "院方官网确认具备成人ECMO抢救心源性休克与心肺衰竭案例，综合ICU及RICU具备成人有创/无创呼吸机；儿童PICU与儿童有创呼吸机未见明确独立披露。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急诊（0553-2871935）与综合ICU成人机械通气",
+        "成人ECMO体外生命支持与急性心肺衰竭抢救"
+      ],
+      "cannotDo": [
+        "未公开证实独立儿童PICU及儿童有创呼吸机专病区，危重患儿优先选弋矶山医院本部或芜湖市一院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "成人ECMO与成人ICU有官网实证，但儿科夜间急诊、独立PICU与儿童有创呼吸机未公开单独说明。",
+      "sources": [
+        {
+          "label": "皖南医学院第二附属医院官网",
+          "url": "https://www.wy2fy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-zhongyiyuan",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "弋江区",
+      "name": "芜湖市中医医院（九华南路新院区）",
+      "aliases": [
+        "芜湖市中医院",
+        "安徽中医药高等专科学校附属医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "芜湖市属公立三级甲等中医医院（另设北京西路18号门诊部）。",
+      "commercialInsuranceNote": "市属公立三甲中医院，医保定点全覆盖；主流商保认可公立三甲属性。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市弋江区九华南路430号",
+      "phone": "0553-3838500",
+      "coordinates": {
+        "lat": 31.298,
+        "lng": 118.378
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "城南九华南路新院区设有急诊与成人ICU呼吸支持；作为中医院不常规独立开展ECMO，儿童有创呼吸机未见明确公示。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "芜湖城南高校园区成人急诊首诊与中西医结合重症支持",
+        "季节性毒蛇咬伤中西医结合收治（需先电询抗蛇毒血清库存）"
+      ],
+      "cannotDo": [
+        "不开展成人或儿童ECMO体外生命支持",
+        "不作为儿童PICU或新生儿NICU有创通气主力医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "城南新院区儿科急诊夜间是否全时段开放、儿童有创呼吸机及抗蛇毒血清实时库存均未见公开明细。",
+      "sources": [
+        {
+          "label": "芜湖市中医医院官网",
+          "url": "https://www.whszyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-fuyou",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "鸠江区",
+      "name": "芜湖市妇幼保健院",
+      "aliases": [
+        "芜湖市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "芜湖市属公立二级专科妇幼保健院。",
+      "commercialInsuranceNote": "公立二级专科医院，医保正常结算；商保中部分产品对“二级医院”门急诊或住院条款需核实等级要求。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省芜湖市鸠江区九华中路4号",
+      "phone": "0553-3801666",
+      "coordinates": {
+        "lat": 31.367,
+        "lng": 118.379
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": false,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网未明确披露独立NICU或儿童PICU有创呼吸机规模；芜湖市区危重儿童与新生儿急救核心集中在弋矶山医院本部及芜湖市一院（市儿童医学中心）。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "常规产科、妇科及普通儿童保健门急诊服务"
+      ],
+      "cannotDo": [
+        "不接收成人心肺/创伤危重症",
+        "未确认具备独立PICU或高阶NICU有创呼吸机救治能力，危重患儿勿盲目首诊"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "作为二级妇幼保健院，官网未披露NICU/PICU床位与儿童有创呼吸机配置，易与承担市儿童医学中心职能的芜湖市一院混淆。",
+      "sources": [
+        {
+          "label": "芜湖市妇幼保健院官网",
+          "url": "https://www.whfybj.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "wh-wuwei",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "无为市",
+      "name": "无为市人民医院",
+      "aliases": [
+        "无为县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "无为市（芜湖代管县级市）公立二级甲等综合医院，县域急救核心。",
+      "commercialInsuranceNote": "公立二甲医院，医保定点；投保“仅限二级及以上公立医院”的主流商业医疗险通常认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市无为市无城镇环城路",
+      "phone": "13856541000",
+      "coordinates": {
+        "lat": 31.303,
+        "lng": 117.912
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级二甲综合医院具备成人ICU及成人有创/无创呼吸机；独立儿童PICU、新生儿有创呼吸机与ECMO未见公开证实。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "江北无为市域24小时成人急诊、创伤、胸痛卒中初期溶栓与ICU稳定",
+        "急危重症插管稳定后向弋矶山医院或合肥转诊"
+      ],
+      "cannotDo": [
+        "不具备ECMO体外生命支持条件",
+        "危重儿童及超早产儿有创通气需提前确认或转往芜湖市区/合肥"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "县域医院未公开明确儿童专用有创呼吸机及抗蛇毒血清常备型号。",
+      "sources": [
+        {
+          "label": "芜湖市卫健及县级医疗公开名录",
+          "url": "https://www.wuhu.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-nanling",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "南陵县",
+      "name": "南陵县医院",
+      "aliases": [
+        "南陵县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "南陵县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保及普通商保认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市南陵县籍山镇惠民南路",
+      "phone": "0553-6822459",
+      "coordinates": {
+        "lat": 30.916,
+        "lng": 118.325
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域重点综合医院，具备成人急诊抢救与ICU有创呼吸支持；儿童PICU及新生儿有创呼吸机未获公开单列确认。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "南陵县域24小时成人急诊、创伤与呼吸衰竭初期稳定及转运前处理"
+      ],
+      "cannotDo": [
+        "无ECMO，重度儿童/新生儿呼吸衰竭需转芜湖市区三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露儿科独立PICU及儿童有创呼吸机配备情况，皖南山区边缘毒蛇咬伤血清库存需提前电话核实。",
+      "sources": [
+        {
+          "label": "芜湖市及国家医学信息名录",
+          "url": "https://www.wuhu.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-fanchang",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "繁昌区",
+      "name": "芜湖市繁昌区人民医院",
+      "aliases": [
+        "芜湖市第九人民医院",
+        "繁昌县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "繁昌区属公立二级甲等综合医院（挂牌芜湖市第九人民医院）。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保定点，主流商保一般认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市繁昌区繁阳镇马仁山路429号",
+      "phone": "0553-7861020",
+      "coordinates": {
+        "lat": 31.083,
+        "lng": 118.196
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人ICU及综合急诊呼吸机配置；独立PICU及儿童有创呼吸机未见公开确认。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "繁昌区24小时成人急诊抢救、创伤止血固定与心脑血管急救初筛"
+      ],
+      "cannotDo": [
+        "无ECMO，儿科重症及复杂多发伤需快速转诊芜湖市区三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "部分资料显示按三级综合医院标准建设但实际登记为二甲，且儿科夜间有创机械通气能力未公开明确。",
+      "sources": [
+        {
+          "label": "芜湖市公开卫生信息",
+          "url": "https://www.wuhu.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "wh-wanzhi",
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "district": "湾沚区",
+      "name": "芜湖市中西医结合医院（湾沚区总医院）",
+      "aliases": [
+        "湾沚区总医院",
+        "原芜湖县医院"
+      ],
+      "category": "中西医结合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "湾沚区属公立二级综合性中西医结合医院（原芜湖县医院）。",
+      "commercialInsuranceNote": "公立二级医院，医保定点；商保需核对是否要求二甲以上或三级医院。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省芜湖市湾沚区湾沚镇芜屯南路9号",
+      "phone": "18955392120",
+      "coordinates": {
+        "lat": 31.147,
+        "lng": 118.567
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时值班热线18955392120及成人急诊ICU呼吸支持；儿童PICU与新生儿有创呼吸机未公开明确。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "湾沚区24小时成人急诊初诊稳定与向上转运前处理"
+      ],
+      "cannotDo": [
+        "无ECMO，极危重成人及儿童/新生儿病例应快速转往芜湖市区三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立儿科急诊夜间值守及儿童有创呼吸机配置明细。",
+      "sources": [
+        {
+          "label": "芜湖市中西医结合医院官网",
+          "url": "https://www.ahwhxyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

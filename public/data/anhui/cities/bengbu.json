@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "bengbu",
+  "cityName": "蚌埠市",
+  "region": "anhui-north",
+  "populationWan": 326.2,
+  "coverageTier": "L1",
+  "roleSummary": "皖北医疗核心枢纽与大学附属医院集聚地。蚌埠医科大学第一附属医院（长淮路总院）为皖北唯一公开可查明确开展青少年/成人ECMO与独立PICU（儿科五病区）的龙头三甲；但需严防将高铁院区（国家肿瘤区域医疗中心）误当作儿科PICU中心，且蚌埠市第三人民医院与蚌埠市中心医院实为同一家医院。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁最快约37分钟（多数车次40至60分钟）",
+      "whenToUse": "低龄婴幼儿/新生儿需ECMO支持、复杂先天性心脏病急症或罕见儿科危重症超出皖北本地救治边界时，经京沪/合蚌高铁快速上转省会枢纽。",
+      "targetHospitals": [
+        "安徽省儿童医院（安徽省妇幼保健院/复旦儿科安徽医院）",
+        "中国科学技术大学附属第一医院（安徽省立医院庐江路总院）",
+        "安徽医科大学第一附属医院（绩溪路本部）"
+      ]
+    },
+    {
+      "targetCity": "南京",
+      "travelTime": "高铁最快约39分钟（常规40至75分钟）",
+      "whenToUse": "极端心肺衰竭、极危重婴幼儿外科急症、疑难中毒或合肥床位紧张时，沿京沪高铁南下接入长三角顶级跨省急救中心。",
+      "targetHospitals": [
+        "江苏省人民医院（南京医科大学第一附属医院）",
+        "南京鼓楼医院",
+        "南京市儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "bb-byfy-changhuai",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "龙子湖区",
+      "name": "蚌埠医科大学第一附属医院（龙子湖本部/长淮路总院）",
+      "aliases": [
+        "原蚌埠医学院第一附属医院",
+        "蚌医大一附院总院",
+        "蚌医一附院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院（公益二类事业单位）",
+      "commercialInsuranceNote": "符合绝大多数百万医疗险及高端商业医疗险“二级及以上公立医院普通部”条款，需剔除特需/国际医疗项目并核对保单免赔条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省蚌埠市龙子湖区长淮路287号",
+      "phone": "0552-3086120（工作日咨询） / 0552-3086026（夜间及节假日总值班）",
+      "coordinates": {
+        "lat": 32.916,
+        "lng": 117.394
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": true,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "成人ICU与呼吸与危重症医学科（国家级临床重点专科）常规配置有创/无创呼吸机与移动ECMO转运设备；儿科五病区为独立PICU，公开确认开展儿童有创机械通气并有14岁青少年跨县VA-ECMO成功救治病例，低龄婴幼儿ECMO上机需急诊直拨总值班提前确认。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人与儿童综合急诊抢救、危重创伤、胸痛与卒中救治",
+        "成人VA-ECMO、VV-ECMO及ECPR（体外心肺复苏）与移动ECMO跨市转运",
+        "独立PICU（儿科五病区）儿童有创呼吸机与血液净化生命支持，曾公开成功实施14岁青少年跨县VA-ECMO抢救",
+        "新生儿重症监护（NICU）及危重孕产妇多学科抢救"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿/新生儿ECMO尚缺乏密集公开病例记录，出车前需致电重症医学科或儿科确认即时管道耗材",
+        "高铁院区（国家肿瘤区域医疗中心）不具备本部同等的独立儿科PICU与全面儿童急诊配置，儿童极危重务必直奔长淮路总院",
+        "抗蛇毒血清库存随季节波动，毒蛇咬伤需提前拨打急诊确认现货"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "总院区重症、儿科PICU、呼吸机与成人/青少年ECMO能力在官网及高校新闻中均有清晰公开验证；需与高铁院区功能严格区分。",
+      "sources": [
+        {
+          "label": "蚌埠医科大学第一附属医院官网",
+          "url": "https://www.byyfy.net"
+        },
+        {
+          "label": "蚌埠医科大学新闻网（跨县14岁青少年ECMO救治报道）",
+          "url": "https://www.bbmu.edu.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-byfy-gaotie",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "龙子湖区",
+      "name": "蚌埠医科大学第一附属医院（高铁院区/浙大二院安徽医院）",
+      "aliases": [
+        "国家肿瘤区域医疗中心（蚌埠）",
+        "浙大二院安徽医院",
+        "蚌医一附院心脑血管中心院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三甲医院分院区（国家区域医疗中心共建院区）",
+      "commercialInsuranceNote": "属公立三甲医院普通部理赔范畴，按普通住院/急诊标准核对商业险条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市龙子湖区学海路与学苑路交口东南侧（紧邻高铁蚌埠南站）",
+      "phone": "0552-3086120（工作日咨询） / 0552-3086026（总值班）",
+      "coordinates": {
+        "lat": 32.905,
+        "lng": 117.445
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "高铁院区设365天24小时成人一站式急诊急救中心与重症医学科，具备成人有创/无创呼吸机；定位为国家肿瘤区域医疗中心及心脑血管中心，仅设1楼常规儿科门诊而无独立PICU与儿童专用有创呼吸机病区，儿童危重请前往长淮路总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "365天24小时成人急诊急救、急性胸痛与脑卒中快速处置",
+        "成人ICU重症监护及成人有创呼吸机支持",
+        "肿瘤与心脑血管多学科联合诊疗"
+      ],
+      "cannotDo": [
+        "不作为儿童极危重症（PICU）或新生儿NICU救治中心，高危患儿勿误往高铁院区",
+        "儿童有创机械通气与儿童ECMO需前往长淮路287号总院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "院区名称易与长淮路总院混淆：高铁院区主打肿瘤与心脑血管中心，儿科仅作常规门诊支撑，不承接独立PICU及儿童呼吸机危重症救治。",
+      "sources": [
+        {
+          "label": "蚌埠医科大学第一附属医院高铁院区公告",
+          "url": "https://www.byyfy.net"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-byefy-longhua",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "淮上区",
+      "name": "蚌埠医科大学第二附属医院（淮上新院区/总院）",
+      "aliases": [
+        "原蚌埠医学院第二附属医院",
+        "蚌医二附院总院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省蚌埠市淮上区龙华路633号（龙华路与昌平街交叉口）",
+      "phone": "0552-3123069（总机） / 0552-3123782（门诊办）",
+      "coordinates": {
+        "lat": 32.976,
+        "lng": 117.362
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "新院区公开资料确认设有成人ICU、儿童重症监护室（PICU）及新生儿重症监护室（NICU），配备成人、儿童及新生儿呼吸支持设备；公开资料暂未证实独立常态化成人/儿童ECMO开机病例。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人与儿童急诊、成人ICU及PICU/NICU住院重症监护",
+        "淮北片区（淮上区）急危重症心脑血管、创伤及新生儿抢救"
+      ],
+      "cannotDo": [
+        "公开信息未确认常规独立开展ECMO上机救治，极端心肺衰竭需提前致电总机或联动蚌医一附院",
+        "注意区分宏业路220号老院区与淮上区龙华路633号新院区（急危重症以新院区为主）"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新院区已明确设立PICU/NICU，但ECMO是否具备独立常态化开机能力及各年龄段呼吸机具体型号未在公开官网明确披露。",
+      "sources": [
+        {
+          "label": "蚌埠医科大学官网报道",
+          "url": "https://www.bbmu.edu.cn"
+        },
+        {
+          "label": "丁香园医院信息库",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-third-center",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "蚌山区",
+      "name": "蚌埠市第三人民医院（蚌埠市中心医院）",
+      "aliases": [
+        "蚌埠市中心医院",
+        "蚌埠医科大学附属蚌埠第三人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市卫健委直属公立三级甲等综合医院（省级区域医疗中心）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省蚌埠市蚌山区胜利中路38号",
+      "phone": "0552-2053939（院办） / 0552-2067333（咨询）",
+      "coordinates": {
+        "lat": 32.942,
+        "lng": 117.364
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "拥有蚌埠市危重新生儿救治中心与综合ICU，成人有创呼吸机与新生儿NICU呼吸机明确具备；公开报道未独立明确儿童PICU分级有创呼吸机及ECMO开机资质。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "蚌埠市危重新生儿救治中心（NICU）及高危孕产妇联合急救",
+        "24小时综合急诊、胸痛、卒中与成人ICU重症监护"
+      ],
+      "cannotDo": [
+        "蚌埠市第三人民医院与蚌埠市中心医院为同一家机构（2004年增名），勿误作两家不同医院反复奔波",
+        "需ECMO或极危重儿童PICU呼吸机支持时，优先就近对比转诊蚌医大一附院（长淮路总院）"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "一院双名（三院即中心医院）极易误导家属；新生儿NICU实力明确，但儿童PICU独立呼吸机配置及ECMO能力公开信息透明度不足。",
+      "sources": [
+        {
+          "label": "医院信息及公开急救报道",
+          "url": "https://www.qyiliao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bb-first-peoples",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "禹会区",
+      "name": "蚌埠市第一人民医院",
+      "aliases": [
+        "东南大学医学院附属医院（蚌埠市一院）",
+        "蚌埠医科大学附属医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市卫健委直属公立三级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省蚌埠市禹会区涂山路229号",
+      "phone": "120 / 院方导诊台需现场或114核实",
+      "coordinates": {
+        "lat": 32.927,
+        "lng": 117.345
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "现为公立三甲综合医院，设成人ICU及儿科、新生儿科病房与呼吸机装备；公开资料未明确披露独立PICU儿童专用有创呼吸机及ECMO常态化开展情况。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "禹会区核心24小时综合急诊、成人ICU与胸痛卒中抢救",
+        "常规儿科急诊与新生儿科救治"
+      ],
+      "cannotDo": [
+        "部分旧版互联网名录仍将其标为“二甲”，需以现行三甲资质为准，但仍应核实ECMO与极危重PICU边界",
+        "涉ECMO或超低龄极危重患儿建议优先直奔蚌医一附院总院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "早期旧档案与现行三甲等级信息存在新旧不一致；公开渠道缺少儿童有创呼吸机独立PICU床位与ECMO明细。",
+      "sources": [
+        {
+          "label": "医疗机构公共名录（蚌埠市一院）",
+          "url": "https://www.ylrj.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bb-second-yannan",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "蚌山区",
+      "name": "蚌埠市第二人民医院（延安南路新院区）",
+      "aliases": [
+        "蚌埠市二院新院区"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市卫健委直属公立三级综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市蚌山区延安南路1292号",
+      "phone": "120 / 院区总机以医院官方公布为准",
+      "coordinates": {
+        "lat": 32.893,
+        "lng": 117.372
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设综合ICU、儿科与新生儿科，具备成人及新生儿呼吸机；公开资料暂未见独立儿童PICU重型有创呼吸机与ECMO开展实证。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "蚌山区南部片区24小时综合急诊与常规成人ICU抢救",
+        "新生儿科及普通儿科急诊救治"
+      ],
+      "cannotDo": [
+        "勿将延安路302号老院区与延安南路1292号新院区混淆",
+        "极危重儿童及需ECMO生命支持患者不宜在此停留"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "延安路老院区与延安南路新院区科室迁移进度及儿童重症呼吸机边界需出发前电话核实。",
+      "sources": [
+        {
+          "label": "蚌埠市第二人民医院官网",
+          "url": "https://www.bb2y.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-tcm",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "淮上区",
+      "name": "蚌埠市中医医院（淮上大道院区）",
+      "aliases": [
+        "蚌埠市中医院"
+      ],
+      "category": "中医医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市属公立二级甲等中医医院",
+      "commercialInsuranceNote": "符合二级及以上公立医院普通部条款，中成药及自制中药制剂需核查保单限制。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市淮上区淮上大道4339号北门",
+      "phone": "0552-2896369（门急诊咨询） / 0552-4083025",
+      "coordinates": {
+        "lat": 32.971,
+        "lng": 117.35
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "已从大庆路135号旧址搬迁至淮上大道4339号，设综合急诊与常规成人呼吸救治；不设独立儿童PICU、NICU及儿童专用有创呼吸机。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "成人常见急症中西医结合门急诊与住院治疗",
+        "常规成人呼吸支持与中医康复诊疗"
+      ],
+      "cannotDo": [
+        "已搬离大庆路135号老地址，勿按旧导航前往",
+        "不具备儿童重症（PICU）、新生儿NICU及ECMO抢救条件"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "大庆路旧址信息仍在部分第三方地图残留，实际主院区已位于淮上大道4339号；且非儿童危重症及胸痛卒中抢救中心。",
+      "sources": [
+        {
+          "label": "蚌埠市龙子湖区政务服务指引",
+          "url": "https://www.bblzh.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-mch",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "蚌山区",
+      "name": "蚌埠市妇幼保健院",
+      "aliases": [
+        "蚌埠市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市属公立二级妇幼保健院",
+      "commercialInsuranceNote": "公立二级专科医院普通部适用常规百万医疗险，但妇产科常规分娩及非疾病保健项目除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省蚌埠市蚌山区升平街107号",
+      "phone": "0552-2045029",
+      "coordinates": {
+        "lat": 32.945,
+        "lng": 117.358
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设市级新生儿筛查及新生儿重症监护病房（NICU），配备新生儿呼吸机；不设成人综合ICU/成人有创呼吸机，亦不承接独立大龄儿童PICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "孕产妇急诊分娩及高危新生儿（NICU）护理抢救",
+        "常规儿科门诊诊疗与妇产专科住院"
+      ],
+      "cannotDo": [
+        "不接诊成人胸痛、脑卒中、多发创伤等非妇产急危重症",
+        "大龄儿童呼吸衰竭需有创机械通气或PICU时应直接前往蚌医一附院总院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "专科妇幼医院仅覆盖新生儿NICU及产儿专科，易被家长误认为全科儿童急诊中心；夜间大龄儿童危重症请勿盲目送往。",
+      "sources": [
+        {
+          "label": "好大夫在线（蚌埠市妇幼保健院）",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bb-fifth-infectious",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "禹会区",
+      "name": "蚌埠市第五人民医院（蚌埠市传染病医院）",
+      "aliases": [
+        "蚌埠市传染病医院",
+        "蚌埠市五院"
+      ],
+      "category": "专科医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "蚌埠市属公立传染病专科医院",
+      "commercialInsuranceNote": "符合二级公立医院普通部条款，传染病专科隔离病房及特定抗病毒药品按保单条款核赔。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省蚌埠市禹会区红旗三路160号",
+      "phone": "0552-3315605（总机） / 0552-3315680（预约）",
+      "coordinates": {
+        "lat": 32.918,
+        "lng": 117.329
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "以传染病、肝病及重症感染呼吸救治为主，具备成人传染病重症监护及成人呼吸机；不设综合儿童PICU或新生儿NICU。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "法定传染病、肝衰竭、重症肺结核及成人感染性呼吸衰竭隔离救治"
+      ],
+      "cannotDo": [
+        "非综合急救医院，不接诊急性心梗、脑卒中、严重外伤及普通儿童危重症"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "按序号“五院”命名易被误当普通综合医院，实为传染病专科医院，非感染性疾病切勿前往急诊。",
+      "sources": [
+        {
+          "label": "蚌埠市第五人民医院官网",
+          "url": "https://www.ahbb5y.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-huaiyuan-peoples",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "怀远县",
+      "name": "怀远县人民医院",
+      "aliases": [
+        "怀远县总医院牵头医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "怀远县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市怀远县城关镇禹王路中段118号",
+      "phone": "0552-8311577 / 0552-8311578",
+      "coordinates": {
+        "lat": 32.968,
+        "lng": 117.186
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设基层胸痛中心、二级卒中中心及市级危重新生儿救治中心（NICU），配备成人ICU及新生儿呼吸机；公开资料未证实独立PICU儿童有创呼吸机与ECMO。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "怀远县域24小时综合急诊、基层胸痛、脑卒中静脉溶栓及危重新生儿（NICU）救治"
+      ],
+      "cannotDo": [
+        "不具备ECMO能力，极危重儿童及心肺衰竭需经120上转至蚌埠市区（蚌医一附院总院）"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "县域NICU明确，但大龄儿童是否配备儿童专用有创呼吸机管路及夜间儿科急诊气管插管能力未在公开信息中列明。",
+      "sources": [
+        {
+          "label": "国家临床医学中心及公开名录",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bb-wuhe-peoples",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "五河县",
+      "name": "五河县人民医院",
+      "aliases": [
+        "五河县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "五河县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市五河县城关镇惠民路8号",
+      "phone": "0552-5053454 / 0552-5056009",
+      "coordinates": {
+        "lat": 33.148,
+        "lng": 117.878
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设防治卒中中心（溶栓及介入）、胸痛急救单元、综合ICU及新生儿重症病房；儿童PICU专用有创呼吸机未获公开确认。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "五河县域24小时综合急诊、急性卒中溶栓/介入与常规成人ICU抢救",
+        "新生儿重症救治（NICU）与基础儿科抢救"
+      ],
+      "cannotDo": [
+        "不具备ECMO及极危重儿童PICU终极生命支持，危重病例需上转蚌埠市区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新旧院区改扩建交叉推进期，儿童危重有创呼吸机配备及夜间儿科独立值守详情公开透明度不足。",
+      "sources": [
+        {
+          "label": "五河县人民政府公开信息",
+          "url": "https://www.wuhe.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bb-guzhen-peoples",
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "district": "固镇县",
+      "name": "固镇县人民医院",
+      "aliases": [
+        "固镇县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "固镇县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省蚌埠市固镇县立新北路与朝阳路交叉口",
+      "phone": "0552-6015806",
+      "coordinates": {
+        "lat": 33.318,
+        "lng": 117.321
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设胸痛中心、二级卒中中心、ICU及新生儿科（NICU）；儿童PICU专用有创呼吸机未见明确公开披露。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "固镇县域24小时综合急诊、胸痛、二级卒中溶栓及新生儿NICU监护"
+      ],
+      "cannotDo": [
+        "不具备ECMO及高阶儿科重症生命支持，需向蚌埠市区或邻近宿州三甲上转"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开渠道未确认独立儿童PICU及儿科有创呼吸机常备台数，儿科极危重症建议初稳后即刻转运。",
+      "sources": [
+        {
+          "label": "国家临床医学中心医院名录",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

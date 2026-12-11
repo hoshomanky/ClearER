@@ -1,0 +1,550 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "huainan",
+  "cityName": "淮南市",
+  "region": "anhui-central",
+  "populationWan": 301.9,
+  "coverageTier": "L1",
+  "roleSummary": "皖中北煤电工业重镇，公立、国企改制非营利与纯营利性民营三类三级医院并存，商保核赔与身份辨识风险在皖中五市中最高。淮南市第一人民医院南区（山南院区）为全市公立三甲旗舰与成人ECMO主力；东方医院集团（民办非企业改制三甲）与朝阳医院（工商公司制营利性三乙）均属医保定点，但商业医疗险极易设限。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "合肥",
+      "travelTime": "商合杭高铁淮南南站/寿县站至合肥站/合肥南站最快约30至40分钟；高速约1小时15分钟",
+      "whenToUse": "低龄儿童ECMO、复杂罕见危重患儿、极端主动脉夹层及需纯公立省级三甲规避商保限制时",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（总院/南区）",
+        "安徽医科大学第一附属医院（绩溪路本部/北区）",
+        "安徽省儿童医院（深圳路总院/望江路本院）"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "hn-yiyuan-south",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南市第一人民医院（南区）",
+      "aliases": [
+        "安徽理工大学第一附属医院山南院区",
+        "山南新院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院（安徽理工大学第一附属医院）现代化核心新院区。",
+      "commercialInsuranceNote": "纯正公立三甲普通部，符合所有商业医疗险条款，无改制或民营免责风险。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮南市田家庵区山南新区和畅街68号",
+      "phone": "0554-3322111",
+      "coordinates": {
+        "lat": 32.5835,
+        "lng": 117.0085
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "山南院区集中高标准急诊医学中心、EICU/ICU及成人ECMO/ECPR与PCI支持；全院设规范化PICU与NICU，但部分儿科病区在南区与淮滨路北区之间分置，危重患儿就诊前建议致电0554-3322111确认床位。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人极危重症抢救、ECPR体外心肺复苏及ECMO支持下冠脉介入",
+        "胸痛、卒中、多发创伤急救及PICU/NICU生命支持"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿独立ECMO团队与合肥省儿童医院仍有梯度，极重患儿可高铁约35分钟南下合肥"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "官方明确南区（和畅街68号）为急危重症与ECMO高地，建议明确区隔于淮滨路北区和洞山西路西区。",
+      "sources": [
+        {
+          "label": "安徽理工大学第一附属医院官网",
+          "url": "https://www.hnfph.com.cn"
+        },
+        {
+          "label": "淮南市人民政府报道",
+          "url": "https://www.huainan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-yiyuan-north",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南市第一人民医院（北区）",
+      "aliases": [
+        "淮南市第一人民医院淮滨路老总院",
+        "安徽理工大学第一附属医院北区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "安徽理工大学第一附属医院（淮南市第一人民医院）老城区淮滨路院区。",
+      "commercialInsuranceNote": "纯正公立三甲普通部，符合绝大多数商业医疗险条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮南市田家庵区淮滨路203号",
+      "phone": "0554-3320706",
+      "coordinates": {
+        "lat": 32.6462,
+        "lng": 117.0118
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "保留老城区综合急诊、常规ICU及儿科/新生儿救治，但全院最新大型急危重症中心与ECMO/ECPR核心部署在山南新院区（南区）。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "田家庵老城区24小时急诊、心脑初筛与常规ICU/儿科住院救治",
+        "与山南南区一体化联动转运"
+      ],
+      "cannotDo": [
+        "成人ECMO高阶上机主要集中于南区，儿童PICU专用呼吸机在南北两区的实时值守分配未公开细表"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "集团一院多区中南北区重点急诊配置正逐步向南区倾斜，极危重成人心肺复苏建议直接前往和畅街68号南区。",
+      "sources": [
+        {
+          "label": "安徽理工大学第一附属医院官网",
+          "url": "https://www.hnfph.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-yiyuan-west",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南市第一人民医院（西区）",
+      "aliases": [
+        "原淮南铁路医院",
+        "安理工一附院西区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮南市第一人民医院洞山西路西区（原淮南铁路医院并入）。",
+      "commercialInsuranceNote": "属于公立三甲医院分院区，一般符合商业医疗险公立条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮南市田家庵区洞山西路31号",
+      "phone": "0554-3322111",
+      "coordinates": {
+        "lat": 32.6255,
+        "lng": 116.9825
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "原铁路医院分院区承担常规门急诊、康复与专科分流，无独立PICU/NICU及ECMO急救；极危重须转南区或北区。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "常见急症初筛、普通住院及慢病康复诊疗"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU、非胸痛/卒中急救主战区"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "外加“淮南市第一人民医院”三甲牌子，实际硬件源自原铁路医院，不可与南区或北区重症抢救能力画等号。",
+      "sources": [
+        {
+          "label": "安徽理工大学第一附属医院官网",
+          "url": "https://www.hnfph.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-dongfang",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南东方医院集团总医院",
+      "aliases": [
+        "安徽理工大学附属东方医院",
+        "原淮南矿务局第三矿工医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "2004年9月从原淮南矿业集团主辅分离改制剥离，在民政部门登记为“非营利性民办非企业单位（社会服务机构）”，属于社会办医民营医院集团主体，挂牌安徽理工大学附属东方医院。",
+      "commercialInsuranceNote": "高风险提示：医院属基本医保定点，但因已改制为民办非企业（非政府公立编制），部分仅承保“政府公立二级及以上医院”的百万医疗险或高端险可能拒赔或需核对保司特约名录，就医前务必联系保险公司核实！",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮南市田家庵区洞山老龙眼（金家岭路）",
+      "phone": "0554-6895999",
+      "coordinates": {
+        "lat": 32.6168,
+        "lng": 117.0185
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "官网明确总医院ICU配备ECMO、有创呼吸机及心肺高级生命支持，但高阶儿科独立PICU与儿童专用有创呼吸机配置未公开明细；另外集团下辖多家分院，ECMO核心在总院而非各矿区小分院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急诊、基本医保定点住院与总院成人ECMO/ICU生命支持",
+        "创伤、心脑血管及微创外科抢救"
+      ],
+      "cannotDo": [
+        "未明确公示独立儿童PICU能力；另注意集团内部各分院级别与设备差异很大，且商业医疗险需提前核验“非公立改制民办非企业”赔付资格"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "外挂“安徽理工大学附属医院”且保留原矿业集团历史声誉，但工商/民政法人实质为“改制后民办非企业单位”，极易被患者误认为纯公立三甲从而引发商保理赔纠纷；儿童PICU能力亦待核验。",
+      "sources": [
+        {
+          "label": "淮南东方医院集团官网",
+          "url": "https://www.hndfyy.com.cn"
+        },
+        {
+          "label": "淮南市门户网站报道",
+          "url": "https://www.huainannet.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-chaoyang",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南朝阳医院",
+      "aliases": [
+        "淮南朝阳医院管理有限公司"
+      ],
+      "category": "综合医院",
+      "level": "三乙",
+      "ownership": "private_forprofit",
+      "ownershipDetail": "1989年创办的民营综合医院，工商登记为“淮南朝阳医院管理有限公司”（有限责任公司，营利性医疗机构），安徽省较早获批的三级乙等民营综合医院。",
+      "commercialInsuranceNote": "极高商保风险：属于工商登记“营利性民营医院”！虽为淮南市首批基本医保定点医院，但市面上绝大多数百万医疗险、重疾住院津贴及惠民保对“营利性医疗机构/民营医院”明确免责不赔，商业保险患者极易面临全额自费或拒赔风险。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮南市田家庵区人民南路15号",
+      "phone": "0554-2688120",
+      "coordinates": {
+        "lat": 32.6315,
+        "lng": 117.0155
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设成人ICU与呼吸与危重症医学科，具备成人有创通气与常规微创心血管介入；无独立PICU及儿童有创呼吸机与ECMO公开实证。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "基础医保定点门急诊、常规成人ICU与心血管介入/肿瘤微创住院",
+        "田家庵城区常见成人急症收治"
+      ],
+      "cannotDo": [
+        "非公立三甲，不建议极危重儿童、ECMO需求或依赖百万医疗险理赔的重症患者作为首诊目的地"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "纯民营营利性有限责任公司控股运营，对外宣传侧重“三级综合医院”与医保定点，未在显眼处提示商业医疗险“营利性医院免责”风险，且儿科重症与ECMO能力不透明。",
+      "sources": [
+        {
+          "label": "企查查/天眼查工商登记",
+          "url": "https://www.tianyancha.com"
+        },
+        {
+          "label": "丁香园医院库",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hn-mch",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南市妇幼保健院",
+      "aliases": [
+        "淮南市儿童医院",
+        "淮南市第六人民医院"
+      ],
+      "category": "妇幼保健院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮南市属公立三级妇幼保健院，同时挂牌淮南市儿童医院、淮南市第六人民医院。",
+      "commercialInsuranceNote": "符合商业医疗险公立专科条款，但成人非妇幼急危重症不在此接诊。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省淮南市田家庵区山南新区水仙路东、民祥街南",
+      "phone": "0554-3622181",
+      "coordinates": {
+        "lat": 32.5782,
+        "lng": 116.9942
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网明确重点新生儿科与NICU配备新生儿专用呼吸机等抢救设备；尽管挂牌“淮南市儿童医院”，但大龄儿童高阶PICU有创呼吸机与儿童ECMO尚未见常态化公开实证。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时儿童门急诊、高危孕产妇产科急救与新生儿NICU呼吸机救治"
+      ],
+      "cannotDo": [
+        "不接诊成人创伤及心脑血管急救；无ECMO，极危重大龄患儿需对接紧邻的淮南市一院南区或高铁南下合肥省儿童医院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "同时挂牌“淮南市儿童医院”，但实为妇幼保健体系核心，NICU较强而大龄患儿PICU有创通气与ECMO配置未公开细节。",
+      "sources": [
+        {
+          "label": "淮南市妇幼保健院官网",
+          "url": "https://www.hnfybjy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-tcm",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "田家庵区",
+      "name": "淮南市中医院（山南新院区）",
+      "aliases": [
+        "上海中医药大学附属曙光医院淮南医院"
+      ],
+      "category": "中医医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "淮南市属公立二级甲等中医医院（与上海曙光医院共建），另有田家庵区香港街185号老院区。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮南市田家庵区山南新区春晓街与洛河大道交叉口西北角",
+      "phone": "0554-3622845",
+      "coordinates": {
+        "lat": 32.5895,
+        "lng": 117.0225
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "二甲中医院以中西医结合急诊及慢性病康复为主，无独立PICU/NICU及儿童有创呼吸机与ECMO；急性极危重症请直奔相邻的淮南市一院南区。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "山南新区常规中西医结合急诊、骨伤与内科住院治疗"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU、非心肺脑极端危重症急救首选"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新老院区并存且未公开成人ICU有创呼吸机独立救治规格。",
+      "sources": [
+        {
+          "label": "淮南市中医院官网",
+          "url": "https://www.0554zyy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "hn-shouxian",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "寿县",
+      "name": "寿县人民医院",
+      "aliases": [
+        "寿县新城区人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "寿县属公立三级综合医院（近年由二甲晋升为三级综合医院）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省淮南市寿县寿春镇新城区东津大道与大顺路交叉口",
+      "phone": "0554-2766013",
+      "coordinates": {
+        "lat": 32.5565,
+        "lng": 116.8012
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "非工作时间总值班18365532222，县域三级综合医院成人ICU与新生儿救治完备；无ECMO与独立PICU，极危重可走寿县高铁站约30分钟南下合肥或向东进淮南市一院南区。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "寿县全县24小时急诊、心脑血管初筛及成人ICU生命支持",
+        "稳控后向淮南市一院南区或南下合肥三甲转诊"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，儿童专用呼吸机配置未公开细节"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "刚晋升三级综合医院，部分网络信息仍标为二甲；儿童专用有创呼吸机及夜间急救细分配置未明示。",
+      "sources": [
+        {
+          "label": "寿县人民医院官网",
+          "url": "https://www.sxxyy.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "hn-fengtai",
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "district": "凤台县",
+      "name": "凤台县人民医院",
+      "aliases": [
+        "凤台县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "凤台县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省淮南市凤台县刘集片区凤城大道西延与西韩路交叉口东南侧",
+      "phone": "0554-8882378",
+      "coordinates": {
+        "lat": 32.7125,
+        "lng": 116.7015
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "急诊科专线0554-8882378，设常规成人ICU有创呼吸支持；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "凤台县域24小时综合急诊、溶栓初筛与成人ICU过渡",
+        "沿淮快速通道向东转入淮南市一院南区或北区"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，极危重患儿与复杂心脏急症需直转淮南市区或合肥"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露NICU及儿童专用有创呼吸机配置情况。",
+      "sources": [
+        {
+          "label": "凤台县人民医院官网",
+          "url": "https://www.ftxrmyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "xuancheng",
+  "cityName": "宣城市",
+  "region": "anhui-central",
+  "populationWan": 246.3,
+  "coverageTier": "L1",
+  "roleSummary": "皖东南门户及皖南山区东翼，宣城市人民医院为全市唯一三甲综合核心（需明确区别于公立三级宣城市中心医院），且具备向北直通南京（约1小时）与向东南直通杭州（约1.5小时）的双跨省救命通道；广德/郎溪近苏浙，绩溪/泾县/旌德山区高发毒蛇咬伤且官方公布了抗蝮蛇与抗五步蛇毒血清定点储备点。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "南京",
+      "travelTime": "合杭/宁安及商合杭等高铁至南京南站约50至70分钟；郎溪/宣州走高速约1.5小时",
+      "whenToUse": "低龄儿童ECMO、复杂先心及高难度神经/大血管外科，或郎溪、宣州向北就近出省转诊",
+      "targetHospitals": [
+        "南京鼓楼医院",
+        "南京市儿童医院",
+        "江苏省人民医院"
+      ]
+    },
+    {
+      "targetCity": "杭州",
+      "travelTime": "商合杭高铁宣城/广德/绩溪北至杭州东/杭州西最快约1至1.5小时；广德走杭长高速约1.5小时",
+      "whenToUse": "广德、宁国、绩溪等皖南东南部极危重患者（尤其浙大一院绩溪分院联动病例或极危重儿童），向东南直达杭州省级三甲",
+      "targetHospitals": [
+        "浙江大学医学院附属第一医院（庆春/总部余杭）",
+        "浙江大学医学院附属第二医院（解放路/滨江）",
+        "浙江大学医学院附属儿童医院（滨江/湖滨）"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "xc-rmyy",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "宣州区",
+      "name": "宣城市人民医院",
+      "aliases": [
+        "皖南医学院附属宣城医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "宣城市属唯一公立三级甲等综合医院（皖南医学院附属宣城医院），市级突发事件医疗救援基地；老院址环城北路15号，主要运营与门诊位于大坝塘路51号。",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宣城市宣州区大坝塘路51号（老登记址环城北路15号）",
+      "phone": "0563-3033505",
+      "coordinates": {
+        "lat": 30.9497,
+        "lng": 118.7456
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "全院ICU、急诊科、PICU及NICU常规配备有创/无创呼吸机，并开展成人ECMO与体外循环支持；极低龄儿童独立ECMO频次未见官方明细，标为待核验。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人及儿童危重症救治、成人ECMO及PICU/NICU生命支持",
+        "突发蛇伤抗蛇毒血清急诊救治（出发前电询总值班0563-3033505确认当日现货）",
+        "跨省直连南京鼓楼医院或杭州浙大系三甲双向转运"
+      ],
+      "cannotDo": [
+        "不可将市人民医院与“宣城市中心医院（佟公路117号）”混为一谈；极低龄儿童专门ECMO建议联动南京市儿童医院或浙大儿院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "大坝塘路51号主院区与环城北路15号旧址在部分旧档案并存，且明确区别于公立三级宣城市中心医院。",
+      "sources": [
+        {
+          "label": "宣城市人民医院官网",
+          "url": "https://www.xcsyy.com"
+        },
+        {
+          "label": "宣城市人民政府网",
+          "url": "https://www.xuancheng.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-zxyy",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "宣州区",
+      "name": "宣城市中心医院",
+      "aliases": [
+        "原宣州区核心公立医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "宣城市公立公益二类事业单位（据宣城市卫健委名录现核定为三级综合医院，部分旧平台仍标二甲），与宣城市人民医院并非同一家医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市宣州区佟公路117号",
+      "phone": "0563-2026116",
+      "coordinates": {
+        "lat": 30.9412,
+        "lng": 118.7585
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人ICU常规机械通气及门急诊急救，但无ECMO及高阶儿童PICU公开实证；极危重心肺衰竭及危重患儿请直奔大坝塘路51号宣城市人民医院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "宣州城区常规24小时急诊、内科急救与普通住院治疗",
+        "急诊初筛后转入宣城市人民医院进一步高级救治"
+      ],
+      "cannotDo": [
+        "无ECMO与独立高阶PICU，极易被误以为就是三甲“宣城市人民医院”"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "民间与部分搜索引擎常将“宣城市中心医院”与“宣城市人民医院”混称，实际上两者地址（佟公路117号 vs 大坝塘路51号）、等级（三级 vs 三甲）及ECMO/PICU能力均不同。",
+      "sources": [
+        {
+          "label": "宣城市人民政府卫健名录",
+          "url": "https://www.xuancheng.gov.cn"
+        },
+        {
+          "label": "宣州区人民政府网",
+          "url": "https://www.xuanzhou.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-tcm",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "宣州区",
+      "name": "宣城市中医院",
+      "aliases": [
+        "宣城中医院"
+      ],
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "宣城市属公立非营利性二级中医医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市宣州区中山后路38号",
+      "phone": "0563-3025569",
+      "coordinates": {
+        "lat": 30.9448,
+        "lng": 118.7512
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "二级中医医院以中医骨伤、康复及慢病诊疗为主，无PICU/NICU与ECMO；夜间危重症请直奔宣城市人民医院（大坝塘路51号）。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "宣州城区常规中医门急诊、骨伤整复与康复住院"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU、非胸痛卒中急救中心（宣州区农村蛇伤防治站另设于望城岗新村）"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露夜间成人有创呼吸机值守上限。",
+      "sources": [
+        {
+          "label": "宣州区人民政府网",
+          "url": "https://www.xuanzhou.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xc-guangde",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "广德市",
+      "name": "广德市人民医院",
+      "aliases": [
+        "广德县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "广德市属公立三级综合医院，位于皖苏浙三省交界。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宣城市广德市桃州镇桃州南路51号",
+      "phone": "0563-6022659",
+      "coordinates": {
+        "lat": 30.8885,
+        "lng": 119.4185
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域三级医院已建成胸痛中心与防治卒中中心，成人ICU与新生儿救治完备；无ECMO与独立PICU。广德东接湖州与杭州，危重患儿及极危重手术走杭长高速约1.5小时或商合杭高铁直奔杭州浙大系三甲反而快于回市区。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "广德市域胸痛、卒中与创伤急诊救治及成人ICU稳定",
+        "向东经高铁或杭长高速约1.5小时直奔杭州浙大一院/浙大二院/浙大儿院"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；当地蛇伤血清亦常联动广德市中医院（0563-6020120）及桃州镇定点蛇伤诊所，需先电话确认"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "未公开披露儿童专用有创呼吸机配置及医院内部实时抗蛇毒血清常备品种。",
+      "sources": [
+        {
+          "label": "广德市人民政府网",
+          "url": "https://www.guangde.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-ningguo",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "宁国市",
+      "name": "宁国市人民医院",
+      "aliases": [
+        "宁国市人民医院本部"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "宁国市属公立三级综合医院（分津河东路76号本部与西区）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宣城市宁国市西津街道津河东路76号",
+      "phone": "0563-4011386",
+      "coordinates": {
+        "lat": 30.6315,
+        "lng": 118.9835
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域三级医院设完善胸痛/卒中救治及成人ICU与新生儿支持；无ECMO与独立PICU。宁国山区蛇伤另可注意胡乐镇卫生院等官方公布储备点。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "宁国市域24小时综合急诊、胸痛卒中救治与成人ICU稳定",
+        "经宣桐/杭徽高速约1.5至2小时转入杭州或约45分钟进宣城市人民医院"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，出发前需电话确认本部（0563-4011386）与西区（0563-4019886）分科及血清库存"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "本部与西区双院区运行，未公开明确儿童专用有创呼吸机及抗蛇毒血清常备品种。",
+      "sources": [
+        {
+          "label": "宁国市人民医院官网",
+          "url": "https://www.ngsyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-langxi",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "郎溪县",
+      "name": "郎溪县人民医院",
+      "aliases": [
+        "郎溪县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "郎溪县属公立二级甲等综合医院，宣城市卫健委公布的抗蛇毒血清定点储备医院之一。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市郎溪县建平镇北大街65号",
+      "phone": "0563-7012599",
+      "coordinates": {
+        "lat": 31.1265,
+        "lng": 119.1765
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "急诊咨询专线0563-7012599，运行防治卒中中心、胸痛中心与成人ICU有创呼吸支持，并获官方公布储备抗蝮蛇毒血清；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "郎溪县域胸痛/卒中初筛、成人ICU稳定与抗蝮蛇毒血清定点抢救（出发前电询0563-7012599）",
+        "北上走宁宣高速约1小时15分钟直入南京高淳/主城三甲"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，非蝮蛇类（如五步蛇）抗毒血清需先核实或赴宣州/广德定点点"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "宣城市卫健委明确公布其储备抗蝮蛇毒血清，但儿童专用呼吸机与NICU精细分级未公开。",
+      "sources": [
+        {
+          "label": "郎溪县人民医院官网",
+          "url": "https://www.lxxrmyy.com"
+        },
+        {
+          "label": "宣城市人民政府/蛇伤血清定点公布",
+          "url": "https://www.xuancheng.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-jingxian",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "泾县",
+      "name": "泾县医院",
+      "aliases": [
+        "安徽省泾县医院",
+        "泾县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "泾县属公立二级甲等综合医院，宣城市卫健委公布的抗蝮蛇与抗五步蛇毒血清双品类定点储备医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市泾县泾川镇桃花潭西路489号",
+      "phone": "0563-5033120",
+      "coordinates": {
+        "lat": 30.6925,
+        "lng": 118.4145
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "急诊专线0563-5033120，设胸痛中心、卒中中心与成人ICU呼吸支持，山区蛇伤经验丰富且官方公布储备抗蝮蛇与抗五步蛇毒血清；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "皖南山区毒蛇咬伤（抗蝮蛇毒血清+抗五步蛇毒血清）定点抢救",
+        "县域24小时急诊、胸痛卒中初筛与成人ICU生命支持"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，严重中毒休克或低龄儿童呼吸衰竭需快速转入宣城市人民医院或北上芜湖弋矶山医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "宣城市官方公布其同时储备抗蝮蛇毒与抗五步蛇毒血清；部分老地址仍注桃花潭中路116号，急诊主要位于桃花潭西路489号。",
+      "sources": [
+        {
+          "label": "安徽省泾县医院官网",
+          "url": "https://www.ahjxyy.com"
+        },
+        {
+          "label": "宣城市人民政府/蛇伤血清定点公布",
+          "url": "https://www.xuancheng.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-jixi",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "绩溪县",
+      "name": "绩溪县人民医院",
+      "aliases": [
+        "浙江大学医学院附属第一医院绩溪分院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "绩溪县属公立二级甲等综合医院，挂牌浙江大学医学院附属第一医院分院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市绩溪县华阳镇良安路110号",
+      "phone": "0563-8162164",
+      "coordinates": {
+        "lat": 30.0685,
+        "lng": 118.5945
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设规范化胸痛中心与卒中中心及成人ICU通气支持；尽管挂牌浙大一院分院，但无独立ECMO与PICU，极危重经商合杭/杭黄高铁约1小时直通杭州浙大一院总部。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "皖南山区县域胸痛、卒中初筛与成人ICU过渡",
+        "通过浙大一院分院协作通道向杭州转诊极危重患者"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；宣城市公布绩溪县蛇伤双血清储备点主要位于绩溪县中医院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "加挂“浙江大学医学院附属第一医院分院”牌子，实际硬件为县级二甲，无ECMO与PICU；抗蛇毒血清双品类定点在同城绩溪县中医院。",
+      "sources": [
+        {
+          "label": "百度百科/绩溪县人民医院",
+          "url": "https://www.baidu.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "xc-jixi-tcm",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "绩溪县",
+      "name": "绩溪县中医院",
+      "aliases": [
+        "绩溪县中医医院"
+      ],
+      "category": "中医医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "绩溪县属公立二级中医医院，宣城市卫健委公布的皖南山区抗蝮蛇与抗五步蛇毒血清双品类定点储备机构。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省宣城市绩溪县锦屏大道与中王路交界处",
+      "phone": "0563-8162120",
+      "coordinates": {
+        "lat": 30.0625,
+        "lng": 118.5825
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "核心价值在于宣城市卫健委官方公布的抗蝮蛇与抗五步蛇毒血清定点储备点，非综合ICU/ECMO/PICU中心。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "皖南山区（绩溪及周边）抗蝮蛇毒血清与抗五步蛇毒血清定点急诊注射（出发前拨120或院方电话核实库存）"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU，如遇神经毒呼吸肌麻痹或休克需急转绩溪县人民医院稳控气道并转杭州或黄山市"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "官方蛇伤定点名单信息清晰，但常规重症机械通气及成人ICU配置未公开明细。",
+      "sources": [
+        {
+          "label": "宣城市人民政府/抗蛇毒血清定点公布",
+          "url": "https://www.xuancheng.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "xc-jingde",
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "district": "旌德县",
+      "name": "旌德县人民医院",
+      "aliases": [
+        "旌德县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "旌德县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宣城市旌德县旌阳镇城东北路后妃岭（和平路16号）",
+      "phone": "0563-8601059",
+      "coordinates": {
+        "lat": 30.2895,
+        "lng": 118.5445
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "皖南山区县域综合急救点，设成人ICU常规呼吸支持；无ECMO与独立PICU，山区蛇伤与极端危重须提前致电核实库存，或沿合福高铁旌德站快速转合肥/杭州/黄山。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "旌德山区24小时急诊、心脑创伤初筛及成人ICU稳定",
+        "依托合福高铁旌德站向北约1.5小时进合肥或向南赴黄山/杭州转诊"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，抗蛇毒血清未列在宣城市官方双品类公告主力点中，务必出发前致电120或0563-8601059核实"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露儿童专用呼吸机、NICU级别及抗蛇毒血清常备清单。",
+      "sources": [
+        {
+          "label": "旌德县人民医院官网",
+          "url": "https://www.ahjdyy.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

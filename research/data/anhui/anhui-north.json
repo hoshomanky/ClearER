@@ -1,0 +1,3281 @@
+{
+  "region": "anhui-north",
+  "generatedAt": "2026-12-11",
+  "cities": [
+    {
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "populationWan": 326.2,
+      "coverageTier": "L1",
+      "roleSummary": "皖北医疗核心枢纽与大学附属医院集聚地。蚌埠医科大学第一附属医院（长淮路总院）为皖北唯一公开可查明确开展青少年/成人ECMO与独立PICU（儿科五病区）的龙头三甲；但需严防将高铁院区（国家肿瘤区域医疗中心）误当作儿科PICU中心，且蚌埠市第三人民医院与蚌埠市中心医院实为同一家医院。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约37分钟（多数车次40至60分钟）",
+          "whenToUse": "低龄婴幼儿/新生儿需ECMO支持、复杂先天性心脏病急症或罕见儿科危重症超出皖北本地救治边界时，经京沪/合蚌高铁快速上转省会枢纽。",
+          "targetHospitals": [
+            "安徽省儿童医院（安徽省妇幼保健院/复旦儿科安徽医院）",
+            "中国科学技术大学附属第一医院（安徽省立医院庐江路总院）",
+            "安徽医科大学第一附属医院（绩溪路本部）"
+          ]
+        },
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁最快约39分钟（常规40至75分钟）",
+          "whenToUse": "极端心肺衰竭、极危重婴幼儿外科急症、疑难中毒或合肥床位紧张时，沿京沪高铁南下接入长三角顶级跨省急救中心。",
+          "targetHospitals": [
+            "江苏省人民医院（南京医科大学第一附属医院）",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "bb-byfy-changhuai",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "龙子湖区",
+          "name": "蚌埠医科大学第一附属医院（龙子湖本部/长淮路总院）",
+          "aliases": [
+            "原蚌埠医学院第一附属医院",
+            "蚌医大一附院总院",
+            "蚌医一附院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院（公益二类事业单位）",
+          "commercialInsuranceNote": "符合绝大多数百万医疗险及高端商业医疗险“二级及以上公立医院普通部”条款，需剔除特需/国际医疗项目并核对保单免赔条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省蚌埠市龙子湖区长淮路287号",
+          "phone": "0552-3086120（工作日咨询） / 0552-3086026（夜间及节假日总值班）",
+          "coordinates": {
+            "lat": 32.916,
+            "lng": 117.394
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": true,
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "成人ICU与呼吸与危重症医学科（国家级临床重点专科）常规配置有创/无创呼吸机与移动ECMO转运设备；儿科五病区为独立PICU，公开确认开展儿童有创机械通气并有14岁青少年跨县VA-ECMO成功救治病例，低龄婴幼儿ECMO上机需急诊直拨总值班提前确认。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人与儿童综合急诊抢救、危重创伤、胸痛与卒中救治",
+            "成人VA-ECMO、VV-ECMO及ECPR（体外心肺复苏）与移动ECMO跨市转运",
+            "独立PICU（儿科五病区）儿童有创呼吸机与血液净化生命支持，曾公开成功实施14岁青少年跨县VA-ECMO抢救",
+            "新生儿重症监护（NICU）及危重孕产妇多学科抢救"
+          ],
+          "cannotDo": [
+            "极低龄婴幼儿/新生儿ECMO尚缺乏密集公开病例记录，出车前需致电重症医学科或儿科确认即时管道耗材",
+            "高铁院区（国家肿瘤区域医疗中心）不具备本部同等的独立儿科PICU与全面儿童急诊配置，儿童极危重务必直奔长淮路总院",
+            "抗蛇毒血清库存随季节波动，毒蛇咬伤需提前拨打急诊确认现货"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "总院区重症、儿科PICU、呼吸机与成人/青少年ECMO能力在官网及高校新闻中均有清晰公开验证；需与高铁院区功能严格区分。",
+          "sources": [
+            {
+              "label": "蚌埠医科大学第一附属医院官网",
+              "url": "https://www.byyfy.net"
+            },
+            {
+              "label": "蚌埠医科大学新闻网（跨县14岁青少年ECMO救治报道）",
+              "url": "https://www.bbmu.edu.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-byfy-gaotie",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "龙子湖区",
+          "name": "蚌埠医科大学第一附属医院（高铁院区/浙大二院安徽医院）",
+          "aliases": [
+            "国家肿瘤区域医疗中心（蚌埠）",
+            "浙大二院安徽医院",
+            "蚌医一附院心脑血管中心院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽省属高校直属公立三甲医院分院区（国家区域医疗中心共建院区）",
+          "commercialInsuranceNote": "属公立三甲医院普通部理赔范畴，按普通住院/急诊标准核对商业险条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市龙子湖区学海路与学苑路交口东南侧（紧邻高铁蚌埠南站）",
+          "phone": "0552-3086120（工作日咨询） / 0552-3086026（总值班）",
+          "coordinates": {
+            "lat": 32.905,
+            "lng": 117.445
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "高铁院区设365天24小时成人一站式急诊急救中心与重症医学科，具备成人有创/无创呼吸机；定位为国家肿瘤区域医疗中心及心脑血管中心，仅设1楼常规儿科门诊而无独立PICU与儿童专用有创呼吸机病区，儿童危重请前往长淮路总院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "365天24小时成人急诊急救、急性胸痛与脑卒中快速处置",
+            "成人ICU重症监护及成人有创呼吸机支持",
+            "肿瘤与心脑血管多学科联合诊疗"
+          ],
+          "cannotDo": [
+            "不作为儿童极危重症（PICU）或新生儿NICU救治中心，高危患儿勿误往高铁院区",
+            "儿童有创机械通气与儿童ECMO需前往长淮路287号总院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "院区名称易与长淮路总院混淆：高铁院区主打肿瘤与心脑血管中心，儿科仅作常规门诊支撑，不承接独立PICU及儿童呼吸机危重症救治。",
+          "sources": [
+            {
+              "label": "蚌埠医科大学第一附属医院高铁院区公告",
+              "url": "https://www.byyfy.net"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-byefy-longhua",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "淮上区",
+          "name": "蚌埠医科大学第二附属医院（淮上新院区/总院）",
+          "aliases": [
+            "原蚌埠医学院第二附属医院",
+            "蚌医二附院总院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省蚌埠市淮上区龙华路633号（龙华路与昌平街交叉口）",
+          "phone": "0552-3123069（总机） / 0552-3123782（门诊办）",
+          "coordinates": {
+            "lat": 32.976,
+            "lng": 117.362
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "新院区公开资料确认设有成人ICU、儿童重症监护室（PICU）及新生儿重症监护室（NICU），配备成人、儿童及新生儿呼吸支持设备；公开资料暂未证实独立常态化成人/儿童ECMO开机病例。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人与儿童急诊、成人ICU及PICU/NICU住院重症监护",
+            "淮北片区（淮上区）急危重症心脑血管、创伤及新生儿抢救"
+          ],
+          "cannotDo": [
+            "公开信息未确认常规独立开展ECMO上机救治，极端心肺衰竭需提前致电总机或联动蚌医一附院",
+            "注意区分宏业路220号老院区与淮上区龙华路633号新院区（急危重症以新院区为主）"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新院区已明确设立PICU/NICU，但ECMO是否具备独立常态化开机能力及各年龄段呼吸机具体型号未在公开官网明确披露。",
+          "sources": [
+            {
+              "label": "蚌埠医科大学官网报道",
+              "url": "https://www.bbmu.edu.cn"
+            },
+            {
+              "label": "丁香园医院信息库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-third-center",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "蚌山区",
+          "name": "蚌埠市第三人民医院（蚌埠市中心医院）",
+          "aliases": [
+            "蚌埠市中心医院",
+            "蚌埠医科大学附属蚌埠第三人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市卫健委直属公立三级甲等综合医院（省级区域医疗中心）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省蚌埠市蚌山区胜利中路38号",
+          "phone": "0552-2053939（院办） / 0552-2067333（咨询）",
+          "coordinates": {
+            "lat": 32.942,
+            "lng": 117.364
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "拥有蚌埠市危重新生儿救治中心与综合ICU，成人有创呼吸机与新生儿NICU呼吸机明确具备；公开报道未独立明确儿童PICU分级有创呼吸机及ECMO开机资质。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "蚌埠市危重新生儿救治中心（NICU）及高危孕产妇联合急救",
+            "24小时综合急诊、胸痛、卒中与成人ICU重症监护"
+          ],
+          "cannotDo": [
+            "蚌埠市第三人民医院与蚌埠市中心医院为同一家机构（2004年增名），勿误作两家不同医院反复奔波",
+            "需ECMO或极危重儿童PICU呼吸机支持时，优先就近对比转诊蚌医大一附院（长淮路总院）"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "一院双名（三院即中心医院）极易误导家属；新生儿NICU实力明确，但儿童PICU独立呼吸机配置及ECMO能力公开信息透明度不足。",
+          "sources": [
+            {
+              "label": "医院信息及公开急救报道",
+              "url": "https://www.qyiliao.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bb-first-peoples",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "禹会区",
+          "name": "蚌埠市第一人民医院",
+          "aliases": [
+            "东南大学医学院附属医院（蚌埠市一院）",
+            "蚌埠医科大学附属医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市卫健委直属公立三级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省蚌埠市禹会区涂山路229号",
+          "phone": "120 / 院方导诊台需现场或114核实",
+          "coordinates": {
+            "lat": 32.927,
+            "lng": 117.345
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "现为公立三甲综合医院，设成人ICU及儿科、新生儿科病房与呼吸机装备；公开资料未明确披露独立PICU儿童专用有创呼吸机及ECMO常态化开展情况。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "禹会区核心24小时综合急诊、成人ICU与胸痛卒中抢救",
+            "常规儿科急诊与新生儿科救治"
+          ],
+          "cannotDo": [
+            "部分旧版互联网名录仍将其标为“二甲”，需以现行三甲资质为准，但仍应核实ECMO与极危重PICU边界",
+            "涉ECMO或超低龄极危重患儿建议优先直奔蚌医一附院总院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "早期旧档案与现行三甲等级信息存在新旧不一致；公开渠道缺少儿童有创呼吸机独立PICU床位与ECMO明细。",
+          "sources": [
+            {
+              "label": "医疗机构公共名录（蚌埠市一院）",
+              "url": "https://www.ylrj.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bb-second-yannan",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "蚌山区",
+          "name": "蚌埠市第二人民医院（延安南路新院区）",
+          "aliases": [
+            "蚌埠市二院新院区"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市卫健委直属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市蚌山区延安南路1292号",
+          "phone": "120 / 院区总机以医院官方公布为准",
+          "coordinates": {
+            "lat": 32.893,
+            "lng": 117.372
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设综合ICU、儿科与新生儿科，具备成人及新生儿呼吸机；公开资料暂未见独立儿童PICU重型有创呼吸机与ECMO开展实证。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "蚌山区南部片区24小时综合急诊与常规成人ICU抢救",
+            "新生儿科及普通儿科急诊救治"
+          ],
+          "cannotDo": [
+            "勿将延安路302号老院区与延安南路1292号新院区混淆",
+            "极危重儿童及需ECMO生命支持患者不宜在此停留"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "延安路老院区与延安南路新院区科室迁移进度及儿童重症呼吸机边界需出发前电话核实。",
+          "sources": [
+            {
+              "label": "蚌埠市第二人民医院官网",
+              "url": "https://www.bb2y.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-tcm",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "淮上区",
+          "name": "蚌埠市中医医院（淮上大道院区）",
+          "aliases": [
+            "蚌埠市中医院"
+          ],
+          "category": "中医医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市属公立二级甲等中医医院",
+          "commercialInsuranceNote": "符合二级及以上公立医院普通部条款，中成药及自制中药制剂需核查保单限制。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市淮上区淮上大道4339号北门",
+          "phone": "0552-2896369（门急诊咨询） / 0552-4083025",
+          "coordinates": {
+            "lat": 32.971,
+            "lng": 117.35
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "已从大庆路135号旧址搬迁至淮上大道4339号，设综合急诊与常规成人呼吸救治；不设独立儿童PICU、NICU及儿童专用有创呼吸机。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "成人常见急症中西医结合门急诊与住院治疗",
+            "常规成人呼吸支持与中医康复诊疗"
+          ],
+          "cannotDo": [
+            "已搬离大庆路135号老地址，勿按旧导航前往",
+            "不具备儿童重症（PICU）、新生儿NICU及ECMO抢救条件"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "大庆路旧址信息仍在部分第三方地图残留，实际主院区已位于淮上大道4339号；且非儿童危重症及胸痛卒中抢救中心。",
+          "sources": [
+            {
+              "label": "蚌埠市龙子湖区政务服务指引",
+              "url": "https://www.bblzh.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-mch",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "蚌山区",
+          "name": "蚌埠市妇幼保健院",
+          "aliases": [
+            "蚌埠市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市属公立二级妇幼保健院",
+          "commercialInsuranceNote": "公立二级专科医院普通部适用常规百万医疗险，但妇产科常规分娩及非疾病保健项目除外。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省蚌埠市蚌山区升平街107号",
+          "phone": "0552-2045029",
+          "coordinates": {
+            "lat": 32.945,
+            "lng": 117.358
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设市级新生儿筛查及新生儿重症监护病房（NICU），配备新生儿呼吸机；不设成人综合ICU/成人有创呼吸机，亦不承接独立大龄儿童PICU。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "孕产妇急诊分娩及高危新生儿（NICU）护理抢救",
+            "常规儿科门诊诊疗与妇产专科住院"
+          ],
+          "cannotDo": [
+            "不接诊成人胸痛、脑卒中、多发创伤等非妇产急危重症",
+            "大龄儿童呼吸衰竭需有创机械通气或PICU时应直接前往蚌医一附院总院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "专科妇幼医院仅覆盖新生儿NICU及产儿专科，易被家长误认为全科儿童急诊中心；夜间大龄儿童危重症请勿盲目送往。",
+          "sources": [
+            {
+              "label": "好大夫在线（蚌埠市妇幼保健院）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bb-fifth-infectious",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "禹会区",
+          "name": "蚌埠市第五人民医院（蚌埠市传染病医院）",
+          "aliases": [
+            "蚌埠市传染病医院",
+            "蚌埠市五院"
+          ],
+          "category": "专科医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "蚌埠市属公立传染病专科医院",
+          "commercialInsuranceNote": "符合二级公立医院普通部条款，传染病专科隔离病房及特定抗病毒药品按保单条款核赔。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省蚌埠市禹会区红旗三路160号",
+          "phone": "0552-3315605（总机） / 0552-3315680（预约）",
+          "coordinates": {
+            "lat": 32.918,
+            "lng": 117.329
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "以传染病、肝病及重症感染呼吸救治为主，具备成人传染病重症监护及成人呼吸机；不设综合儿童PICU或新生儿NICU。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "法定传染病、肝衰竭、重症肺结核及成人感染性呼吸衰竭隔离救治"
+          ],
+          "cannotDo": [
+            "非综合急救医院，不接诊急性心梗、脑卒中、严重外伤及普通儿童危重症"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "按序号“五院”命名易被误当普通综合医院，实为传染病专科医院，非感染性疾病切勿前往急诊。",
+          "sources": [
+            {
+              "label": "蚌埠市第五人民医院官网",
+              "url": "https://www.ahbb5y.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-huaiyuan-peoples",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "怀远县",
+          "name": "怀远县人民医院",
+          "aliases": [
+            "怀远县总医院牵头医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "怀远县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市怀远县城关镇禹王路中段118号",
+          "phone": "0552-8311577 / 0552-8311578",
+          "coordinates": {
+            "lat": 32.968,
+            "lng": 117.186
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设基层胸痛中心、二级卒中中心及市级危重新生儿救治中心（NICU），配备成人ICU及新生儿呼吸机；公开资料未证实独立PICU儿童有创呼吸机与ECMO。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "怀远县域24小时综合急诊、基层胸痛、脑卒中静脉溶栓及危重新生儿（NICU）救治"
+          ],
+          "cannotDo": [
+            "不具备ECMO能力，极危重儿童及心肺衰竭需经120上转至蚌埠市区（蚌医一附院总院）"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "县域NICU明确，但大龄儿童是否配备儿童专用有创呼吸机管路及夜间儿科急诊气管插管能力未在公开信息中列明。",
+          "sources": [
+            {
+              "label": "国家临床医学中心及公开名录",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bb-wuhe-peoples",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "五河县",
+          "name": "五河县人民医院",
+          "aliases": [
+            "五河县总医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "五河县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市五河县城关镇惠民路8号",
+          "phone": "0552-5053454 / 0552-5056009",
+          "coordinates": {
+            "lat": 33.148,
+            "lng": 117.878
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设防治卒中中心（溶栓及介入）、胸痛急救单元、综合ICU及新生儿重症病房；儿童PICU专用有创呼吸机未获公开确认。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "五河县域24小时综合急诊、急性卒中溶栓/介入与常规成人ICU抢救",
+            "新生儿重症救治（NICU）与基础儿科抢救"
+          ],
+          "cannotDo": [
+            "不具备ECMO及极危重儿童PICU终极生命支持，危重病例需上转蚌埠市区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新旧院区改扩建交叉推进期，儿童危重有创呼吸机配备及夜间儿科独立值守详情公开透明度不足。",
+          "sources": [
+            {
+              "label": "五河县人民政府公开信息",
+              "url": "https://www.wuhe.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bb-guzhen-peoples",
+          "cityId": "bengbu",
+          "cityName": "蚌埠市",
+          "district": "固镇县",
+          "name": "固镇县人民医院",
+          "aliases": [
+            "固镇县总医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "固镇县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省蚌埠市固镇县立新北路与朝阳路交叉口",
+          "phone": "0552-6015806",
+          "coordinates": {
+            "lat": 33.318,
+            "lng": 117.321
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、二级卒中中心、ICU及新生儿科（NICU）；儿童PICU专用有创呼吸机未见明确公开披露。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "固镇县域24小时综合急诊、胸痛、二级卒中溶栓及新生儿NICU监护"
+          ],
+          "cannotDo": [
+            "不具备ECMO及高阶儿科重症生命支持，需向蚌埠市区或邻近宿州三甲上转"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开渠道未确认独立儿童PICU及儿科有创呼吸机常备台数，儿科极危重症建议初稳后即刻转运。",
+          "sources": [
+            {
+              "label": "国家临床医学中心医院名录",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        }
+      ]
+    },
+    {
+      "cityId": "fuyang",
+      "cityName": "阜阳市",
+      "populationWan": 804.1,
+      "coverageTier": "L1",
+      "roleSummary": "安徽省常住人口第一大市（804.1万），辖区县域人口体量极大（临泉、太和、阜南、颍上、界首）。急救核心呈双极支撑：成人极危重与ECMO聚焦阜阳市人民医院（南区三清路总院），儿童与新生儿危重症及PICU/NICU高度集聚于阜阳市妇女儿童医院（阜阳儿童医院）与市人民医院南区，太和县（三甲县医院及全国县级首家三甲中医院）为皖西北极强县域支柱。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约54分钟（多数车次60至80分钟）",
+          "whenToUse": "婴儿/低龄儿童需明确ECMO上机、复杂先天性心脏病急症或跨专科疑难极危重症时，沿商合杭高铁直抵合肥省级中心。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院"
+          ]
+        },
+        {
+          "targetCity": "郑州",
+          "travelTime": "高铁最快约1小时15分钟（常规75至90分钟）",
+          "whenToUse": "临泉、界首、太和等阜阳西北片区极危重症患儿或成人多器官衰竭患者，也可经郑阜高铁快速接入郑州顶级国家级区域医疗中心。",
+          "targetHospitals": [
+            "郑州大学第一附属医院",
+            "河南省人民医院",
+            "河南省儿童医院（郑州儿童医院）"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "fy-peoples-south",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍州区",
+          "name": "阜阳市人民医院（南区/三清路总院）",
+          "aliases": [
+            "阜阳市人民医院本部"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市卫健委直属公立三级甲等综合医院",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省阜阳市颍州区三清路501号",
+          "phone": "0558-3011111",
+          "coordinates": {
+            "lat": 32.874,
+            "lng": 115.815
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "阜阳龙头综合三甲，成人ICU常规开展ECMO及有创呼吸机；儿科为安徽省临床重点专科，设有PICU、NICU及儿童有创呼吸机，但低龄婴幼儿/新生儿独立ECMO公开确诊病例仍不明确。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人与儿童综合急诊、国家级胸痛、高级卒中及严重多发创伤抢救",
+            "成人心肺衰竭ECMO体外生命支持及CRRT救治",
+            "独立PICU与NICU，承接阜阳及周边皖北县域重症患儿转运救治"
+          ],
+          "cannotDo": [
+            "需严格区分三清路501号南区总院与幸福东路岳家湖院区、鹿祠街63号院区",
+            "低龄婴幼儿如明确需要ECMO支持，务必致电总值班确认并与合肥/郑州省级儿童中心同步联动"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "一院多区易混淆（南区为主救治核心）；成人ECMO与PICU明确，但低龄儿童ECMO公开实操边界未见确切病例公开。",
+          "sources": [
+            {
+              "label": "国家临床医学中心（阜阳市人民医院）",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-peoples-yuejiahu",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍东区",
+          "name": "阜阳市人民医院（岳家湖院区）",
+          "aliases": [
+            "阜阳市人民医院颍东院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市属公立三甲医院分院区",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市颍东区幸福东路501号",
+          "phone": "0558-3011111（总院联动咨询）",
+          "coordinates": {
+            "lat": 32.912,
+            "lng": 115.862
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "分院区设急诊与综合重症抢救，配备成人有创呼吸机；核心PICU、NICU及ECMO团队主要集中于三清路501号南区总院。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "颍东区24小时常规综合急诊与成人重症初稳"
+          ],
+          "cannotDo": [
+            "极危重儿童、新生儿呼吸衰竭或需ECMO患者应直接前往三清路501号南区总院或市妇女儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "分院区在各时段儿科急诊留观与儿童有创呼吸机独立配置情况未在公开渠道分院区明示。",
+          "sources": [
+            {
+              "label": "好大夫在线（阜阳市人民医院多院区）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "fy-women-children",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍州区",
+          "name": "阜阳市妇女儿童医院（阜阳儿童医院）",
+          "aliases": [
+            "阜阳市第六人民医院",
+            "阜阳市妇产医院"
+          ],
+          "category": "妇幼保健院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市卫健委直属公立三级甲等妇幼与儿童专科医院",
+          "commercialInsuranceNote": "公立三甲专科医院普通部适用绝大多数医疗险，非疾病体检/常规分娩除外。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省阜阳市颍州区淮河路2019号",
+          "phone": "0558-2279972",
+          "coordinates": {
+            "lat": 32.868,
+            "lng": 115.798
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "阜阳核心危重儿童救治中心（PICU）与危重新生儿救治中心（NICU），配备德国德尔格等高端儿童及新生儿有创/无创呼吸机；医院已开展ECMO收费及招标建设公示，但公开渠道暂未见儿童/新生儿独立ECMO成功开机病例报告，故儿童ECMO谨慎标注unknown。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "24小时儿童急诊、高水平PICU与NICU危重症患儿及早产儿抢救",
+            "儿童支气管镜异物取出、重度喉梗阻与呼吸衰竭有创机械通气",
+            "孕产妇重症抢救（含产科ICU成人呼吸支持）"
+          ],
+          "cannotDo": [
+            "不接诊常规成人急性心梗、脑卒中及成人多发严重外伤",
+            "公开报道暂未证实儿童ECMO常规独立开展，需儿童ECMO时需同步评估直转合肥省儿童医院或郑州儿童医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "官网可见ECMO项目招采/收费规范公示，但缺乏已独立常态化运行儿童ECMO的公开成功病例实证，防止家长误判为已成熟开展儿童ECMO。",
+          "sources": [
+            {
+              "label": "阜阳市妇女儿童医院官网",
+              "url": "https://www.fyfybjyy.com"
+            },
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-ayfy-fuyang",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍州区",
+          "name": "安徽医科大学附属阜阳医院",
+          "aliases": [
+            "安徽医科大学第五附属医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽省属高校直属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”常规条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省阜阳市颍州区阜合现代产业园区黄山路99号",
+          "phone": "120 / 医院门诊服务热线以官方最新公布为准",
+          "coordinates": {
+            "lat": 32.825,
+            "lng": 115.845
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设重症医学科（ICU）、儿科与新生儿科，配置成人高档呼吸机与新生儿支持设备；公开信息未确认独立PICU儿童有创呼吸机及ECMO开机规模。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "阜合园区及阜阳南部24小时综合急诊、成人ICU与新生儿重症抢救"
+          ],
+          "cannotDo": [
+            "院区位置偏城市南部新区，极危重儿童PICU或成人ECMO建议直接对比市人民医院南区或市妇女儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "作为新建省属高校直属医院，公开官网未清晰列明独立PICU床位数、儿童有创呼吸机配置及ECMO常态化资质。",
+          "sources": [
+            {
+              "label": "丁香园（安徽医科大学附属阜阳医院）",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "fy-second-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍州区",
+          "name": "阜阳市第二人民医院",
+          "aliases": [
+            "阜阳市传染病医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市属公立三级甲等医院（传染病特色兼综合救治）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市颍州区临泉路450号",
+          "phone": "0558-2561111",
+          "coordinates": {
+            "lat": 32.898,
+            "lng": 115.792
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "安徽省内大型三甲传染病与综合救治强院，呼吸与重症感染ICU具备各类成人有创/无创呼吸机；儿童PICU/NICU及ECMO未在公开渠道作为常规强项披露。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "突发急性重症感染、烈性传染病、重症肺炎及呼吸衰竭成人ICU抢救"
+          ],
+          "cannotDo": [
+            "非心梗胸痛、脑卒中及重度外伤首选医院，儿童急危重症优先前往市妇女儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "以传染病和感染呼吸救治见长，非感染性极危重儿科及胸痛卒中接诊能力未在公开平台充分披露。",
+          "sources": [
+            {
+              "label": "阜阳市第二人民医院官网",
+              "url": "https://www.fysey.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-fifth-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍泉区",
+          "name": "阜阳市第五人民医院（太和路总院）",
+          "aliases": [
+            "阜阳五院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市颍泉区公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市颍泉区太和路227号",
+          "phone": "0558-2196000",
+          "coordinates": {
+            "lat": 32.926,
+            "lng": 115.81
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "太和路总院设综合急诊与成人ICU（配备成人有创呼吸机）；需区分老年院区与康复托养院区；儿科独立PICU及ECMO未获公开实证。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "颍泉区24小时综合急诊、成人ICU重症救治及胸痛卒中急救"
+          ],
+          "cannotDo": [
+            "勿误往颍州路156号老年院区或王营路26号康复院区进行急救",
+            "极危重儿童PICU抢救优先转往阜阳市妇女儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "存在太和路总院与老年/康复分院区，且儿童专用有创呼吸机与ECMO实际配置未在公开渠道明示。",
+          "sources": [
+            {
+              "label": "阜阳市第五人民医院官网",
+              "url": "https://www.fydwyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-tcm",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍州区",
+          "name": "阜阳市中医医院",
+          "aliases": [
+            "阜阳市中医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜阳市属公立三级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款，中药制剂及康复自费项目需核保单。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市颍州区中清路286号",
+          "phone": "0558-2171939 / 0558-2780120（急救）",
+          "coordinates": {
+            "lat": 32.892,
+            "lng": 115.816
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设急诊医学科与成人重症医学科（ICU），具备成人呼吸机抢救能力；以中医及中西医结合骨伤、脑病救治见长，不作为儿童PICU有创通气中心。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "24小时中西医结合综合急诊及成人ICU重症救治"
+          ],
+          "cannotDo": [
+            "不具备ECMO及儿童PICU独立有创呼吸机救治条件"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "虽为三甲中医医院，但儿科重症与极危重创伤非核心强项，儿童危重急诊勿盲目首选。",
+          "sources": [
+            {
+              "label": "阜阳市中医医院官网",
+              "url": "https://www.fyszyy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-taihe-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "太和县",
+          "name": "太和县人民医院",
+          "aliases": [
+            "皖南医学院附属太和医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "太和县属公立三级甲等综合医院（国家千县工程首批医院）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省阜阳市太和县城关镇健康路21号",
+          "phone": "0558-96511（24小时服务热线）",
+          "coordinates": {
+            "lat": 33.162,
+            "lng": 115.623
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "罕见的县级三甲综合强院，设ICU、EICU、CCU、NICU重症矩阵，成人有创呼吸机及新生儿呼吸机完善；公开资料未明确披露儿童PICU有创呼吸机及ECMO常规开展病例。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "太和及周边跨县域24小时综合急救、标准卒中中心、胸痛中心与多重症病区监护",
+            "新生儿NICU高危儿抢救与常规儿科急诊"
+          ],
+          "cannotDo": [
+            "需ECMO或极危重儿童PICU呼吸支持时，建议迅速向阜阳市人民医院/阜阳市妇女儿童医院或经郑阜高铁直转郑州"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "作为县级三甲实力雄厚，但成人/儿童ECMO实操资格及独立PICU儿童呼吸机台数未在公开渠道披露。",
+          "sources": [
+            {
+              "label": "太和县人民医院官网",
+              "url": "https://www.thxrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-taihe-tcm",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "太和县",
+          "name": "太和县中医院",
+          "aliases": [
+            "全国县级首家三甲中医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "太和县属公立三级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市太和县团结西路59号",
+          "phone": "0558-8629999（急救） / 0558-8519661（咨询）",
+          "coordinates": {
+            "lat": 33.168,
+            "lng": 115.612
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设重症医学科（ICU）与急诊科，具备成人有创呼吸机及现代生命支持能力；儿科重症及新生儿NICU有创通气边界未在公开资料明细化。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "县域24小时中西医结合急诊及成人重症医学科（ICU）救治"
+          ],
+          "cannotDo": [
+            "不具备ECMO能力，极危重患儿及极危重外伤应对比前往太和县人民医院或上转阜阳"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "作为全国县级头部三甲中医院极易被大众高估其儿童重症边界，公开信息未确认独立PICU与儿童有创呼吸机配置。",
+          "sources": [
+            {
+              "label": "太和县中医院官网",
+              "url": "https://www.thzyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-linquan-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "临泉县",
+          "name": "临泉县人民医院（南院区/新院区）",
+          "aliases": [
+            "临泉县总医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "临泉县属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市临泉县建设南路206号（建设南路与教育东路交叉口）",
+          "phone": "0558-6403567 / 0558-6403572",
+          "coordinates": {
+            "lat": 33.038,
+            "lng": 115.265
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "国家二级医院卒中中心、胸痛协同救治及独立NICU新生儿重症监护病房，具备成人与新生儿呼吸机；公开资料未明示独立儿童PICU有创呼吸机。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "人口大县临泉县域24小时综合急诊、脑卒中救治及NICU早产儿抢救"
+          ],
+          "cannotDo": [
+            "需注意区分建设南路206号南院区（新院区）与鲖阳西路300号北院区老院区",
+            "不具备ECMO条件，危重患儿初稳后应迅速转往阜阳市妇女儿童医院/市人民医院南区或经高铁入郑州"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "旧版名录仍多标注为二甲且南北院区地址混用；儿童有创呼吸机独立PICU配置未在公开渠道确认。",
+          "sources": [
+            {
+              "label": "国家临床医学中心医院档案",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "fy-funan-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "阜南县",
+          "name": "阜南县人民医院（城北新院区）",
+          "aliases": [
+            "阜阳师范大学附属阜南医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "阜南县属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市阜南县王化路与龙泉路东北交叉口（城北新区）",
+          "phone": "0558-6712834",
+          "coordinates": {
+            "lat": 32.642,
+            "lng": 115.588
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "国家示范卒中防治中心（安徽省五星）、标准化胸痛救治单元、综合ICU与独立NICU；儿童PICU专用有创呼吸机未见明确公开披露。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "阜南县域24小时急诊、高水平急性脑卒中溶栓及胸痛抢救、新生儿NICU救治"
+          ],
+          "cannotDo": [
+            "区分王化路城北新院区与三塔路老区；不具备ECMO及极危重儿童PICU终极生命支持"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新老院区并存，儿童重症有创通气及夜间儿科危重抢救设备明细未在公开渠道充分列示。",
+          "sources": [
+            {
+              "label": "阜南县人民医院官网",
+              "url": "https://www.fnxrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "fy-yingshang-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "颍上县",
+          "name": "颍上县人民医院",
+          "aliases": [
+            "中科大附一院（安徽省立医院）合作托管医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "颍上县属公立三级综合医院（中科大附一院合作托管）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市颍上县城北新区甘罗路566号",
+          "phone": "0558-2826036",
+          "coordinates": {
+            "lat": 32.658,
+            "lng": 116.262
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "同时通过国家级胸痛中心与卒中中心认证，挂牌危重孕产妇、新生儿及创伤急救中心，配备成人ICU及新生儿NICU呼吸机；独立儿童PICU有创通气边界未公开确认。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "颍上县域国家级胸痛、卒中、创伤及危重新生儿（NICU）急救"
+          ],
+          "cannotDo": [
+            "依托中科大附一院托管但仍属县级三级医院，不具备本院常规ECMO上机，极危重需向阜阳或沿高速/高铁直转合肥"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "“中科大附一院托管”牌子易让患者误以为具备省立本部同等ECMO/PICU能力，儿童专用有创呼吸机配置需致电急诊核实。",
+          "sources": [
+            {
+              "label": "国家卫健委及公开报道",
+              "url": "https://www.nhc.gov.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "fy-jieshou-peoples",
+          "cityId": "fuyang",
+          "cityName": "阜阳市",
+          "district": "界首市",
+          "name": "界首市人民医院（东院区/胜利路新院）",
+          "aliases": [
+            "安徽第二医学院非直属附属医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "界首市属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省阜阳市界首市东城区胜利路",
+          "phone": "0558-4991082 / 0558-4991021",
+          "coordinates": {
+            "lat": 33.254,
+            "lng": 115.378
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、卒中中心及新生儿NICU，具备成人与新生儿呼吸机支持；儿童PICU有创呼吸机及ECMO未见公开证实。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "界首市及皖豫边界24小时综合急诊、胸痛卒中及新生儿NICU救治"
+          ],
+          "cannotDo": [
+            "需注意东城区胜利路新院与人民路老院区区分；不具备ECMO与高阶PICU条件，可就近上转太和/阜阳或向郑州转诊"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开渠道缺少儿童PICU独立有创呼吸机配置清单，新老院区夜间儿科急救分布需电话确认。",
+          "sources": [
+            {
+              "label": "界首市人民医院官网",
+              "url": "https://www.jsrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        }
+      ]
+    },
+    {
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "populationWan": 522.5,
+      "coverageTier": "L1",
+      "roleSummary": "皖北北翼门户与京沪高铁要冲，依托仅约18分钟的高铁直连优势构成“宿州至徐州极速跨省救命走廊”。市内形成双核：宿州市立医院（重点区分汴河中路南区与汴阳三路汴北儿童/妇幼院区）承担市级儿童PICU与NICU救治；皖北煤电集团总医院（国有企业办医三甲，非华润改制）公开确认常规开展成人ECMO，但在儿童ECMO与极危重儿科方面可优先直奔徐州或合肥。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "徐州",
+          "travelTime": "高铁最快约18分钟（宿州东站至徐州东站，每日数十班高密度开行）；萧县距徐州主城车程约30至45分钟",
+          "whenToUse": "儿童极危重需明确儿童ECMO或高阶PICU、严重复合创伤、疑难神经/心胸外科急症时，经“宿州至徐州18分钟走廊”跨省直达淮海经济区顶级医疗中心（尤其萧县、砀山患者直奔徐州远快于折返宿州或南下合肥）。",
+          "targetHospitals": [
+            "徐州医科大学附属医院（淮海西路99号）",
+            "徐州市中心医院",
+            "徐州市儿童医院（三甲儿童专科医院，云龙区和平路18号）"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约55至80分钟",
+          "whenToUse": "省内医保异地备案便利或需安徽省内省级定点专科协同救治时，沿京沪/合蚌高铁南下合肥。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "sz-shili-south",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "宿州市立医院（南区/汴河中路总院）",
+          "aliases": [
+            "安徽医科大学附属宿州医院",
+            "宿州市立医院老院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿州市卫健委直属公立三级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宿州市埇桥区汴河中路299号",
+          "phone": "0557-3032120",
+          "coordinates": {
+            "lat": 33.638,
+            "lng": 116.976
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "市级公立三甲龙头，成人ICU与呼吸机完备；儿童危重症及新生儿救治核心逐步分流向汴北院区（北区），但公开资料未见本院常规独立大量开展ECMO的确切报道。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人综合急诊、胸痛、卒中及严重创伤救治",
+            "成人ICU有创机械通气与多学科抢救"
+          ],
+          "cannotDo": [
+            "高阶儿童危重症及妇幼专科集中于汴阳三路汴北院区，危重患儿家长务必确认目标院区",
+            "需明确ECMO生命支持时，本地可优先对比皖北煤电集团总医院或18分钟高铁直奔徐州"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "一院多区（南区与汴北新区）科室搬迁动态较快，且南区是否常态化独立开展ECMO在公开平台缺乏实证病例。",
+          "sources": [
+            {
+              "label": "丁香园（宿州市立医院）",
+              "url": "https://www.dxy.cn"
+            },
+            {
+              "label": "好大夫在线（宿州市立医院）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-shili-bianbei",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "宿州市立医院（北区/汴北院区·儿童医院）",
+          "aliases": [
+            "宿州市立医院新区",
+            "宿州市儿童危重症及新生儿救治中心"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿州市属公立三甲医院新区院区（含儿童医院病房楼）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宿州市埇桥区汴阳三路616号（芒砀路汴北新区）",
+          "phone": "0557-3032120",
+          "coordinates": {
+            "lat": 33.668,
+            "lng": 116.974
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "公开报道确认该院区设宿州市儿童重症医学科（PICU）与新生儿救治中心（NICU），配备儿童有创呼吸机维持危重患儿呼吸支持；儿童ECMO开展边界尚未在公开资料中独立证实。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "宿州市级儿童重症（PICU）与危重新生儿（NICU）核心救治园区",
+            "24小时儿科急诊及儿童呼吸衰竭有创机械通气支持"
+          ],
+          "cannotDo": [
+            "与宿州市妇幼保健院共址同一园区，就医前须认准挂号科室归属",
+            "若患儿需ECMO体外生命支持，仍需跨省直转徐州市儿童医院/徐医附院或南下合肥"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "儿童急救核心在汴阳三路汴北院区，而非汴河中路南区；另与宿州市妇幼保健院合址办公，易造成入口混淆。",
+          "sources": [
+            {
+              "label": "宿州市立医院汴北院区公开报道",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-wanbei-general",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "皖北煤电集团总医院（蚌埠医科大学第三附属医院）",
+          "aliases": [
+            "皖北总院",
+            "蚌医三附院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "state_enterprise",
+          "ownershipDetail": "国有企业（皖北煤电集团）举办的非营利性三级甲等综合医院，目前仍隶属国企集团办医序列，并未整体并入华润医疗改制",
+          "commercialInsuranceNote": "属于公立/国企非营利性三级甲等医院普通部，绝大多数百万医疗险认可，但部分保单对“企业职工医院”表述敏感时建议提前向保险公司客服核对医院全称及登记号。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宿州市埇桥区淮河西路125号",
+          "phone": "0557-3972666（门诊） / 96579（24小时服务热线）",
+          "coordinates": {
+            "lat": 33.643,
+            "lng": 116.96
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "重症医学体系（ICU、SICU、EICU、NICU）完备，配急救转运呼吸机及大量有创/无创呼吸机，并公开有多起成人心脏骤停、急性心衰VA-ECMO成功抢救病例；儿童独立PICU有创呼吸机及儿童ECMO尚未在公开渠道确认独立病例。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "宿州地区公开明确常规开展成人ECMO抢救的核心三甲医院",
+            "24小时成人综合急救、胸痛、卒中、创伤及新生儿NICU监护"
+          ],
+          "cannotDo": [
+            "勿误将其与华润健康旗下医院（如淮北矿工总医院）混淆，本院仍为皖北煤电国企办医体系",
+            "极端低龄儿童PICU与儿童ECMO请优先对照宿州市立医院汴北院区或高铁18分钟赴徐州市儿童医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "国有企业医院背景易被误解为民营或已转制营利医院；成人ECMO实证清晰，但儿童PICU有创呼吸机边界未见充分公开披露。",
+          "sources": [
+            {
+              "label": "皖北煤电集团总医院官网",
+              "url": "https://www.bydsfy.com"
+            },
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "sz-first-peoples",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "宿州市第一人民医院（本部）",
+          "aliases": [
+            "皖北卫生职业学院附属医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿州市属公立三级/二级甲等综合医院（市级公立医院序列，注意与宿州市中医院严格区分）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市埇桥区银河一路26号（银河一路与淮海北路交汇处）",
+          "phone": "0557-3323021",
+          "coordinates": {
+            "lat": 33.651,
+            "lng": 116.982
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设卒中中心（综合）及急诊急救科室，配备常规成人呼吸机；公开渠道未证实独立儿童PICU、NICU高阶呼吸机及ECMO。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "宿州城区北部24小时常规综合急诊与卒中急救"
+          ],
+          "cannotDo": [
+            "部分老旧聚合平台将银河一路26号错误标为宿州市中医院，实际该址为宿州市第一人民医院本部",
+            "极危重成人ECMO或儿童PICU抢救应直奔皖北煤电集团总医院或宿州市立医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "第三方挂号/名录网站存在将“银河一路26号”与“宿州市中医院”混写的问题；且儿科与成人等级边界公开度低。",
+          "sources": [
+            {
+              "label": "国家临床医学中心医院档案",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-tcm",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "宿州市中医院",
+          "aliases": [
+            "宿州市中医医院"
+          ],
+          "category": "中医医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿州市属公立二级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市埇桥区西昌北路175号",
+          "phone": "0557-3023683",
+          "coordinates": {
+            "lat": 33.647,
+            "lng": 116.968
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "以中医骨伤、脾胃、康复与常规中西医结合急诊为主，未证实独立儿童PICU、NICU及儿童有创呼吸机配置。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "常规成人急诊、中医特色治疗及慢性病住院康复"
+          ],
+          "cannotDo": [
+            "不承接极危重创伤、胸痛介入、ECMO或儿童PICU救治"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "与宿州市第一人民医院在部分线上搜索中地址常被混淆；ICU有创呼吸机台数与夜间急救能力未在公开渠道详细披露。",
+          "sources": [
+            {
+              "label": "好大夫在线（宿州市中医院）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-mch",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "埇桥区",
+          "name": "宿州市妇幼保健院",
+          "aliases": [
+            "宿州市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿州市属公立妇幼保健专科机构",
+          "commercialInsuranceNote": "符合公立二级专科普通部基础条款，常规分娩与保健项目除外。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省宿州市埇桥区汴阳三路616号（宿州市立医院北区/汴北院区院内）",
+          "phone": "0557-3032120（园区联动核实）",
+          "coordinates": {
+            "lat": 33.668,
+            "lng": 116.975
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "已整体搬迁至宿州市立医院北区（汴北院区）院内开展妇产与新生儿业务，与市立医院儿科/NICU协同；不设成人综合ICU或成人有创呼吸机。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "孕产保健、分娩及新生儿专科救治（依托汴北院区平台）"
+          ],
+          "cannotDo": [
+            "不接诊成人胸痛、脑卒中及重度外伤"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "已整体搬迁进宿州市立医院汴北院区，老地址已不再作为核心业务院区，且对外公开独立急救座机不透明。",
+          "sources": [
+            {
+              "label": "新浪/搜狐宿州政务公开搬迁信息",
+              "url": "https://www.sohu.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-xiaoxian-peoples",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "萧县",
+          "name": "萧县人民医院",
+          "aliases": [
+            "萧县总医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "萧县属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市萧县龙城镇健康路58号",
+          "phone": "0557-5022428 / 0557-5020316",
+          "coordinates": {
+            "lat": 34.186,
+            "lng": 116.945
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、卒中中心与危重儿童和新生儿救治中心，配备成人及新生儿呼吸机；儿童独立PICU有创呼吸机边界及ECMO能力未证实，紧邻徐州可极速跨省转诊。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "萧县县域24小时综合急诊、胸痛、卒中及危重新生儿救治"
+          ],
+          "cannotDo": [
+            "萧县北接徐州市铜山区，若需ECMO或极危重儿童PICU，车程30至45分钟直奔徐医附院/徐州市儿童医院通常快于回宿州市区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "存在老院区与新院区/凤城院区分工切换期，儿童有创呼吸机在非新生儿区配备情况需电话确认。",
+          "sources": [
+            {
+              "label": "萧县人民医院官网",
+              "url": "https://www.ahxxrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "sz-dangshan-peoples",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "砀山县",
+          "name": "砀山县人民医院",
+          "aliases": [
+            "砀山县总医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "砀山县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市砀山县健康路174号",
+          "phone": "0557-8037131",
+          "coordinates": {
+            "lat": 34.423,
+            "lng": 116.352
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设综合ICU及常规急救体系，具备成人呼吸机；独立儿童PICU、NICU专用呼吸机配置在公开渠道未见明示。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "安徽最北端砀山县域24小时综合急诊与成人ICU初稳救治"
+          ],
+          "cannotDo": [
+            "地处皖苏鲁豫交界，超出县域抢救能力时就近向江苏徐州或河南商丘三甲上转常优于远赴合肥"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开信息中对儿童PICU、新生儿NICU独立有创呼吸机配置及夜间儿科急诊明细披露较少。",
+          "sources": [
+            {
+              "label": "医联媒体医院公开档案",
+              "url": "https://www.yilianmeiti.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "sz-lingbi-peoples",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "灵璧县",
+          "name": "灵璧县人民医院",
+          "aliases": [
+            "灵璧县总医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "灵璧县属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市灵璧县钟灵大道与虞姬大道交叉口西北角",
+          "phone": "0557-6022290",
+          "coordinates": {
+            "lat": 33.545,
+            "lng": 117.552
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设重症医学科（ICU）、急诊科与儿科，常规配备成人有创及无创呼吸机；独立儿童PICU、NICU呼吸机及ECMO需依托上级市属医院转诊。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "灵璧县域24小时综合急诊、心脑血管绿色通道与成人ICU监护"
+          ],
+          "cannotDo": [
+            "不具备ECMO能力，极端危重患儿建议初稳后上转宿州市立医院汴北院区或徐州市儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "儿童专用有创呼吸机及NICU设备具体床位数未在医院公开渠道详细公布。",
+          "sources": [
+            {
+              "label": "灵璧县人民医院官网",
+              "url": "https://www.lbrmyy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "sz-sixian-peoples",
+          "cityId": "suzhou_ah",
+          "cityName": "宿州市",
+          "district": "泗县",
+          "name": "泗县人民医院",
+          "aliases": [
+            "泗县总医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "泗县属公立综合医院（国家卫健委名录按三级综合建设，部分旧档案标二甲）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宿州市泗县泗城西关大街29号",
+          "phone": "0557-7022396 / 0557-7020051",
+          "coordinates": {
+            "lat": 33.482,
+            "lng": 117.898
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设国家标准胸痛中心与二级医院卒中中心（开展冠脉介入等），配备成人ICU及呼吸机；不设ECMO，儿童专用有创呼吸机情况未公开确认。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "泗县县域24小时综合急诊、急性心梗冠脉介入及脑卒中抢救"
+          ],
+          "cannotDo": [
+            "需ECMO或高阶儿童PICU支持时，需转宿州市区、蚌埠（五河方向）或跨省至江苏徐州/宿迁"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新旧等级（二甲与三级建设）表述并存，且独立儿科重症PICU/NICU设备明细透明度低。",
+          "sources": [
+            {
+              "label": "国家临床医学中心医院档案",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        }
+      ]
+    },
+    {
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "populationWan": 193.2,
+      "coverageTier": "L1",
+      "roleSummary": "常住人口193.2万的皖北能源与工业城市，核心急救呈“公立三甲+央企控股改制三甲”双柱格局：淮北市人民医院（相山主院区）与淮北矿工总医院（华润医疗收购改制的非营利性国企背景三甲，已公开实现ECMO救治突破），下辖濉溪县医院为核心县域三级医院，并依托约27分钟高铁直连徐州形成跨省极速走廊。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "徐州",
+          "travelTime": "高铁最快约27分钟（淮北站/淮北北站至徐州东/徐州站）",
+          "whenToUse": "极端心肺衰竭需大队列儿童ECMO、新生儿极危重外科急症或复杂多学科创伤时，经高铁约半小时快速进入徐州淮海经济区医疗中心。",
+          "targetHospitals": [
+            "徐州医科大学附属医院",
+            "徐州市儿童医院",
+            "徐州市中心医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约1小时15至40分钟",
+          "whenToUse": "需安徽省内医保联动及省立/安医/省儿童医院省级专科会诊时南下转诊。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "hb-peoples-xiangshan",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "相山区",
+          "name": "淮北市人民医院（相山院区/主院区）",
+          "aliases": [
+            "淮北市人民医院本部"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮北市卫健委直属公立三级甲等综合医院（未参与华润改制）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮北市相山区淮海西路66号",
+          "phone": "0561-3055021",
+          "coordinates": {
+            "lat": 33.961,
+            "lng": 116.788
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "市级公立龙头三甲，设综合ICU及儿科，常规开展包括儿童有创呼吸机辅助通气在内的危重症抢救，并参与省级ECMO质控；但公开渠道未见独立ECMO大量成功病例公告及PICU独立建制详情，故ECMO与PICU标为unknown。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "淮北市相山区核心24小时成人与儿童急诊、胸痛、卒中与创伤救治",
+            "成人ICU有创机械通气与儿童呼吸衰竭抢救"
+          ],
+          "cannotDo": [
+            "极危重患者如需立即启动ECMO，请拨打总机核实当班备勤情况，并同步对比淮北矿工总医院或27分钟高铁赴徐州"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "虽然参加省级ECMO质控，但公开新闻缺少独立ECMO开机例数及独立PICU/NICU具体分层呼吸机台数披露。",
+          "sources": [
+            {
+              "label": "丁香园（淮北市人民医院）",
+              "url": "https://www.dxy.cn"
+            },
+            {
+              "label": "好大夫在线（淮北市人民医院）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "hb-peoples-lieshan",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "烈山区",
+          "name": "淮北市人民医院（烈山院区）",
+          "aliases": [
+            "淮北市东部新区院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮北市属公立三甲医院分院区",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮北市烈山区沱河路与宁山路交叉口西南角",
+          "phone": "0561-3055021（总院联动）",
+          "coordinates": {
+            "lat": 33.882,
+            "lng": 116.805
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "分院区设门急诊及综合住院支持，核心高精尖ICU与儿童危重症团队仍在淮海西路66号相山主院区。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "烈山区就近常规门急诊处置与初稳转运"
+          ],
+          "cannotDo": [
+            "极危重创伤、心肺衰竭或危重儿童需直奔相山主院区或矿工总医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "分院区夜间儿科急救与呼吸机配置未单独向社会披露明细。",
+          "sources": [
+            {
+              "label": "好大夫在线（淮北市人民医院多院区）",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "hb-kuanggong",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "相山区",
+          "name": "淮北矿工总医院（华润医疗旗下）",
+          "aliases": [
+            "淮矿总医院",
+            "华润淮北矿工总医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "state_enterprise",
+          "ownershipDetail": "原淮北矿务局职工医院，经华润医疗（现华润健康）收购重组，属央企控股改制的非营利性企业医院（三级甲等）",
+          "commercialInsuranceNote": "现为非营利性三甲医院且为基本医保定点，但因经过央企控股改制，部分商业医疗险理赔审核会查验“公立/非营利性质”登记证明，投保理赔前建议与保险公司核验单位名称。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮北市相山区长山北路1号（民生巷旁）",
+          "phone": "0561-3068204 / 0561-3068218",
+          "coordinates": {
+            "lat": 33.963,
+            "lng": 116.798
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "淮北地区规模领先的三甲综合医院，创伤外科、ICU实力雄厚，已公开报道首次成功应用ECMO技术抢救危重患者；院内设PICU与NICU救治单元及高档成人/儿童有创呼吸机，低龄儿童独立ECMO尚无公开实证。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "公开证实开展成人ECMO体外生命支持抢救",
+            "24小时严重创伤、胸痛、卒中、成人ICU及儿童PICU/NICU重症监护"
+          ],
+          "cannotDo": [
+            "需清晰辨识其“华润健康旗下非营利改制三甲”产权身份，个别严苛商保需事前确认",
+            "低龄婴幼儿如需ECMO仍建议高铁27分钟迅速送往徐州市儿童医院或南下合肥"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "央企华润医疗收购背景易使患者误判为纯政府举办公立医院或营利性民营医院（实为非营利三甲）；低龄儿童ECMO未见公开实例。",
+          "sources": [
+            {
+              "label": "华润医疗官网",
+              "url": "https://www.crhealthcare.com.hk"
+            },
+            {
+              "label": "丁香园（淮北矿工总医院）",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hb-tcm",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "相山区",
+          "name": "淮北市中医医院",
+          "aliases": [
+            "淮北市中医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮北市属公立三级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮北市相山区翠峰路",
+          "phone": "0561-3198120（24小时急诊）",
+          "coordinates": {
+            "lat": 33.954,
+            "lng": 116.784
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设安徽省中医特色专科重症医学科（ICU），具备成人呼吸机及卒中救治能力；非独立儿童PICU有创机械通气枢纽。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "24小时中西医结合急诊（含0561-3198120急救调度）、脑卒中及成人ICU"
+          ],
+          "cannotDo": [
+            "不具备ECMO或极危重儿童PICU终极支持条件"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "翠峰路具体门牌号在部分公开索引未统一，且儿科重症有创呼吸机独立配备能力未在官网明确列明。",
+          "sources": [
+            {
+              "label": "淮北市中医医院官网",
+              "url": "https://www.ahshbszyyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hb-mch",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "相山区",
+          "name": "淮北市妇幼保健院",
+          "aliases": [
+            "淮北市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮北市属公立三级妇幼保健院",
+          "commercialInsuranceNote": "符合公立三级专科医院普通部常规疾病条款，常规产科分娩与保健除外。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省淮北市相山区长山路10号",
+          "phone": "0561-3116988（24小时服务热线） / 0561-3116968（新生儿科）",
+          "coordinates": {
+            "lat": 33.958,
+            "lng": 116.797
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设专门新生儿科及新生儿重症监护病房（NICU，电话0561-3116968），以及儿一/儿二病区；大龄儿童PICU专用有创呼吸机未获公开证实。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "危重新生儿（NICU）救治、高危孕产妇分娩与常规儿科诊疗"
+          ],
+          "cannotDo": [
+            "不接诊成人内科/外科急危重症及多发外伤",
+            "大龄儿童极危重呼吸衰竭请紧邻就近对比长山北路1号淮北矿工总医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "与紧邻的淮北矿工总医院仅隔一条街道，极易混淆；儿一/儿二病区是否配备独立儿童PICU有创呼吸机尚未在官网细化说明。",
+          "sources": [
+            {
+              "label": "淮北市妇幼保健院官网",
+              "url": "https://www.hbfybj.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hb-fourth-peoples",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "烈山区",
+          "name": "淮北市第四人民医院",
+          "aliases": [
+            "淮北四院"
+          ],
+          "category": "综合医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮北市属公立二级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”基础条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮北市烈山区",
+          "phone": "120 / 需通过市卫健委或114核实分机",
+          "coordinates": {
+            "lat": 33.886,
+            "lng": 116.801
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "设常规内、外、骨、中医等临床科室，无独立儿童PICU、NICU及ECMO支持能力，危重患儿及成人大重症需直奔矿工总医院或市人民医院。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "常见病基础门急诊与常规骨伤、内科住院"
+          ],
+          "cannotDo": [
+            "不具备高阶ICU、儿童PICU及胸痛/卒中中心救治能力"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开资料中具体精确街区门牌号、24小时急诊专线及成人有创呼吸机设备情况透明度较低。",
+          "sources": [
+            {
+              "label": "淮北市人民政府医疗名录",
+              "url": "https://www.huaibei.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hb-chaoyang",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "相山区",
+          "name": "淮北朝阳医院",
+          "aliases": [
+            "朝阳医院（淮北）"
+          ],
+          "category": "综合医院",
+          "level": "二级",
+          "ownership": "private_forprofit",
+          "ownershipDetail": "社会办医疗机构/营利性民营综合医院（医保定点）",
+          "commercialInsuranceNote": "高风险警示：属民营医院（非公立医院）！绝大多数百万医疗险要求“二级及以上公立医院普通部”，在此就诊极可能遭遇商业保险拒赔或仅限基本医保结算。",
+          "emergencyTier": "basic_clinic_only",
+          "address": "安徽省淮北市相山区淮海东路与南湖路交叉口南100米",
+          "phone": "0561-3951000",
+          "coordinates": {
+            "lat": 33.952,
+            "lng": 116.812
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": "unknown",
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "民营社会办医，主打常见病诊疗、康复与体检；未证实儿童PICU、NICU及成人高阶ICU呼吸机救治配置。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "常见病综合门诊、基础住院及健康体检服务"
+          ],
+          "cannotDo": [
+            "危急重症切勿盲目送往，商业医疗险持有人尤其注意非公立性质带来的拒赔风险"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "商业保险对“民营综合医院”存在普遍理赔除外条款，且该院急危重症夜间值守与抢救硬件未充分公开披露。",
+          "sources": [
+            {
+              "label": "淮北朝阳医院官网",
+              "url": "https://www.hbcyyy.com"
+            },
+            {
+              "label": "淮北市人民政府公告",
+              "url": "https://www.huaibei.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hb-suixi-peoples",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "濉溪县",
+          "name": "濉溪县医院（濉溪县人民医院）",
+          "aliases": [
+            "濉溪县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "濉溪县属公立三级综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮北市濉溪县溪河路20号（溪河路与淮海路交叉口西侧）",
+          "phone": "0561-6829227（公开监督热线）",
+          "coordinates": {
+            "lat": 33.621,
+            "lng": 116.768
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "国家标准版胸痛中心、安徽省五星防治卒中中心（三级卒中中心）、市级特色新生儿专科（NICU），公开确认配备成人及儿童有创呼吸机；不开展ECMO。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "濉溪县域24小时标准胸痛、高级卒中溶栓/取栓及成人ICU抢救",
+            "新生儿重症（NICU）及儿童呼吸衰竭初稳机械通气"
+          ],
+          "cannotDo": [
+            "不具备ECMO，需要体外生命支持或极低龄儿童高阶PICU时需北上淮北矿工总医院或高铁入徐州"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露独立PICU专职床位及ECMO转运设备配备详情，且缺乏对外直通的24小时急诊公开专线。",
+          "sources": [
+            {
+              "label": "淮北市人民政府及医院公开信息",
+              "url": "https://www.huaibei.gov.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "hb-suixi-tcm",
+          "cityId": "huaibei",
+          "cityName": "淮北市",
+          "district": "濉溪县",
+          "name": "濉溪县中医医院（白杨路院区）",
+          "aliases": [
+            "濉溪县中医院"
+          ],
+          "category": "中医医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "濉溪县属公立中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮北市濉溪县经济开发区白杨路1号（另设沱河路109号院区）",
+          "phone": "0561-6077185（卒中咨询） / 0561-6828306",
+          "coordinates": {
+            "lat": 33.635,
+            "lng": 116.782
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "设二级医院卒中中心及常规中西医急诊；不设独立儿童PICU、NICU及儿童有创呼吸机。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "县域常规中西医结合急诊及二级医院脑卒中救治"
+          ],
+          "cannotDo": [
+            "极危重成人及儿童呼吸衰竭应前往濉溪县医院或淮北市区三甲"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "双院区（白杨路与沱河路）分工及成人ICU有创呼吸机配置数量未公开详述。",
+          "sources": [
+            {
+              "label": "濉溪县中医医院官网",
+              "url": "https://www.sxxzyyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        }
+      ]
+    },
+    {
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "populationWan": 490.1,
+      "coverageTier": "L1",
+      "roleSummary": "常住人口490.1万的皖西北医药重镇。全市危急重症高度集中于亳州市人民医院（经开区杜仲路616号新院区），该院已公开实现暴发性心肌炎9天ECMO成功复苏并建有独立PICU/NICU；务必严防误走已转型康复养老的薛家巷3号老院区！下辖蒙城、涡阳、利辛三县县医院人口负荷大，蒙城县中医院为少见的县级三甲中医院，跨省可沿商合杭/京港高铁向郑州或合肥分流。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "郑州",
+          "travelTime": "高铁最快约1小时17分钟（常规80至100分钟）",
+          "whenToUse": "极端低龄儿童ECMO、罕见儿科危重症、复杂心脑大血管急症，经高铁向西北直抵郑州顶级国家区域医疗中心。",
+          "targetHospitals": [
+            "郑州大学第一附属医院",
+            "河南省人民医院",
+            "河南省儿童医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约1小时26分钟（常规90至120分钟）",
+          "whenToUse": "安徽省内医保统筹转诊、省儿童医院PICU/ECMO收治或省级专家会诊时沿商合杭高铁直抵合肥。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "bz-peoples-new",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "谯城区",
+          "name": "亳州市人民医院（杜仲路新院区/主院区）",
+          "aliases": [
+            "亳州市人民医院南院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "亳州市卫健委直属公立三级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省亳州市谯城区经济开发区杜仲路616号（市政府南侧）",
+          "phone": "120 / 0558-5078822（老院区总机联动）",
+          "coordinates": {
+            "lat": 33.845,
+            "lng": 115.786
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "亳州绝对龙头三甲，儿科与呼吸内科为省级临床重点专科，设有高标准PICU、NICU及综合ICU，配备高端有创呼吸机；公开证实成人暴发性心肌炎心跳骤停成功实施9天ECMO苏醒救治病例，低龄儿童独立ECMO尚无公开病例。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "亳州全市唯一明确公开成功实施成人ECMO体外生命支持的三甲医院",
+            "24小时成人与儿童急诊、高标准PICU/NICU监护、胸痛/卒中及创伤救治"
+          ],
+          "cannotDo": [
+            "急性急救务必直奔经开区杜仲路616号新院区，切勿误去薛家巷3号老院区",
+            "低龄婴幼儿如需ECMO上机，需经120联动并同步评估转往合肥省儿童医院或郑州"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "新老院区功能已彻底分化，薛家巷老院区仅剩康复养老为主；此外低龄儿童ECMO能力未见公开病例证实，新院区独立24小时急诊专线亦需通过120衔接。",
+          "sources": [
+            {
+              "label": "国家临床医学中心（亳州市人民医院）",
+              "url": "https://www.ncmi.cn"
+            },
+            {
+              "label": "中华网（亳州市人民医院ECMO救治报道）",
+              "url": "https://www.china.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bz-peoples-old",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "谯城区",
+          "name": "亳州市人民医院（薛家巷老院区）",
+          "aliases": [
+            "亳州市人民医院康复养老院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "亳州市属公立三甲医院老院区（康复及养老功能转型区）",
+          "commercialInsuranceNote": "属公立三甲体系，但康复/医养结合项目非急性住院医疗部分不属常规百万医疗险理赔范围。",
+          "emergencyTier": "basic_clinic_only",
+          "address": "安徽省亳州市谯城区薛家巷3号（人民路与薛家巷交叉处）",
+          "phone": "0558-5078822",
+          "coordinates": {
+            "lat": 33.878,
+            "lng": 115.774
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": false,
+            "pediatricEr24h": false,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "老院区主要转型开展康复及养老等服务，急性危重症抢救、ECMO、PICU及NICU已全部转移至经开区杜仲路616号新院区。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "慢性病康复治疗、医养结合养老与基础门诊咨询"
+          ],
+          "cannotDo": [
+            "高危避坑：一切急性心肺衰竭、儿童急危重症、创伤及胸痛卒中切勿送往薛家巷老院区，请直奔杜仲路616号新院区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "老地图导航仍常将“亳州市人民医院”默认指引至薛家巷3号，极易在黄金急救窗口期耽误抢救。",
+          "sources": [
+            {
+              "label": "丁香园（亳州市人民医院新老院区说明）",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bz-tcm-wobei",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "谯城区",
+          "name": "亳州市中医院（涡北总院区/华佗中医院）",
+          "aliases": [
+            "亳州市华佗中医院",
+            "安徽中医药大学附属亳州中医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "亳州市属公立三级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市谯城区魏武大道与北一环路交叉口西北角",
+          "phone": "0558-5522120（急救） / 0558-5515120 / 0558-5522161",
+          "coordinates": {
+            "lat": 33.893,
+            "lng": 115.779
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设急诊科（含ICU重症监护病房）、肺病科与儿科，配备多功能呼吸机；不开展ECMO，儿童PICU及新生儿NICU高阶机械通气未获公开实证。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "24小时中西医结合急诊及成人ICU常规机械通气救治"
+          ],
+          "cannotDo": [
+            "需区分涡北总院区与州后街19号院区；极危重ECMO与儿童PICU请直奔杜仲路616号亳州市人民医院新院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "早期公开信息存在“二甲”与新近“三甲”并存的记录，且儿童重症呼吸机独立配备能力不透明。",
+          "sources": [
+            {
+              "label": "亳州新闻网及丁香园",
+              "url": "https://www.zgbzxxw.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bz-fifth-peoples",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "谯城区",
+          "name": "亳州市第五人民医院",
+          "aliases": [
+            "亳州五院"
+          ],
+          "category": "综合医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "亳州市属公立二级综合/专科医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”基础条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市谯城区魏武大道与北一环交叉口向北200米路西",
+          "phone": "0558-5551191 / 0558-5993317",
+          "coordinates": {
+            "lat": 33.896,
+            "lng": 115.778
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "位于魏武大道北段（邻近市中医院涡北院区），提供常规门急诊及基础住院病区；不设儿童PICU、NICU及ECMO。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "亳州城区北部常规门诊与内科基础住院诊疗"
+          ],
+          "cannotDo": [
+            "急危重症成人与儿童抢救切勿停留，应直接前往亳州市人民医院杜仲路新院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "官网公开科室设置中未见成人有创呼吸机及24小时综合急诊抢救大厅详细配置。",
+          "sources": [
+            {
+              "label": "亳州市第五人民医院官网",
+              "url": "https://www.ahbzswy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bz-mch",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "谯城区",
+          "name": "亳州市妇幼保健院",
+          "aliases": [
+            "亳州市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "亳州市属公立二级妇幼保健机构",
+          "commercialInsuranceNote": "符合二级公立专科普通部条款，常规孕产保健及正常分娩除外。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省亳州市谯城区香蒲路与老君大道交叉口东侧（亳州高新区）",
+          "phone": "0558-5335358 / 0558-5625360",
+          "coordinates": {
+            "lat": 33.838,
+            "lng": 115.792
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": false,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "高新区香蒲路（非魏武大道、非希夷大道），以妇幼保健与常规产儿专科服务为主；公开信息缺乏独立高阶NICU有创呼吸机及24小时急诊专线明细。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "高新区妇幼保健、孕产期常规诊疗及基础儿科门诊"
+          ],
+          "cannotDo": [
+            "危重早产儿及危重儿童呼吸衰竭应直接送往紧邻高新区的杜仲路616号亳州市人民医院新院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "独立NICU有创呼吸机配置及夜间急救通道透明度低，且地址常与希夷大道（市人民医院相关旧路名）/魏武大道混误。",
+          "sources": [
+            {
+              "label": "亳州市人民政府公开采购及联系方式",
+              "url": "https://www.bozhou.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bz-guoyang-peoples",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "涡阳县",
+          "name": "涡阳县人民医院（新院区/向阳南路）",
+          "aliases": [
+            "涡阳县总医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "涡阳县属公立二级甲等综合医院（正按三级标准创建）",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市涡阳县城关镇向阳南路（新院区急救中心）",
+          "phone": "0558-7210196",
+          "coordinates": {
+            "lat": 33.862,
+            "lng": 116.365
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、卒中中心、ICU及独立新生儿科（NICU），具备成人与新生儿呼吸机；需区分胜利路112号老院区，独立儿童PICU有创呼吸机未公开明示。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "涡阳县域24小时综合急诊、胸痛、卒中及新生儿NICU救治"
+          ],
+          "cannotDo": [
+            "不具备ECMO能力，极危重需上转亳州市人民医院新院区或临近淮北/宿州三甲"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新老院区并存（向阳南路新院区与胜利路112号老院区），儿童专用有创呼吸机独立PICU配置未见公开明确说明。",
+          "sources": [
+            {
+              "label": "丁香园（涡阳县人民医院）",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bz-guoyang-tcm",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "涡阳县",
+          "name": "涡阳县中医院（安中医一附院涡阳分院）",
+          "aliases": [
+            "涡阳县中医医院"
+          ],
+          "category": "中医医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "涡阳县属公立三级中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市涡阳县涡北街道闸北路500号",
+          "phone": "0558-2860992",
+          "coordinates": {
+            "lat": 33.875,
+            "lng": 116.369
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "以中医药诊疗及常见病急诊为主，未公开披露独立儿童PICU、NICU及有创呼吸机配置。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "涡北片区常规中西医结合门急诊及中医康复住院"
+          ],
+          "cannotDo": [
+            "胸痛、脑卒中及新生儿/儿童危重症请直奔涡阳县人民医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开信息缺少成人ICU机械通气及夜间危重症抢救边界说明。",
+          "sources": [
+            {
+              "label": "公开医院指南",
+              "url": "https://www.mfk.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "bz-mengcheng-first",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "蒙城县",
+          "name": "蒙城县第一人民医院",
+          "aliases": [
+            "蒙城县一院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蒙城县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市蒙城县商城路",
+          "phone": "0558-7622134 / 0558-7623591",
+          "coordinates": {
+            "lat": 33.258,
+            "lng": 116.566
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、卒中中心、创伤中心及新生儿科（NICU），具备成人与新生儿呼吸机；独立儿童PICU有创呼吸机及ECMO能力未公开证实。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "蒙城县域24小时综合急诊、三大急救中心（胸痛/卒中/创伤）及新生儿NICU抢救"
+          ],
+          "cannotDo": [
+            "蒙城县位于亳州东南侧（邻近蚌埠与淮南），需要ECMO或极危重儿童PICU时可同步评估就近向蚌埠（蚌医一附院总院）转运"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "大龄儿童PICU独立有创呼吸机配置未在公开渠道详细列明。",
+          "sources": [
+            {
+              "label": "蒙城县第一人民医院官网",
+              "url": "https://www.ahmc1y.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bz-mengcheng-tcm",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "蒙城县",
+          "name": "蒙城县中医院（新院区）",
+          "aliases": [
+            "蒙城县中医医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "蒙城县属公立三级甲等中医医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市蒙城县城区新院区",
+          "phone": "120 / 医院官方导诊台核实",
+          "coordinates": {
+            "lat": 33.265,
+            "lng": 116.558
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": "unknown",
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "少见的县级三甲中医院，设有成人ICU及呼吸支持设备；老院区现多转型医养结合康疗中心，儿童PICU及ECMO边界未公开披露。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "县域24小时中西医结合急诊及成人重症基础监护"
+          ],
+          "cannotDo": [
+            "严重创伤、新生儿NICU急症及ECMO需求仍应以综合医院或跨市转诊为主"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新老院区转型切换及三甲中医院在儿科危重症机械通气方面的实操边界公开度较低。",
+          "sources": [
+            {
+              "label": "蒙城县中医院官网",
+              "url": "https://www.mcxzyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "bz-lixin-peoples",
+          "cityId": "bozhou",
+          "cityName": "亳州市",
+          "district": "利辛县",
+          "name": "利辛县人民医院",
+          "aliases": [
+            "利辛县总医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "利辛县属公立二级甲等综合医院",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省亳州市利辛县淝河路与文州路交叉口",
+          "phone": "0558-8817350",
+          "coordinates": {
+            "lat": 33.148,
+            "lng": 116.204
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设胸痛中心、卒中中心及新生儿NICU，具备成人与新生儿呼吸机；独立儿童PICU有创呼吸机及ECMO条件不具备或未证实。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "利辛县域24小时综合急诊、胸痛、卒中及新生儿NICU救治"
+          ],
+          "cannotDo": [
+            "利辛县位于亳州南端（距阜阳甚至近于亳州市区），极危重成人ECMO或儿童PICU建议就近评估上转阜阳市人民医院/市妇女儿童医院或亳州市人民医院新院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "儿科非新生儿区是否具备独立儿童有创呼吸机配置未在公开平台披露。",
+          "sources": [
+            {
+              "label": "国家卫健委及临床医学中心名录",
+              "url": "https://www.nhc.gov.cn"
+            },
+            {
+              "label": "国家临床医学中心",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        }
+      ]
+    }
+  ]
+}

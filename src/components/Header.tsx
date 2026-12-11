@@ -2,6 +2,7 @@ import { PhoneCall } from 'lucide-react';
 
 export type AppView =
   | 'triage'
+  | 'anhui'
   | 'specialty_night'
   | 'directory'
   | 'policy_traps'
@@ -16,6 +17,7 @@ export interface HeaderProps {
 
 const NAV_ITEMS: Array<{ id: AppView; label: string }> = [
   { id: 'triage', label: '急救分诊' },
+  { id: 'anhui', label: '安徽全省' },
   { id: 'specialty_night', label: '特种与夜间' },
   { id: 'directory', label: '全城名录' },
   { id: 'policy_traps', label: '避坑与商保' },
@@ -49,7 +51,7 @@ export function Header({ activeView, onChangeView }: HeaderProps) {
                   type="button"
                   onClick={() => onChangeView(item.id)}
                   aria-current={active ? 'page' : undefined}
-                  className={`px-2.5 xl:px-3 py-2 text-[14px] font-medium whitespace-nowrap rounded-md cursor-pointer ${
+                  className={`px-2 xl:px-2.5 py-2 text-[13px] xl:text-[14px] font-medium whitespace-nowrap rounded-md cursor-pointer ${
                     active
                       ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)] font-semibold'
                       : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]'

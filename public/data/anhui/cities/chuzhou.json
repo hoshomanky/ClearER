@@ -1,0 +1,677 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "chuzhou",
+  "cityName": "滁州市",
+  "region": "anhui-central",
+  "populationWan": 405.6,
+  "coverageTier": "L1",
+  "roleSummary": "皖东门户及宁滁同城化桥头堡，滁州市第一人民医院（加入南京鼓楼医院集团）已清晰分设南区、北区与独立儿童院区（与南京市儿童医院共建PICU/NICU）；最大就医优势为“滁州至南京18分钟极速高铁跨省走廊”，天长/来安/全椒等东部县市可最快30至50分钟直抵南京顶尖三甲或仪征/江北分院。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "南京",
+      "travelTime": "京沪高铁滁州站至南京南站最快仅18分钟；全椒/来安/天长自驾走宁洛/宁连/沪陕高速约35至60分钟直达南京主城或江北新区",
+      "whenToUse": "极端心肺衰竭需多学科ECMO、低龄儿童极危重症（儿童ECMO）、复杂主动脉夹层/神经外科手术，以及全椒/来安/天长东部的急症就近出省直奔南京",
+      "targetHospitals": [
+        "南京鼓楼医院（本部/江北国际医院）",
+        "南京市儿童医院（河西院区/广州路院区）",
+        "江苏省人民医院（南京医科大学第一附属医院）",
+        "东部战区总医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "定远/凤阳/明光走高速或合蚌/京沪高铁至合肥约1至1.5小时",
+      "whenToUse": "定远县及滁州西部在安徽省内医保跨市免转诊需求或需对接省立/安医大系时向西转入合肥",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（总院）",
+        "安徽医科大学第一附属医院（绩溪路本部）",
+        "安徽省儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "cz-yiyuan-south",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "南谯区",
+      "name": "滁州市第一人民医院（南区）",
+      "aliases": [
+        "南京鼓楼医院集团滁州医院",
+        "安徽医科大学附属滁州医院南区",
+        "滁州市一院总院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "滁州市属公立三级甲等综合医院总院，已全面加入南京鼓楼医院集团（紧密型医联体），也是安徽医科大学附属滁州医院。",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省滁州市南谯区城南新区醉翁西路369号",
+      "phone": "0550-3526125",
+      "coordinates": {
+        "lat": 32.299,
+        "lng": 118.2615
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "南区（醉翁西路369号）集中成人ICU、心血管、神经外科及成人ECMO生命支持，配备成人有创/无创/转运呼吸机；儿科重症PICU/NICU与儿童专用呼吸机集中设于醉翁西路105号儿童院区，切勿跑错门牌。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急危重症抢救、成人ECMO及国家胸痛/高级卒中/创伤中心救治",
+        "依托南京鼓楼医院集团驻点专家开展高难度心脑脊柱外科手术"
+      ],
+      "cannotDo": [
+        "儿童危重症（PICU/NICU/儿童专用呼吸机）请直奔同条路东侧醉翁西路105号儿童院区，勿在369号南区成人急诊耽误；婴幼儿ECMO需经18分钟高铁/急救转运直达南京市儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "官网清晰区分南区（醉翁西路369号）、北区（忠佑巷12号）与儿童院区（醉翁西路105号）电话与定位，成人与儿童院区切割明确。",
+      "sources": [
+        {
+          "label": "滁州市第一人民医院官网",
+          "url": "https://www.czdyrmyy.com"
+        },
+        {
+          "label": "人民网/南京鼓楼医院集团滁州医院",
+          "url": "https://www.people.com.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-yiyuan-north",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "琅琊区",
+      "name": "滁州市第一人民医院（北区）",
+      "aliases": [
+        "原滁州市第二人民医院旧址院区",
+        "滁州市一院忠佑巷院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "滁州市第一人民医院位于琅琊老城区的分院区，24小时急诊联系电话0550-3535224。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市琅琊区鼓楼街忠佑巷12号",
+      "phone": "0550-3535224",
+      "coordinates": {
+        "lat": 32.3045,
+        "lng": 118.3095
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "老城区成人急诊与常规ICU呼吸支持点，不承担独立儿童PICU/NICU及全院主力成人ECMO。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "琅琊老城区24小时成人急诊、心脑血管初筛与普通住院救治",
+        "稳控生命体征后转诊醉翁西路369号南区总院"
+      ],
+      "cannotDo": [
+        "无儿童PICU/NICU，成人ECMO主力集中于南区总院，勿因同属三甲而将北区当成儿童重症或ECMO中心"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "北区与“滁州市第二人民医院（双拥西路121号）”历史名称易混淆，且北区不设儿童院区PICU。",
+      "sources": [
+        {
+          "label": "滁州市第一人民医院官网",
+          "url": "https://www.czdyrmyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-yiyuan-children",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "南谯区",
+      "name": "滁州市第一人民医院（儿童院区）",
+      "aliases": [
+        "滁州市儿童医院",
+        "南京市儿童医院合作共建院区"
+      ],
+      "category": "专科医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "滁州市第一人民医院独立儿童院区（滁州市儿童医院），与南京市儿童医院深度合作共建。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省滁州市南谯区醉翁西路105号",
+      "phone": "0550-3520225",
+      "coordinates": {
+        "lat": 32.2995,
+        "lng": 118.2842
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "官网明确儿童院区设PICU与NICU（新生儿重症监护病房），配备儿童有创/无创呼吸机、小儿转运呼吸机及高频通气设备；儿童ECMO极危重上机仍多联动18分钟车程/高铁圈的南京市儿童医院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时儿童急诊、PICU儿童重症监护与NICU新生儿高频通气/亚低温治疗",
+        "小儿呼吸衰竭、重症肺炎纤支镜抢救及向南京市儿童医院双向绿色转诊"
+      ],
+      "cannotDo": [
+        "不接诊成人心脑血管与成人急诊（成人请去醉翁西路369号南区）；独立儿童ECMO未见常态化独立公示"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "官网清晰披露独立院区门牌（醉翁西路105号）、PICU/NICU及儿童专用有创/转运呼吸机配置，部分第三方平台误将地址写作369号南区，需以105号为准。",
+      "sources": [
+        {
+          "label": "滁州市第一人民医院儿童院区官网",
+          "url": "https://www.czdyrmyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-zxyjh",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "琅琊区",
+      "name": "滁州市中西医结合医院（总院）",
+      "aliases": [
+        "滁州市中西医结合医院会峰东路院区"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "滁州市属公立三级甲等中西医结合医院（另有琅琊新区滁河支路8号院区）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市经济技术开发区会峰东路788号",
+      "phone": "0550-3510666",
+      "coordinates": {
+        "lat": 32.2885,
+        "lng": 118.3385
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "三甲中西医结合医院，24小时急诊0550-3510666，成人ICU有创通气与骨伤急诊较强；无独立PICU，儿童专用呼吸机与ECMO未见公开信息。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "城东及经开区24小时成人中西医结合急诊、骨伤创伤与常规ICU救治",
+        "常规内科急症与康复住院"
+      ],
+      "cannotDo": [
+        "无独立儿童PICU，极端心肺衰竭需ECMO或儿童危重请直奔滁州市一院南区或儿童院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立ECMO开展情况及儿科/新生儿呼吸机精细配比。",
+      "sources": [
+        {
+          "label": "滁州市中西医结合医院官网",
+          "url": "https://www.czzxy.cn"
+        },
+        {
+          "label": "好大夫在线",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "chuzhou-eryuan",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "琅琊区",
+      "name": "滁州市第二人民医院",
+      "aliases": [
+        "滁州市精神卫生中心",
+        "滁州市传染病医院"
+      ],
+      "category": "专科医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "滁州市属公立三级医院，但实际主要承担全市精神卫生中心与传染病专科医院职能，切勿与普通综合三级“市二院”混淆。",
+      "commercialInsuranceNote": "符合公立医院条款，但精神心理与法定传染病住院在部分商业医疗险中有专属免责或赔付上限。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省滁州市琅琊区双拥西路121号",
+      "phone": "0550-3118023",
+      "coordinates": {
+        "lat": 32.3182,
+        "lng": 118.2885
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "定位为精神卫生中心与传染病医院，无综合大众胸痛/卒中/创伤急诊及PICU/NICU或儿童有创呼吸机。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "精神心理急性发作收治与法定传染病定点隔离治疗"
+      ],
+      "cannotDo": [
+        "非普通社会急性心梗、脑卒中、严重创伤及儿童危重症急救点，极易因“市二院”名称误送"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "外地或本地市民易按“市二院”习惯误以为是综合急救三甲医院，实际主要为市精神卫生中心和市传染病医院（原综合市二院已并入市一院北区）。",
+      "sources": [
+        {
+          "label": "滁州市第二人民医院官网",
+          "url": "https://www.czsey.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-tianchang",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "天长市",
+      "name": "天长市人民医院",
+      "aliases": [
+        "天长市医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "天长市属公立三级综合医院（已获批三级综合医院执业资质），位于皖苏交界。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省滁州市天长市建设东路194号",
+      "phone": "0550-7042211",
+      "coordinates": {
+        "lat": 32.6915,
+        "lng": 119.0042
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域三级医院规范运行胸痛中心与卒中中心，成人ICU与新生儿救治完备；无ECMO与独立PICU。天长东出距扬州/南京仪征（南京鼓楼医院集团仪征医院）及南京主城更近（约50分钟至1小时）。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "皖东北部县域胸痛、卒中与创伤中心全天候急诊救治",
+        "成人ICU稳定通气，极危重可向南经宁连/长深高速约50分钟直抵南京或扬州三甲"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；儿童有创呼吸机专配未见官方明细"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "新近获批三级综合医院执业资质，部分外部平台仍标为二甲；儿童专用呼吸机与蛇伤血清库存未公开公示。",
+      "sources": [
+        {
+          "label": "天长市人民医院官网",
+          "url": "https://www.tcsyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-mingguang",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "明光市",
+      "name": "明光市人民医院",
+      "aliases": [
+        "明光市医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "明光市属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市明光市明光大道379号",
+      "phone": "0550-8158999",
+      "coordinates": {
+        "lat": 32.7782,
+        "lng": 117.9915
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "24小时急救专线0550-8158999，配备成人ICU有创呼吸机与胸痛/卒中急救通道；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "县域24小时急救、心脑血管初筛溶栓与成人ICU过渡",
+        "蛇伤患者同城可同步电询明光市中医院（0550-8777120）确认抗蛇毒血清储备"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，极危重需经宁洛高速向东南转南京或滁州市一院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露儿科/新生儿有创呼吸机及抗蛇毒血清常备情况。",
+      "sources": [
+        {
+          "label": "明光市人民医院官网",
+          "url": "https://www.mgsyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-quanjiao",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "全椒县",
+      "name": "全椒县人民医院（本部）",
+      "aliases": [
+        "全椒县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "全椒县属公立二级甲等综合医院（另设襄水东路999号东院区）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市全椒县襄河镇庄曹路999号",
+      "phone": "0550-5012705",
+      "coordinates": {
+        "lat": 32.0845,
+        "lng": 118.2682
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域常规成人ICU有创机械通气及胸痛卒中初筛完备；无ECMO与独立PICU。全椒紧邻南京浦口，极危重走沪陕高速约40分钟直达南京鼓楼医院江北国际医院或江苏省人民医院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "全椒县域24小时综合急诊与心脑血管急救初筛",
+        "稳控气道后约25分钟往滁州市一院或约40分钟直抵南京江北/主城三甲"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，极端危重患儿建议直抵滁州市一院儿童院区或南京市儿童医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "庄曹路本部与襄水东路东院区双院区未公开披露NICU与儿童有创呼吸机具体配属。",
+      "sources": [
+        {
+          "label": "全椒县人民医院官网",
+          "url": "https://www.qjxyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-laian",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "来安县",
+      "name": "来安县人民医院",
+      "aliases": [
+        "来安县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "来安县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市来安县新安镇健康路25号",
+      "phone": "0550-5612001",
+      "coordinates": {
+        "lat": 32.4485,
+        "lng": 118.4315
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域常规成人ICU呼吸支持与急救初筛；无ECMO与独立PICU，来安紧邻南京六合/浦口，极危重直连南京或南下滁州城区约25分钟。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "来安县域24小时综合急诊与常规成人住院救治",
+        "就近约25分钟转入滁州市一院或约45分钟转入南京三甲"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开信息对NICU及儿童专用呼吸机配置披露不足。",
+      "sources": [
+        {
+          "label": "医疗卫生机构公开名录",
+          "url": "https://www.engtis.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "cz-fengyang",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "凤阳县",
+      "name": "凤阳县人民医院（新院区）",
+      "aliases": [
+        "凤阳县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "凤阳县属公立二级甲等综合医院（按三级规模建设的新城区院区）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市凤阳县府城镇新城区子顺路288号",
+      "phone": "0550-6736999",
+      "coordinates": {
+        "lat": 32.8525,
+        "lng": 117.5612
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "按三级规模建设的新院区设成人ICU与新生儿救治，但公开登记仍为二甲且无ECMO与独立PICU；注意凤阳距蚌埠市三甲（蚌医一附院）车程仅约30分钟。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "凤阳县域24小时急诊、胸痛卒中初筛与成人ICU过渡",
+        "极危重可向西约30分钟直奔蚌医一附院或东南赴滁州/南京"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "新院区按三级规模新建但实际等级仍为二甲，且距蚌埠市区更近，危重跨市转诊勿忽略蚌医一附院路径。",
+      "sources": [
+        {
+          "label": "凤阳县人民医院官网",
+          "url": "https://www.fyrmyy.com"
+        },
+        {
+          "label": "丁香园医院库",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "cz-dingyuan",
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "district": "定远县",
+      "name": "定远县总医院（定远县人民医院）",
+      "aliases": [
+        "定远县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "定远县属公立二级甲等综合医院（由县人民医院与县中医院组建县总医院医共体）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省滁州市定远县定城镇幸福东路1号",
+      "phone": "0550-4809230",
+      "coordinates": {
+        "lat": 32.5238,
+        "lng": 117.6885
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "120急救0550-4922120，成人ICU有创呼吸支持与心脑初筛完备；无ECMO与独立PICU，定远南下合肥或北上蚌埠、东进滁州均可约1小时直达三甲。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "定远全县24小时急诊、创伤抢救与成人ICU稳定过渡",
+        "高危心脑血管及患儿向合肥/滁州/蚌埠三甲转诊前处置"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，儿童专用有创呼吸机及NICU分级未见公开明细"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "医共体组建后官网未细化各成员院区儿科与新生儿有创呼吸机配置。",
+      "sources": [
+        {
+          "label": "定远县总医院官网",
+          "url": "https://www.dyxzyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

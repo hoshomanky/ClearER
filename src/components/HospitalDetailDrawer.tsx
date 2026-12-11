@@ -8,7 +8,7 @@ import {
   ShieldAlert,
   X,
 } from 'lucide-react';
-import type { UnifiedInstitution } from '../types/medical';
+import type { UnifiedInstitution, VentilatorSupport } from '../types/medical';
 import { buildAmapNavUrl, extractPhoneNumbers, toTelHref } from '../utils/geo';
 import {
   EMERGENCY_TIER_LABELS,
@@ -44,6 +44,16 @@ function renderBoolStatus(
     return (
       <span className="font-medium text-[var(--status-warn)]">须致电核实</span>
     );
+  }
+  return <span className="text-[var(--ink-secondary)]">未公开 / 待核实</span>;
+}
+
+function renderVentilatorStatus(value: VentilatorSupport | undefined) {
+  if (value === 'confirmed') {
+    return <span className="font-semibold text-[var(--status-ok)]">确认配置</span>;
+  }
+  if (value === 'none') {
+    return <span className="font-medium text-[var(--status-danger)]">无此配置</span>;
   }
   return <span className="text-[var(--ink-secondary)]">未公开 / 待核实</span>;
 }
@@ -384,6 +394,58 @@ export function HospitalDetailDrawer({
                 暂无细化重症学科台账记录；请结合下方“能做什么 / 不能做什么”与急救层级判断。
               </p>
             )}
+
+            {institution.capabilities &&
+              (institution.capabilities.ventilatorAdultInvasive !== undefined ||
+                institution.capabilities.ventilatorPediatricInvasive !== undefined ||
+                institution.capabilities.ventilatorNeonatal !== undefined ||
+                institution.capabilities.ventilatorTransport !== undefined ||
+                institution.capabilities.ventilatorNote ||
+                institution.capabilities.snakebiteAntivenom === 'confirmed') && (
+                <div className="space-y-2 border border-[var(--border-hairline)] rounded-md p-3.5 bg-[var(--bg-surface)]">
+                  <div className="flex items-center justify-between gap-2">
+                    <h4 className="text-[13px] font-bold text-[var(--ink-primary)]">
+                      呼吸机配置分层（成人 / 儿童 / 新生儿 / 转运）
+                    </h4>
+                    {institution.capabilities.snakebiteAntivenom === 'confirmed' && (
+                      <span className="text-[13px] font-semibold text-[var(--status-ok)]">
+                        储备抗蛇毒血清
+                      </span>
+                    )}
+                  </div>
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-[13px]">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[var(--ink-secondary)]">成人有创呼吸机</span>
+                      {renderVentilatorStatus(
+                        institution.capabilities.ventilatorAdultInvasive,
+                      )}
+                    </div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[var(--ink-secondary)]">儿童专用有创呼吸机</span>
+                      {renderVentilatorStatus(
+                        institution.capabilities.ventilatorPediatricInvasive,
+                      )}
+                    </div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[var(--ink-secondary)]">新生儿 NICU 呼吸机</span>
+                      {renderVentilatorStatus(
+                        institution.capabilities.ventilatorNeonatal,
+                      )}
+                    </div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[var(--ink-secondary)]">院前/转运呼吸机</span>
+                      {renderVentilatorStatus(
+                        institution.capabilities.ventilatorTransport,
+                      )}
+                    </div>
+                  </div>
+                  {institution.capabilities.ventilatorNote && (
+                    <p className="text-[13px] text-[var(--ink-secondary)] leading-relaxed border-t border-[var(--border-hairline)] pt-2">
+                      {institution.capabilities.ventilatorNote}
+                    </p>
+                  )}
+                </div>
+              )}
 
             {(institution.nightStatus || institution.nightDiagnostics) && (
               <div className="space-y-2 pt-1">

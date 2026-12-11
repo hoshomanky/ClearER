@@ -1,0 +1,650 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "maanshan",
+  "cityName": "马鞍山市",
+  "region": "anhui-south",
+  "populationWan": 218.3,
+  "coverageTier": "L1",
+  "roleSummary": "紧邻南京的皖东工业强市，依托马鞍山东站高铁17至35分钟（或驾车30至50分钟）即可接入南京顶级医疗资源。市内形成“马鞍山市人民医院（含秀山院区，成人ECMO核心）+ 市妇幼保健院（三甲PICU/NICU儿科重心）+ 十七冶医院（通用环球央企办医）+ 德驭医疗马鞍山总医院（原马钢医院/曾用市中心医院名，社会办非营利三甲）”的特殊多元产权格局，就医及商保理赔须高度注意产权辨识。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "南京",
+      "travelTime": "高铁约17-35分钟（马鞍山东站至南京南站），跨省救护车/驾车约30-50分钟",
+      "whenToUse": "儿童ECMO、复杂先天性心脏病、重型颅脑/多器官移植或市内未明确保障的高难度专科急症，可依托极速跨省通道直奔南京",
+      "targetHospitals": [
+        "江苏省人民医院",
+        "南京鼓楼医院",
+        "南京市儿童医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约50-70分钟",
+      "whenToUse": "安徽省内医保免异地备案或需要省立医院/安医大一附院省内转诊时",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（安徽省立医院）",
+        "安徽省儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "mas-rmyy-benbu",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "花山区",
+      "name": "马鞍山市人民医院（本部）",
+      "aliases": [
+        "马鞍山市人民医院雨山湖院区",
+        "东南大学附属马鞍山医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "马鞍山市政府举办的公立三级甲等综合医院，安医大及东南大学等临床教学协作医院。",
+      "commercialInsuranceNote": "政府办纯公立三甲，医保与商业医疗险认可度最高，不存在民营或企业改制纠纷。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省马鞍山市花山区湖北东路45号",
+      "phone": "0555-8222278",
+      "coordinates": {
+        "lat": 31.714,
+        "lng": 118.508
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "马鞍山成人急危重症及ECMO核心医院，ICU成人有创呼吸机配置完备；独立PICU及儿童/新生儿有创呼吸机分工侧重市妇幼保健院，本部儿童有创呼吸机未见明确独立公开。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "成人24小时急诊、胸痛、卒中、严重创伤与ECMO高级生命支持",
+        "丘陵山区毒蛇咬伤成人综合抢救（需行前确认血清库存）"
+      ],
+      "cannotDo": [
+        "未公开证实独立PICU与儿童有创呼吸机专病区配置，儿童危重请同步核实市妇幼保健院或直走南京通道"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "成人ECMO及综合ICU抢救能力明确，但本部儿科夜间重症与独立儿童有创呼吸机配置未明确单列。",
+      "sources": [
+        {
+          "label": "马鞍山市卫健及皖南医学院附属/教学信息",
+          "url": "https://www.wnmu.edu.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-rmyy-xiushan",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "花山区",
+      "name": "马鞍山市人民医院（秀山院区/东院）",
+      "aliases": [
+        "马鞍山市人民医院东院",
+        "秀山医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "马鞍山市人民医院秀山院区（一期2020年10月正式运行），政府办公立三甲院区。",
+      "commercialInsuranceNote": "政府办公立三甲院区，医保及商业医疗险标准与本部一致。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市花山区湖南东路与重阳路交叉口附近（秀山新区）",
+      "phone": "0555-8222407",
+      "coordinates": {
+        "lat": 31.682,
+        "lng": 118.555
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "承担城东及秀山新区急诊与成人重症呼吸支持；是否与雨山湖本部同步独立驻守ECMO及PICU团队未见单独公开说明。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "秀山新区及城东24小时成人急诊、创伤及综合住院急救"
+      ],
+      "cannotDo": [
+        "不可直接假定东院独立具备本部同等的ECMO全天候开机及儿童PICU能力"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "东院与本部未分院区披露夜间ICU、ECMO及儿科有创呼吸机独立配置情况，且部分平台地址归属雨山区/花山区存在交叉表述。",
+      "sources": [
+        {
+          "label": "马鞍山市公共医疗机构查询信息",
+          "url": "https://www.qyiliao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-shiqiyeyiyuan",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "雨山区",
+      "name": "马鞍山十七冶医院",
+      "aliases": [
+        "通用环球马鞍山十七冶医院",
+        "中国十七冶集团有限公司医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "央企办医三甲医院，原隶属中冶集团中国十七冶，现由中国通用技术集团旗下通用环球医疗集团管理，为安徽第二医学院非直属附属医院及皖南医学院等教学医院（网传“安医大附属马鞍山中心医院”实为校附与医院名称混淆）。",
+      "commercialInsuranceNote": "马鞍山职工/居民/工伤生育医保定点医院；虽系非营利性央企办医三甲，但部分严格限定“政府全额拨款公立医院”的高端商业医疗险或百万医疗险理赔前需核实保单对“国企/央企改制医院”的认可名单。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省马鞍山市雨山区湖南西路828号",
+      "phone": "0555-2320151",
+      "coordinates": {
+        "lat": 31.678,
+        "lng": 118.485
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "省、市级临床重点建设专科重症医学科（ICU）具备成人有创/无创呼吸机救治能力；其儿科虽在当地知名，但独立PICU与儿童有创呼吸机、ECMO配置未见官网单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "雨山区24小时成人急诊、创伤急救与省市重点专科级成人ICU呼吸支持",
+        "一般儿科急门诊诊疗"
+      ],
+      "cannotDo": [
+        "独立ECMO常规开机及PICU/NICU高阶机械通气未获官方单列确认"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "常因校附及央企集团名称被公众与“马鞍山市中心医院/安医大附属”混淆；通用环球官网证实为央企办医三甲与重点ICU，但PICU/ECMO边界未明确。",
+      "sources": [
+        {
+          "label": "通用环球医疗马鞍山十七冶医院官方介绍",
+          "url": "https://www.umcare.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "mas-zhongxinyiyuan",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "花山区",
+      "name": "德驭医疗马鞍山总医院（原马鞍山市中心医院）",
+      "aliases": [
+        "马鞍山市中心医院",
+        "马钢医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "private_nonprofit_minfei",
+      "ownershipDetail": "前身为马钢医院，曾用名“马鞍山市中心医院”，现已改制为社会办非营利性三甲医院（德驭医疗马鞍山总医院有限公司），系皖南医学院附属医院。",
+      "commercialInsuranceNote": "重要商保提示：虽保留“马鞍山市中心医院”民间简称与国家医保定点资格，但其现行法律主体为社会资本德驭医疗集团运营的有限公司（非营利性民非/社会办医），投保商业医疗险或重疾住院险若条款严格限“公立医院”，务必事前向保险公司核实理赔资质。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省马鞍山市花山区湖东北路27号",
+      "phone": "0555-2881330",
+      "coordinates": {
+        "lat": 31.716,
+        "lng": 118.496
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "原马钢医院改制三甲，心内科、急诊科与成人ICU实力较强，配备成人有创呼吸机；ECMO及独立儿童PICU/儿童有创呼吸机未见明确官方细目。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急诊、急性心梗/脑卒中及复合创伤救治与成人ICU支持"
+      ],
+      "cannotDo": [
+        "独立儿童PICU、NICU及ECMO未获官方公开确认"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "社会资本德驭医疗集团运营的有限公司实体却沿用“马鞍山市中心医院”历史名称，极易让患者误判为纯政府公立医院并引发商业保险理赔争议。",
+      "sources": [
+        {
+          "label": "德驭医疗马鞍山总医院（原马钢医院）工商与改制报道",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-fuyou",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "雨山区",
+      "name": "马鞍山市妇幼保健院",
+      "aliases": [
+        "马鞍山市市立医疗集团市妇幼保健院"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "马鞍山市属公立三级甲等妇幼保健院，市立医疗集团核心成员。",
+      "commercialInsuranceNote": "政府办公立三甲专科医院，医保及商业医疗险（含母婴/少儿保险）普遍认可。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省马鞍山市雨山区佳山路446号",
+      "phone": "0555-2364038",
+      "coordinates": {
+        "lat": 31.689,
+        "lng": 118.501
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "马鞍山地区儿童重症PICU与新生儿重症NICU核心专科医院，配备儿童专用及新生儿有创呼吸机；儿童ECMO未见公开证实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "马鞍山市危重儿童PICU抢救与危重新生儿/极低出生体重儿NICU有创通气",
+        "高危孕产妇急救与24小时儿科急诊"
+      ],
+      "cannotDo": [
+        "不接诊成人心肺/外伤危重症，不具备成人或儿童ECMO独立开机能力"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "PICU/NICU与儿童/新生儿呼吸机能力相对明确，但儿童ECMO是否具备独立开机能力未见官方实证（儿童ECMO需17至35分钟高铁直转南京市儿童医院）。",
+      "sources": [
+        {
+          "label": "马鞍山市妇幼保健院公开机构信息",
+          "url": "https://www.guahao.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-zyy-nan",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "雨山区",
+      "name": "马鞍山市中医院（南院区）",
+      "aliases": [
+        "马鞍山市中医院南院",
+        "安徽中医药大学附属马鞍山中医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "马鞍山市属公立三级甲等中医医院主院区之一（另设江东大道东院区）。",
+      "commercialInsuranceNote": "政府办公立三甲中医院，医保定点，主流商保认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市雨山区湖西南路3566号",
+      "phone": "0555-2779186",
+      "coordinates": {
+        "lat": 31.662,
+        "lng": 118.497
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设有急诊科与综合重症呼吸支持，不常规开展ECMO；儿童有创呼吸机与毒蛇血清库存未公开单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "城南片区24小时成人急诊与中西医结合重症支持"
+      ],
+      "cannotDo": [
+        "不开展ECMO体外生命支持，儿童极危重请优先去市妇幼保健院或南京"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立儿童PICU、儿童有创呼吸机及抗蛇毒血清常备品种。",
+      "sources": [
+        {
+          "label": "马鞍山市中医院官网",
+          "url": "https://www.masszyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "mas-zyy-dong",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "花山区",
+      "name": "马鞍山市中医院（东院区）",
+      "aliases": [
+        "马鞍山市中医院东院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "马鞍山市中医院东院区，公立三甲中医分院。",
+      "commercialInsuranceNote": "公立三甲分院，医保与商保按市属公立三甲执行。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市花山区江东大道3158-2号",
+      "phone": "0555-2779186",
+      "coordinates": {
+        "lat": 31.703,
+        "lng": 118.518
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "东院与南院共享医院客服热线0555-2779186，东院夜间急诊及有创呼吸机独立驻守规模未分开单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "东城区中西医结合急门诊及常规住院服务"
+      ],
+      "cannotDo": [
+        "不开展ECMO，危重症呼吸衰竭建议直接去市人民医院或南院核实"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "东院区夜间急诊与ICU呼吸机配置未单独公示。",
+      "sources": [
+        {
+          "label": "马鞍山市中医院官网",
+          "url": "https://www.masszyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "mas-dangtu",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "当涂县",
+      "name": "当涂县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "当涂县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲医院，医保及主流商保通常认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市当涂县姑孰镇太平府北路288号",
+      "phone": "18155527600",
+      "coordinates": {
+        "lat": 31.567,
+        "lng": 118.483
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备县域成人急诊及ICU呼吸支持与24小时应急联络18155527600；儿童PICU与儿童有创呼吸机未公开明确。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "当涂县域24小时成人急诊抢救、创伤及呼吸稳定后转诊市区"
+      ],
+      "cannotDo": [
+        "无ECMO，危重儿童及复杂心肺衰竭需向马鞍山市区或南京转诊"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "县域机构未单独公布儿科独立PICU及儿童有创呼吸机配置。",
+      "sources": [
+        {
+          "label": "马鞍山地区县级医疗应急电话名录",
+          "url": "https://www.gdzyy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-hanshan",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "含山县",
+      "name": "含山县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "含山县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保及主流商保正常报销。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市含山县环峰镇长山路与仙踪路交叉口",
+      "phone": "19005550977",
+      "coordinates": {
+        "lat": 31.733,
+        "lng": 118.083
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网公布24小时总值班电话19005550977，具备县域成人急诊及ICU呼吸机支持；儿童有创呼吸机与PICU未公开单列。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "含山县域24小时成人急诊、心脑血管急性期救治及向马鞍山/合肥/南京转运前稳态维持"
+      ],
+      "cannotDo": [
+        "无ECMO，重度儿童/新生儿呼吸衰竭需外转"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立儿科夜间急诊及儿童专用有创呼吸机配置。",
+      "sources": [
+        {
+          "label": "含山县人民医院官网",
+          "url": "https://www.ahhsxyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "mas-hexian",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "和县",
+      "name": "和县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "和县公立二级甲等综合医院。",
+      "commercialInsuranceNote": "公立二甲医院，医保定点，主流商保一般认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市和县历阳镇海峰路与禹锡路交叉口",
+      "phone": "15955540048",
+      "coordinates": {
+        "lat": 31.733,
+        "lng": 118.301
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "江北和县急救中心，具备成人ICU及基本呼吸机支持；因一江之隔毗邻南京浦口/江北，高阶专科危重可就近评估跨省或过江转诊。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "和县24小时成人急诊初诊、急性呼吸困难气管插管稳定"
+      ],
+      "cannotDo": [
+        "无ECMO，缺乏独立确认的儿童PICU与儿童有创呼吸机"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "儿童有创呼吸机及抗蛇毒血清常备清单未公开明确。",
+      "sources": [
+        {
+          "label": "国家医保定点信息及应急公开名录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "mas-bowang",
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "district": "博望区",
+      "name": "博望区人民医院（马鞍山市人民医院博望分院）",
+      "aliases": [
+        "马鞍山市人民医院博望分院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "博望区公立二级医院，由马鞍山市人民医院全面托管并挂牌“马鞍山市人民医院博望分院”，紧密型医联体。",
+      "commercialInsuranceNote": "公立二级医联体托管医院，医保正常结算；商保核验需注意其登记等级为二级且部分条款可能要求二甲或三级。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省马鞍山市博望区秦岭大道与唐庄路交叉口东北角",
+      "phone": "0555-6765404",
+      "coordinates": {
+        "lat": 31.563,
+        "lng": 118.844
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "紧邻南京江宁与溧水边界的二级医联体分院，承担初诊急救与转运衔接，未独立设立PICU/NICU及儿童有创呼吸机。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "博望区首诊急诊处置及对接马鞍山市人民医院本部或南京江宁方向转诊"
+      ],
+      "cannotDo": [
+        "不具备PICU、NICU及成人/儿童ECMO抢救条件"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "托管后成人ICU有创呼吸机独立值守规模未见公开明确说明。",
+      "sources": [
+        {
+          "label": "马鞍山地区公开医疗名录",
+          "url": "https://www.chahaoba.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

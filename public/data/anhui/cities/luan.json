@@ -1,0 +1,690 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "luan",
+  "cityName": "六安市",
+  "region": "anhui-central",
+  "populationWan": 430.4,
+  "coverageTier": "L1",
+  "roleSummary": "皖西人口大市及大别山北麓核心急救枢纽，六安市人民医院（院本部与西院区）兼具成人ECMO、PICU、NICU与蛇伤抗蛇毒血清定点储备，六安市中医院具备国家级标准版胸痛与高级卒中中心；金寨/霍山大别山西部极危重可向东约40分钟高铁直达合肥，或向西走沪蓉高速约2至2.5小时转往武汉。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "合肥",
+      "travelTime": "六安站至合肥南站高铁最快约24至30分钟；金寨站至合肥南站最快约45分钟；叶集/霍山走高速约1.5小时",
+      "whenToUse": "婴儿及低龄儿童ECMO、极复杂先心/神经外科手术或六安市区无床位时的省级首选通道",
+      "targetHospitals": [
+        "安徽医科大学第一附属医院（绩溪路本部/高新院区）",
+        "安徽省儿童医院（深圳路总院/望江路本院）",
+        "中国科学技术大学附属第一医院（总院/南区）"
+      ]
+    },
+    {
+      "targetCity": "武汉",
+      "travelTime": "金寨站至武汉站/汉口站高铁最快约1小时15分钟；金寨/叶集/霍山西部走沪蓉高速至武汉约2至2.5小时",
+      "whenToUse": "金寨西北部、叶集区及皖鄂边界发生急危重症且向东去合肥或向东进六安市区不便时，向西出省直奔武汉三甲",
+      "targetHospitals": [
+        "华中科技大学同济医学院附属协和医院",
+        "华中科技大学同济医学院附属同济医院",
+        "武汉大学中南医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "la-rmyy-main",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "金安区",
+      "name": "六安市人民医院（院本部）",
+      "aliases": [
+        "安徽医科大学直属附属六安医院",
+        "六安市人民医院老院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "六安市属公立三级甲等综合医院（安徽医科大学直属附属六安医院），国家高级卒中中心、国家标准版胸痛中心、国家高级创伤中心。",
+      "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省六安市金安区皖西西路21号",
+      "phone": "0564-3950120",
+      "coordinates": {
+        "lat": 31.7418,
+        "lng": 116.5268
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "拥有ICU、EICU、AICU及安徽省儿童重症监护专科护士培训基地PICU与NICU，成人/儿童/新生儿有创及转运呼吸机完备；儿童极低龄独立ECMO上机频次未单独公示，标为待核验。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时成人及儿童危重症救治，成人ECMO及PICU/NICU高级生命支持",
+        "国家标准版胸痛中心、国家高级卒中中心及国家高级创伤中心救治",
+        "大别山区毒蛇咬伤抗蛇毒血清定点储备与急救（出发前建议电询0564-3338474确认实时品种库存）"
+      ],
+      "cannotDo": [
+        "极低龄婴幼儿专门ECMO团队常驻仍建议与合肥省儿童医院/安医大一附院联动"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "官网与市卫健渠道清晰披露院本部与西院区、东院区地址及值班电话（夜间/节假日0564-3338474），核心救治能力核验度高。",
+      "sources": [
+        {
+          "label": "六安市人民医院官网",
+          "url": "https://www.layy.cn"
+        },
+        {
+          "label": "六安市人民政府/医院介绍",
+          "url": "https://www.luan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-rmyy-west",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "裕安区",
+      "name": "六安市人民医院（西院区）",
+      "aliases": [
+        "六安市人民医院河西新院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "六安市人民医院位于河西生态新城的现代化分院区。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省六安市裕安区天堂寨路与青桐路交叉口西北侧503号",
+      "phone": "0564-3333120",
+      "coordinates": {
+        "lat": 31.7482,
+        "lng": 116.4562
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "河西新院区设急诊急救（0564-3333120）与综合ICU成人有创呼吸支持，但集团核心ECMO与PICU培训基地主阵地在皖西西路院本部。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "河西及裕安西片24小时综合急诊与常规成人ICU抢救",
+        "急诊初筛稳定后向皖西西路院本部快速转运"
+      ],
+      "cannotDo": [
+        "未明确公示西院区常态化独立ECMO及PICU驻守，极危重患儿及蛇伤优先直奔皖西西路21号院本部"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "东院区（皖西东路42号）与西院区均为集团分院区，ECMO/PICU主要驻守于院本部，避免误把分院区当作高阶PICU/ECMO直达点。",
+      "sources": [
+        {
+          "label": "六安市人民医院西院区官网",
+          "url": "https://www.layyxyq.cn"
+        },
+        {
+          "label": "六安市人民医院院区指引",
+          "url": "https://www.layy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-tcm",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "金安区",
+      "name": "六安市中医院",
+      "aliases": [
+        "安徽中医药大学第五附属医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "六安市属公立三级甲等中医医院，六安市卒中地图管理牵头单位之一。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款；院内中药制剂与部分特色理疗项目需留意保单限制。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省六安市金安区人民路76号",
+      "phone": "0564-3312120",
+      "coordinates": {
+        "lat": 31.7495,
+        "lng": 116.5192
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "已建成国家标准版胸痛中心与国家高级卒中中心，ICU成人有创呼吸支持能力扎实；是否独立设PICU专用儿童有创呼吸机与ECMO未公开明细。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "国家标准版胸痛中心与国家高级卒中中心全天候急诊介入/溶栓救治",
+        "成人ICU重症监护与中西医结合蛇伤救治支持（出发前电询血清库存）"
+      ],
+      "cannotDo": [
+        "未明确公示独立ECMO及高阶PICU能力，极危重儿童及循环衰竭首选六安市人民医院院本部"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "作为三甲中医院心脑血管急救实力突出，但儿童PICU呼吸机与ECMO具体配置未在官网详述。",
+      "sources": [
+        {
+          "label": "六安市中医院官网",
+          "url": "https://www.laszyy.cn"
+        },
+        {
+          "label": "六安市人民政府/卒中地图单位",
+          "url": "https://www.luan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-eryuan",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "裕安区",
+      "name": "六安市第二人民医院",
+      "aliases": [
+        "皖西卫生职业学院附属医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "六安市属公立二级甲等综合医院（皖西卫生职业学院附属医院）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省六安市裕安区磨子潭路73号",
+      "phone": "0564-3301130",
+      "coordinates": {
+        "lat": 31.7345,
+        "lng": 116.4955
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人ICU有创呼吸支持与新生儿救治基础，但无ECMO与独立成科PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "裕安城区24小时成人与儿童常规急诊、胸痛卒中初筛",
+        "成人常规ICU监护与产儿住院救治"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；极危重症及大龄患儿呼吸衰竭需直奔六安市人民医院院本部"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "部分第三方健康网站称其重症技术“市级领先”，但官网未公示独立PICU与儿童专用有创呼吸机配置，等级仍为二甲。",
+      "sources": [
+        {
+          "label": "六安市第二人民医院官网",
+          "url": "https://www.laey.net"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "la-siyuan",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "金安区",
+      "name": "六安市第四人民医院（本部）",
+      "aliases": [
+        "安徽医科大学第二附属医院六安院区"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_hospital_managed",
+      "ownershipDetail": "金安区公立二级甲等综合医院，挂牌安徽医科大学第二附属医院六安院区（另有东区位于和平南路与汉王路交叉口）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省六安市金安区皋城西路134号",
+      "phone": "0564-3280120",
+      "coordinates": {
+        "lat": 31.7602,
+        "lng": 116.5128
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设常规ICU与儿科/新生儿救治，具备成人有创通气；尽管挂牌安医大二附院六安院区，但不等同于合肥经开区安医大二附院本部的ECMO与PICU能力。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "金安区常规24小时急诊、胸痛卒中初筛与成人ICU过渡",
+        "通过安医大二附院协作通道对接合肥本部专家转诊"
+      ],
+      "cannotDo": [
+        "无ECMO与独立高阶PICU，极危重勿因“安医大二附院”牌子误判为省级主院区"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "加挂“安徽医科大学第二附属医院六安院区”牌子，实际硬件为区级二甲医院，无独立ECMO及PICU。",
+      "sources": [
+        {
+          "label": "六安市人民政府医院名录",
+          "url": "https://www.luan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-mch",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "裕安区",
+      "name": "六安市妇幼保健院",
+      "aliases": [
+        "六安市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "六安市属公立妇幼保健机构（二级及以上专科妇幼保健院）。",
+      "commercialInsuranceNote": "符合商业医疗险公立专科条款，但成人非孕产急危重症不在接诊范围内。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省六安市裕安区将军路与齐云路交叉口北100米",
+      "phone": "0564-3273031",
+      "coordinates": {
+        "lat": 31.7165,
+        "lng": 116.4728
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供妇幼保健、产科及儿科/新生儿科病房与NICU支持，无成人ICU及ECMO。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "孕产妇保健、产科急救与新生儿科救治",
+        "普通儿科门急诊与儿科住院"
+      ],
+      "cannotDo": [
+        "不接诊成人心脑创伤急诊，无ECMO与综合PICU极危重生命支持"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露独立儿童PICU有创呼吸机及夜间极危重患儿插管抢救上限，极危重患儿建议直奔六安市人民医院院本部。",
+      "sources": [
+        {
+          "label": "六安市妇幼保健院官网",
+          "url": "https://www.lasfybj.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-huoqiu",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "霍邱县",
+      "name": "霍邱县第一人民医院（五岳路总院）",
+      "aliases": [
+        "霍邱县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "霍邱县属公立三级综合医院（另设城关镇南环东路南区）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省六安市霍邱县城关镇五岳东路",
+      "phone": "0564-6024714",
+      "coordinates": {
+        "lat": 32.3385,
+        "lng": 116.2862
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域百万人口大县核心三级医院，建有胸痛中心、卒中中心、创伤中心及危重孕产妇/新生儿救治中心，具备成人与新生儿呼吸支持；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "霍邱全县胸痛、卒中、创伤中心急救与成人ICU生命支持",
+        "危重孕产妇及新生儿救治中心常规抢救"
+      ],
+      "cannotDo": [
+        "无ECMO与独立高阶PICU；极危重患儿及体外生命支持需转往六安市区或经合霍高速直奔合肥"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "五岳路总院与南区双院区运行，部分旧资料仍标注为二甲，且未公开儿童专用有创呼吸机与抗蛇毒血清常备情况。",
+      "sources": [
+        {
+          "label": "霍邱县人民政府网",
+          "url": "https://www.huoqiu.gov.cn"
+        },
+        {
+          "label": "六安市人民政府网",
+          "url": "https://www.luan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-shucheng",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "舒城县",
+      "name": "舒城县人民医院",
+      "aliases": [
+        "舒城县医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "舒城县属公立三级综合医院（安徽省五星防治卒中中心、综合防治卒中中心）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省六安市舒城县城关镇桃溪路与鹿起路交叉口",
+      "phone": "0564-8621570",
+      "coordinates": {
+        "lat": 31.4618,
+        "lng": 116.9425
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县域三级综合医院卒中与胸痛急救突出，成人ICU有创机械通气完备；无ECMO与独立PICU。舒城紧邻合肥肥西，极危重儿童可沿合安/京台方向约45分钟直奔合肥省儿童医院深圳路总院。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "安徽省五星防治卒中中心与县域胸痛/创伤急救",
+        "成人ICU稳定通气及向合肥南部（省儿童医院深圳路总院/安医大二附院）极速转诊"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU，儿童专用呼吸机及抗蛇毒血清库存未公开公示"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "未公开披露儿童专用有创呼吸机驻守及抗蛇毒血清常备状况；距合肥深圳路儿童总院较近，需防止极危重患儿在县内滞留。",
+      "sources": [
+        {
+          "label": "舒城县人民政府/卒中中心报道",
+          "url": "https://www.shucheng.gov.cn"
+        },
+        {
+          "label": "舒城县人民医院官网",
+          "url": "https://www.ahscxyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-jinzhai",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "金寨县",
+      "name": "金寨县人民医院（新院区）",
+      "aliases": [
+        "金寨县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "金寨县属公立三级综合医院（安徽省省级区域专科医疗中心）。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省六安市金寨县现代产业园区天堂湖路与抱儿山路交叉口",
+      "phone": "0564-7062882",
+      "coordinates": {
+        "lat": 31.6825,
+        "lng": 115.9265
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "通过国家/省级五大中心验收，24小时总机0564-7062882，成人ICU与新生儿救治完备；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "大别山北麓县域五大中心急救与成人ICU稳定救治",
+        "向合肥或向西往武汉跨省高速/高铁转运前过渡处置"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；山区蛇伤可同步核实同城金寨县中医医院抗蛇毒血清库存"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "大别山深处县域三级医院，未公开儿童专用有创呼吸机驻守及抗蛇毒血清实时库存细节。",
+      "sources": [
+        {
+          "label": "金寨县人民医院官网",
+          "url": "https://www.ahjzyy.cn"
+        },
+        {
+          "label": "六安市人民政府通报",
+          "url": "https://www.luan.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-jinzhai-tcm",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "金寨县",
+      "name": "金寨县中医医院",
+      "aliases": [
+        "金寨县中医院"
+      ],
+      "category": "中医医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "金寨县属公立三级中医医院，纳入大别山区抗蛇毒血清采购保障网络。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省六安市金寨县梅山镇红军大道78号",
+      "phone": "0564-7199099",
+      "coordinates": {
+        "lat": 31.6752,
+        "lng": 115.8765
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "三级中医院设成人ICU常规呼吸支持，不设独立PICU/NICU或儿童专用有创呼吸机；以大别山蛇咬伤规范化救治及抗蛇毒血清储备见长。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "大别山区毒蛇咬伤规范化中西医结合救治与抗蛇毒血清储备（出发前务必电询0564-7199099确认当日品种现货）",
+        "梅山老城区24小时综合急诊与外伤处置"
+      ],
+      "cannotDo": [
+        "无ECMO、无PICU/NICU，蛇伤引发严重呼吸肌麻痹或休克需同步联系六安市人民医院或武汉/合肥三甲"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "医保采购目录显示其纳入抗蛇毒血清采购保障，但具体每种血清（抗蝮蛇/五步蛇/银环蛇）现货数量随季节动态波动。",
+      "sources": [
+        {
+          "label": "金寨县人民政府公开信息",
+          "url": "https://www.ahjinzhai.gov.cn"
+        },
+        {
+          "label": "国家医保局/相关医疗保障信息",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "la-huoshan",
+      "cityId": "luan",
+      "cityName": "六安市",
+      "district": "霍山县",
+      "name": "霍山县人民医院",
+      "aliases": [
+        "霍山县医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "霍山县属公立二级甲等综合医院。",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省六安市霍山县衡山镇迎驾大道西路206号",
+      "phone": "0564-5022927",
+      "coordinates": {
+        "lat": 31.3915,
+        "lng": 116.3285
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "建有二级医院卒中中心与胸痛急救体系，具备成人ICU常规有创呼吸机；无ECMO与独立PICU。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "霍山县域常规急诊、溶栓前卒中与胸痛急救处置",
+        "成人ICU稳定后沿济广高速约45分钟转入六安市人民医院"
+      ],
+      "cannotDo": [
+        "无ECMO与独立PICU；山区毒蛇咬伤需先行致电0564-5022927确认血清储备，无现货时直奔六安市人民医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露新生儿NICU及儿童有创呼吸机配置，大别山南坡蛇伤抗蛇毒血清常备状况亦需实时电话确认。",
+      "sources": [
+        {
+          "label": "国家人口健康科学数据中心/医院名录",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

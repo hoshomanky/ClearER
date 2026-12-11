@@ -1,0 +1,703 @@
+{
+  "generatedAt": "2026-12-11",
+  "province": "安徽省",
+  "citiesTotal": 16,
+  "litCitiesCount": 16,
+  "totalL1Hospitals": 198,
+  "totalPediatricVentilatorHospitals": 24,
+  "totalPicuHospitals": 25,
+  "totalEcmoAdultHospitals": 38,
+  "totalEcmoPediatricHospitals": 5,
+  "corridorsCount": 4,
+  "cities": [
+    {
+      "cityId": "hefei",
+      "cityName": "合肥市",
+      "region": "central",
+      "populationWan": 1000.2,
+      "coverageTier": "L3",
+      "l1HospitalsCount": 35,
+      "totalInstitutionsCount": 254,
+      "pediatricInvasiveVentilatorCount": 5,
+      "picuCount": 5,
+      "ecmoAdultCount": 20,
+      "ecmoPediatricCount": 4,
+      "snakebiteAntivenomCount": 9,
+      "opaqueRiskCount": 16,
+      "discrepancyWarningCount": 3,
+      "dataUrl": "data/anhui/cities/hefei.json",
+      "roleSummary": "安徽省医疗核心极核与唯一 L3 全量建档城市（全城 254 家机构）。拥有 5 家国家区域医疗中心、3 个儿童 ECMO 救治体系与 13 家成人 ECMO 核心院区，同时作为皖中及全省危重症终极转运枢纽。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁约 50 分钟",
+          "whenToUse": "需当日往返的高阶风湿免疫、肾脏病、复杂骨科及儿科协同会诊。",
+          "targetHospitals": [
+            "江苏省人民医院",
+            "南京鼓楼医院",
+            "东部战区总医院",
+            "南京市儿童医院"
+          ]
+        },
+        {
+          "targetCity": "上海",
+          "travelTime": "高铁约 1.5-2 小时",
+          "whenToUse": "极低龄儿童罕见危重病、复杂恶性肿瘤 MDT 及大型心肺脑疑难手术（且复旦儿科/上海六院/仁济已在肥共建安徽医院）。",
+          "targetHospitals": [
+            "复旦大学附属儿科医院",
+            "上海交通大学医学院附属瑞金医院",
+            "上海市第六人民医院",
+            "复旦大学附属肿瘤医院"
+          ]
+        },
+        {
+          "targetCity": "杭州",
+          "travelTime": "高铁约 1.5-2 小时",
+          "whenToUse": "终末期肝病器官移植、重症感染及复杂儿童微创外科救治。",
+          "targetHospitals": [
+            "浙江大学医学院附属第一医院",
+            "浙江大学医学院附属第二医院",
+            "浙江大学医学院附属儿童医院"
+          ]
+        },
+        {
+          "targetCity": "武汉",
+          "travelTime": "高铁约 1.5-2 小时",
+          "whenToUse": "疑难血液病、复杂心脏外科及大器官移植评估。",
+          "targetHospitals": [
+            "华中科技大学同济医学院附属同济医院",
+            "华中科技大学同济医学院附属协和医院"
+          ]
+        }
+      ],
+      "claimStatus": "completed_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "bengbu",
+      "cityName": "蚌埠市",
+      "region": "anhui-north",
+      "populationWan": 326.2,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 12,
+      "totalInstitutionsCount": 12,
+      "pediatricInvasiveVentilatorCount": 2,
+      "picuCount": 2,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 1,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 6,
+      "discrepancyWarningCount": 5,
+      "dataUrl": "data/anhui/cities/bengbu.json",
+      "roleSummary": "皖北医疗核心枢纽与大学附属医院集聚地。蚌埠医科大学第一附属医院（长淮路总院）为皖北唯一公开可查明确开展青少年/成人ECMO与独立PICU（儿科五病区）的龙头三甲；但需严防将高铁院区（国家肿瘤区域医疗中心）误当作儿科PICU中心，且蚌埠市第三人民医院与蚌埠市中心医院实为同一家医院。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约37分钟（多数车次40至60分钟）",
+          "whenToUse": "低龄婴幼儿/新生儿需ECMO支持、复杂先天性心脏病急症或罕见儿科危重症超出皖北本地救治边界时，经京沪/合蚌高铁快速上转省会枢纽。",
+          "targetHospitals": [
+            "安徽省儿童医院（安徽省妇幼保健院/复旦儿科安徽医院）",
+            "中国科学技术大学附属第一医院（安徽省立医院庐江路总院）",
+            "安徽医科大学第一附属医院（绩溪路本部）"
+          ]
+        },
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁最快约39分钟（常规40至75分钟）",
+          "whenToUse": "极端心肺衰竭、极危重婴幼儿外科急症、疑难中毒或合肥床位紧张时，沿京沪高铁南下接入长三角顶级跨省急救中心。",
+          "targetHospitals": [
+            "江苏省人民医院（南京医科大学第一附属医院）",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "fuyang",
+      "cityName": "阜阳市",
+      "region": "anhui-north",
+      "populationWan": 804.1,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 13,
+      "totalInstitutionsCount": 13,
+      "pediatricInvasiveVentilatorCount": 2,
+      "picuCount": 2,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 10,
+      "discrepancyWarningCount": 3,
+      "dataUrl": "data/anhui/cities/fuyang.json",
+      "roleSummary": "安徽省常住人口第一大市（804.1万），辖区县域人口体量极大（临泉、太和、阜南、颍上、界首）。急救核心呈双极支撑：成人极危重与ECMO聚焦阜阳市人民医院（南区三清路总院），儿童与新生儿危重症及PICU/NICU高度集聚于阜阳市妇女儿童医院（阜阳儿童医院）与市人民医院南区，太和县（三甲县医院及全国县级首家三甲中医院）为皖西北极强县域支柱。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约54分钟（多数车次60至80分钟）",
+          "whenToUse": "婴儿/低龄儿童需明确ECMO上机、复杂先天性心脏病急症或跨专科疑难极危重症时，沿商合杭高铁直抵合肥省级中心。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院"
+          ]
+        },
+        {
+          "targetCity": "郑州",
+          "travelTime": "高铁最快约1小时15分钟（常规75至90分钟）",
+          "whenToUse": "临泉、界首、太和等阜阳西北片区极危重症患儿或成人多器官衰竭患者，也可经郑阜高铁快速接入郑州顶级国家级区域医疗中心。",
+          "targetHospitals": [
+            "郑州大学第一附属医院",
+            "河南省人民医院",
+            "河南省儿童医院（郑州儿童医院）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "region": "anhui-north",
+      "populationWan": 522.5,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 10,
+      "totalInstitutionsCount": 10,
+      "pediatricInvasiveVentilatorCount": 2,
+      "picuCount": 2,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 6,
+      "discrepancyWarningCount": 4,
+      "dataUrl": "data/anhui/cities/suzhou_ah.json",
+      "roleSummary": "皖北北翼门户与京沪高铁要冲，依托仅约18分钟的高铁直连优势构成“宿州至徐州极速跨省救命走廊”。市内形成双核：宿州市立医院（重点区分汴河中路南区与汴阳三路汴北儿童/妇幼院区）承担市级儿童PICU与NICU救治；皖北煤电集团总医院（国有企业办医三甲，非华润改制）公开确认常规开展成人ECMO，但在儿童ECMO与极危重儿科方面可优先直奔徐州或合肥。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "徐州",
+          "travelTime": "高铁最快约18分钟（宿州东站至徐州东站，每日数十班高密度开行）；萧县距徐州主城车程约30至45分钟",
+          "whenToUse": "儿童极危重需明确儿童ECMO或高阶PICU、严重复合创伤、疑难神经/心胸外科急症时，经“宿州至徐州18分钟走廊”跨省直达淮海经济区顶级医疗中心（尤其萧县、砀山患者直奔徐州远快于折返宿州或南下合肥）。",
+          "targetHospitals": [
+            "徐州医科大学附属医院（淮海西路99号）",
+            "徐州市中心医院",
+            "徐州市儿童医院（三甲儿童专科医院，云龙区和平路18号）"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约55至80分钟",
+          "whenToUse": "省内医保异地备案便利或需安徽省内省级定点专科协同救治时，沿京沪/合蚌高铁南下合肥。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "huaibei",
+      "cityName": "淮北市",
+      "region": "anhui-north",
+      "populationWan": 193.2,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 9,
+      "totalInstitutionsCount": 9,
+      "pediatricInvasiveVentilatorCount": 3,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 8,
+      "discrepancyWarningCount": 1,
+      "dataUrl": "data/anhui/cities/huaibei.json",
+      "roleSummary": "常住人口193.2万的皖北能源与工业城市，核心急救呈“公立三甲+央企控股改制三甲”双柱格局：淮北市人民医院（相山主院区）与淮北矿工总医院（华润医疗收购改制的非营利性国企背景三甲，已公开实现ECMO救治突破），下辖濉溪县医院为核心县域三级医院，并依托约27分钟高铁直连徐州形成跨省极速走廊。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "徐州",
+          "travelTime": "高铁最快约27分钟（淮北站/淮北北站至徐州东/徐州站）",
+          "whenToUse": "极端心肺衰竭需大队列儿童ECMO、新生儿极危重外科急症或复杂多学科创伤时，经高铁约半小时快速进入徐州淮海经济区医疗中心。",
+          "targetHospitals": [
+            "徐州医科大学附属医院",
+            "徐州市儿童医院",
+            "徐州市中心医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约1小时15至40分钟",
+          "whenToUse": "需安徽省内医保联动及省立/安医/省儿童医院省级专科会诊时南下转诊。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "region": "anhui-north",
+      "populationWan": 490.1,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 10,
+      "totalInstitutionsCount": 10,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 8,
+      "discrepancyWarningCount": 2,
+      "dataUrl": "data/anhui/cities/bozhou.json",
+      "roleSummary": "常住人口490.1万的皖西北医药重镇。全市危急重症高度集中于亳州市人民医院（经开区杜仲路616号新院区），该院已公开实现暴发性心肌炎9天ECMO成功复苏并建有独立PICU/NICU；务必严防误走已转型康复养老的薛家巷3号老院区！下辖蒙城、涡阳、利辛三县县医院人口负荷大，蒙城县中医院为少见的县级三甲中医院，跨省可沿商合杭/京港高铁向郑州或合肥分流。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "郑州",
+          "travelTime": "高铁最快约1小时17分钟（常规80至100分钟）",
+          "whenToUse": "极端低龄儿童ECMO、罕见儿科危重症、复杂心脑大血管急症，经高铁向西北直抵郑州顶级国家区域医疗中心。",
+          "targetHospitals": [
+            "郑州大学第一附属医院",
+            "河南省人民医院",
+            "河南省儿童医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁最快约1小时26分钟（常规90至120分钟）",
+          "whenToUse": "安徽省内医保统筹转诊、省儿童医院PICU/ECMO收治或省级专家会诊时沿商合杭高铁直抵合肥。",
+          "targetHospitals": [
+            "安徽省儿童医院",
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "wuhu",
+      "cityName": "芜湖市",
+      "region": "anhui-south",
+      "populationWan": 379.7,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 13,
+      "totalInstitutionsCount": 13,
+      "pediatricInvasiveVentilatorCount": 2,
+      "picuCount": 2,
+      "ecmoAdultCount": 2,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 9,
+      "discrepancyWarningCount": 4,
+      "dataUrl": "data/anhui/cities/wuhu.json",
+      "roleSummary": "皖南医疗龙头与省域副中心。弋矶山医院承担皖江及皖南成人ECMO、PICU与疑难重症托底，2025年7月江北院区开诊并与北京天坛医院安徽医院协同建设国家神经系统区域医疗中心；芜湖市一院（挂牌市儿童医学中心）与皖医二附院等补齐市区及经开区危重分流，跨省30至45分钟高铁直达南京医疗高地。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁约30-45分钟（芜湖站/芜湖南站至南京南站）",
+          "whenToUse": "儿童ECMO、罕见儿科心脏/肿瘤手术、复杂移植及需国家级顶尖专科手术且生命体征允许高铁转运时",
+          "targetHospitals": [
+            "江苏省人民医院",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约40-50分钟（芜湖站至合肥南站）",
+          "whenToUse": "省内医保直结转诊、疑难儿科重症及血液/肿瘤协同救治",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院",
+            "安徽省儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "maanshan",
+      "cityName": "马鞍山市",
+      "region": "anhui-south",
+      "populationWan": 218.3,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 11,
+      "totalInstitutionsCount": 11,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 7,
+      "discrepancyWarningCount": 4,
+      "dataUrl": "data/anhui/cities/maanshan.json",
+      "roleSummary": "紧邻南京的皖东工业强市，依托马鞍山东站高铁17至35分钟（或驾车30至50分钟）即可接入南京顶级医疗资源。市内形成“马鞍山市人民医院（含秀山院区，成人ECMO核心）+ 市妇幼保健院（三甲PICU/NICU儿科重心）+ 十七冶医院（通用环球央企办医）+ 德驭医疗马鞍山总医院（原马钢医院/曾用市中心医院名，社会办非营利三甲）”的特殊多元产权格局，就医及商保理赔须高度注意产权辨识。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁约17-35分钟（马鞍山东站至南京南站），跨省救护车/驾车约30-50分钟",
+          "whenToUse": "儿童ECMO、复杂先天性心脏病、重型颅脑/多器官移植或市内未明确保障的高难度专科急症，可依托极速跨省通道直奔南京",
+          "targetHospitals": [
+            "江苏省人民医院",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约50-70分钟",
+          "whenToUse": "安徽省内医保免异地备案或需要省立医院/安医大一附院省内转诊时",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽省儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "region": "anhui-south",
+      "populationWan": 130.2,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 9,
+      "totalInstitutionsCount": 9,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 2,
+      "opaqueRiskCount": 6,
+      "discrepancyWarningCount": 2,
+      "dataUrl": "data/anhui/cities/tongling.json",
+      "roleSummary": "皖中南沿江工业重镇，2016年行政区划调整后辖3区1县（含原属安庆的枞阳县）。市区危重症以铜陵市人民医院（含西湖院区，具备成人ECMO、PICU、NICU全链条）与铜陵市立医院（原铜陵有色职工总医院，纳入省抗蛇毒血清定点）为双核，铜陵市妇幼保健院补充NICU；枞阳县距铜陵市区跨江较远，危重需依托枞阳县人民医院初稳并评估就近转安庆或合肥。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约39-50分钟（铜陵站/铜陵北站至合肥南站）",
+          "whenToUse": "儿童ECMO、罕见儿科心脏/神经重症手术及省内医保直结疑难转诊首选",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院",
+            "安徽省儿童医院"
+          ]
+        },
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁约56-80分钟（铜陵站至南京南站）",
+          "whenToUse": "跨省疑难成人心肺重症或需南京顶级专科中心协同手术时",
+          "targetHospitals": [
+            "江苏省人民医院",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "chizhou",
+      "cityName": "池州市",
+      "region": "anhui-south",
+      "populationWan": 132.4,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 10,
+      "totalInstitutionsCount": 10,
+      "pediatricInvasiveVentilatorCount": 0,
+      "picuCount": 0,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 1,
+      "opaqueRiskCount": 9,
+      "discrepancyWarningCount": 1,
+      "dataUrl": "data/anhui/cities/chizhou.json",
+      "roleSummary": "皖南沿江与山区交汇地带，辖贵池区及东至、青阳、石台3县及九华山风景区。池州市人民医院已于2024年11月成功独立开展全市首例成人ECMO并设有高水平NICU（含高频呼吸机），但独立大龄儿童PICU仍属薄弱环节；池州市中医医院纳入省抗蛇毒血清定点网络，与东至、青阳、石台县级医院共同守住九华山及皖南山区蛇伤防线。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约1小时20分-1小时50分（池州站至合肥南站）",
+          "whenToUse": "省内医保直结转诊、儿童PICU/儿童ECMO及高难儿科危重症上转",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院",
+            "安徽省儿童医院"
+          ]
+        },
+        {
+          "targetCity": "南京",
+          "travelTime": "高铁约1小时15分-1小时35分（池州站至南京南站）",
+          "whenToUse": "跨省疑难成人及儿童重症专科救治",
+          "targetHospitals": [
+            "江苏省人民医院",
+            "南京鼓楼医院",
+            "南京市儿童医院"
+          ]
+        },
+        {
+          "targetCity": "芜湖",
+          "travelTime": "高铁约40-50分钟（宁安高铁直达芜湖站）",
+          "whenToUse": "皖南区域内就近快速增援儿童PICU或复杂神外/创伤重症",
+          "targetHospitals": [
+            "皖南医学院第一附属医院（弋矶山医院）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "huangshan",
+      "cityName": "黄山市",
+      "region": "anhui-south",
+      "populationWan": 131.7,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 11,
+      "totalInstitutionsCount": 11,
+      "pediatricInvasiveVentilatorCount": 0,
+      "picuCount": 0,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 2,
+      "opaqueRiskCount": 8,
+      "discrepancyWarningCount": 3,
+      "dataUrl": "data/anhui/cities/huangshan.json",
+      "roleSummary": "皖南山地旅游大市与华东毒蛇咬伤救治重镇。黄山市人民医院是全市唯一明确备案并加入省联盟的公立三甲成人ECMO中心，且常规储备抗蛇毒血清；祁门县蛇伤研究所附属蛇伤医院拥有国家级非遗“祁门蛇伤疗法”与最全血清谱，构筑皖南蛇伤防线。黄山首康医院属佰泽医疗旗下民营三级医院，需明确商保及PICU核验边界；经黄山北站高铁73至100分钟直达杭州，是极危重儿童与顶尖专科跨省黄金救命通道。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "杭州",
+          "travelTime": "高铁约1小时13分-1小时40分（黄山北站至杭州东站/杭州西站）",
+          "whenToUse": "儿童ECMO、独立PICU重症、复杂先天性心脏病、大面积烧伤或需要浙大一院/二院/浙大儿院极高阶生命支持时",
+          "targetHospitals": [
+            "浙江大学医学院附属第一医院",
+            "浙江大学医学院附属第二医院",
+            "浙江大学医学院附属儿童医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "高铁约1小时20分-1小时50分（黄山北站至合肥南站）",
+          "whenToUse": "安徽省内医保直结转诊或安医大一附院/中科大附一院/省儿童医院协同救治时",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（安徽省立医院）",
+            "安徽医科大学第一附属医院",
+            "安徽省儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "anqing",
+      "cityName": "安庆市",
+      "region": "anhui-central",
+      "populationWan": 409.8,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 14,
+      "totalInstitutionsCount": 14,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 3,
+      "ecmoAdultCount": 2,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 5,
+      "discrepancyWarningCount": 9,
+      "dataUrl": "data/anhui/cities/anqing.json",
+      "roleSummary": "皖西南区域医疗中心，市立医院东院区与南院区、市一院孝肃路与龙山院区构成城区双三甲急救内核，配合海军安庆医院与7县市公立医院覆盖长江北岸及大别山南麓（岳西、潜山、太湖、宿松），极危重跨区可经合安高铁57分钟直抵合肥或约1小时44分钟转往武汉。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "合安高铁安庆西站至合肥南站最快约57分钟，高速约2至2.5小时",
+          "whenToUse": "低龄儿童PICU/儿童ECMO终极生命支持、复杂心脑血管外科及省儿童医院/中科大附一院/安医大一附院高级会诊转运",
+          "targetHospitals": [
+            "安徽省儿童医院（深圳路总院/望江路本院）",
+            "中国科学技术大学附属第一医院（总院/南区）",
+            "安徽医科大学第一附属医院（绩溪路本部）"
+          ]
+        },
+        {
+          "targetCity": "武汉",
+          "travelTime": "安庆及安庆西站高铁至武汉最快约1小时44分钟；宿松/太湖/岳西走沪渝/武英高速约2至2.5小时",
+          "whenToUse": "宿松、太湖、岳西等安庆西部县域发生复杂多发伤、罕见重症儿童或心肺极危重症需就近出省直达华中顶级三甲时",
+          "targetHospitals": [
+            "华中科技大学同济医学院附属同济医院",
+            "华中科技大学同济医学院附属协和医院",
+            "武汉大学人民医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "luan",
+      "cityName": "六安市",
+      "region": "anhui-central",
+      "populationWan": 430.4,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 11,
+      "totalInstitutionsCount": 11,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 3,
+      "opaqueRiskCount": 3,
+      "discrepancyWarningCount": 7,
+      "dataUrl": "data/anhui/cities/luan.json",
+      "roleSummary": "皖西人口大市及大别山北麓核心急救枢纽，六安市人民医院（院本部与西院区）兼具成人ECMO、PICU、NICU与蛇伤抗蛇毒血清定点储备，六安市中医院具备国家级标准版胸痛与高级卒中中心；金寨/霍山大别山西部极危重可向东约40分钟高铁直达合肥，或向西走沪蓉高速约2至2.5小时转往武汉。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "六安站至合肥南站高铁最快约24至30分钟；金寨站至合肥南站最快约45分钟；叶集/霍山走高速约1.5小时",
+          "whenToUse": "婴儿及低龄儿童ECMO、极复杂先心/神经外科手术或六安市区无床位时的省级首选通道",
+          "targetHospitals": [
+            "安徽医科大学第一附属医院（绩溪路本部/高新院区）",
+            "安徽省儿童医院（深圳路总院/望江路本院）",
+            "中国科学技术大学附属第一医院（总院/南区）"
+          ]
+        },
+        {
+          "targetCity": "武汉",
+          "travelTime": "金寨站至武汉站/汉口站高铁最快约1小时15分钟；金寨/叶集/霍山西部走沪蓉高速至武汉约2至2.5小时",
+          "whenToUse": "金寨西北部、叶集区及皖鄂边界发生急危重症且向东去合肥或向东进六安市区不便时，向西出省直奔武汉三甲",
+          "targetHospitals": [
+            "华中科技大学同济医学院附属协和医院",
+            "华中科技大学同济医学院附属同济医院",
+            "武汉大学中南医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "region": "anhui-central",
+      "populationWan": 405.6,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 11,
+      "totalInstitutionsCount": 11,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 5,
+      "discrepancyWarningCount": 4,
+      "dataUrl": "data/anhui/cities/chuzhou.json",
+      "roleSummary": "皖东门户及宁滁同城化桥头堡，滁州市第一人民医院（加入南京鼓楼医院集团）已清晰分设南区、北区与独立儿童院区（与南京市儿童医院共建PICU/NICU）；最大就医优势为“滁州至南京18分钟极速高铁跨省走廊”，天长/来安/全椒等东部县市可最快30至50分钟直抵南京顶尖三甲或仪征/江北分院。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "京沪高铁滁州站至南京南站最快仅18分钟；全椒/来安/天长自驾走宁洛/宁连/沪陕高速约35至60分钟直达南京主城或江北新区",
+          "whenToUse": "极端心肺衰竭需多学科ECMO、低龄儿童极危重症（儿童ECMO）、复杂主动脉夹层/神经外科手术，以及全椒/来安/天长东部的急症就近出省直奔南京",
+          "targetHospitals": [
+            "南京鼓楼医院（本部/江北国际医院）",
+            "南京市儿童医院（河西院区/广州路院区）",
+            "江苏省人民医院（南京医科大学第一附属医院）",
+            "东部战区总医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "定远/凤阳/明光走高速或合蚌/京沪高铁至合肥约1至1.5小时",
+          "whenToUse": "定远县及滁州西部在安徽省内医保跨市免转诊需求或需对接省立/安医大系时向西转入合肥",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（总院）",
+            "安徽医科大学第一附属医院（绩溪路本部）",
+            "安徽省儿童医院"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "region": "anhui-central",
+      "populationWan": 301.9,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 9,
+      "totalInstitutionsCount": 9,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 2,
+      "ecmoAdultCount": 2,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 0,
+      "opaqueRiskCount": 3,
+      "discrepancyWarningCount": 5,
+      "dataUrl": "data/anhui/cities/huainan.json",
+      "roleSummary": "皖中北煤电工业重镇，公立、国企改制非营利与纯营利性民营三类三级医院并存，商保核赔与身份辨识风险在皖中五市中最高。淮南市第一人民医院南区（山南院区）为全市公立三甲旗舰与成人ECMO主力；东方医院集团（民办非企业改制三甲）与朝阳医院（工商公司制营利性三乙）均属医保定点，但商业医疗险极易设限。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "商合杭高铁淮南南站/寿县站至合肥站/合肥南站最快约30至40分钟；高速约1小时15分钟",
+          "whenToUse": "低龄儿童ECMO、复杂罕见危重患儿、极端主动脉夹层及需纯公立省级三甲规避商保限制时",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（总院/南区）",
+            "安徽医科大学第一附属医院（绩溪路本部/北区）",
+            "安徽省儿童医院（深圳路总院/望江路本院）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    },
+    {
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "region": "anhui-central",
+      "populationWan": 246.3,
+      "coverageTier": "L1",
+      "l1HospitalsCount": 10,
+      "totalInstitutionsCount": 10,
+      "pediatricInvasiveVentilatorCount": 1,
+      "picuCount": 1,
+      "ecmoAdultCount": 1,
+      "ecmoPediatricCount": 0,
+      "snakebiteAntivenomCount": 4,
+      "opaqueRiskCount": 2,
+      "discrepancyWarningCount": 4,
+      "dataUrl": "data/anhui/cities/xuancheng.json",
+      "roleSummary": "皖东南门户及皖南山区东翼，宣城市人民医院为全市唯一三甲综合核心（需明确区别于公立三级宣城市中心医院），且具备向北直通南京（约1小时）与向东南直通杭州（约1.5小时）的双跨省救命通道；广德/郎溪近苏浙，绩溪/泾县/旌德山区高发毒蛇咬伤且官方公布了抗蝮蛇与抗五步蛇毒血清定点储备点。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "合杭/宁安及商合杭等高铁至南京南站约50至70分钟；郎溪/宣州走高速约1.5小时",
+          "whenToUse": "低龄儿童ECMO、复杂先心及高难度神经/大血管外科，或郎溪、宣州向北就近出省转诊",
+          "targetHospitals": [
+            "南京鼓楼医院",
+            "南京市儿童医院",
+            "江苏省人民医院"
+          ]
+        },
+        {
+          "targetCity": "杭州",
+          "travelTime": "商合杭高铁宣城/广德/绩溪北至杭州东/杭州西最快约1至1.5小时；广德走杭长高速约1.5小时",
+          "whenToUse": "广德、宁国、绩溪等皖南东南部极危重患者（尤其浙大一院绩溪分院联动病例或极危重儿童），向东南直达杭州省级三甲",
+          "targetHospitals": [
+            "浙江大学医学院附属第一医院（庆春/总部余杭）",
+            "浙江大学医学院附属第二医院（解放路/滨江）",
+            "浙江大学医学院附属儿童医院（滨江/湖滨）"
+          ]
+        }
+      ],
+      "claimStatus": "open_for_l2_l3",
+      "claimUrl": "https://github.com/hoshomanky/ClearER/issues/new?template=01-claim-city.yml"
+    }
+  ]
+}

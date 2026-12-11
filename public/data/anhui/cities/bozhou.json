@@ -1,0 +1,604 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "bozhou",
+  "cityName": "亳州市",
+  "region": "anhui-north",
+  "populationWan": 490.1,
+  "coverageTier": "L1",
+  "roleSummary": "常住人口490.1万的皖西北医药重镇。全市危急重症高度集中于亳州市人民医院（经开区杜仲路616号新院区），该院已公开实现暴发性心肌炎9天ECMO成功复苏并建有独立PICU/NICU；务必严防误走已转型康复养老的薛家巷3号老院区！下辖蒙城、涡阳、利辛三县县医院人口负荷大，蒙城县中医院为少见的县级三甲中医院，跨省可沿商合杭/京港高铁向郑州或合肥分流。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "郑州",
+      "travelTime": "高铁最快约1小时17分钟（常规80至100分钟）",
+      "whenToUse": "极端低龄儿童ECMO、罕见儿科危重症、复杂心脑大血管急症，经高铁向西北直抵郑州顶级国家区域医疗中心。",
+      "targetHospitals": [
+        "郑州大学第一附属医院",
+        "河南省人民医院",
+        "河南省儿童医院"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁最快约1小时26分钟（常规90至120分钟）",
+      "whenToUse": "安徽省内医保统筹转诊、省儿童医院PICU/ECMO收治或省级专家会诊时沿商合杭高铁直抵合肥。",
+      "targetHospitals": [
+        "安徽省儿童医院",
+        "中国科学技术大学附属第一医院（安徽省立医院）",
+        "安徽医科大学第一附属医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "bz-peoples-new",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "谯城区",
+      "name": "亳州市人民医院（杜仲路新院区/主院区）",
+      "aliases": [
+        "亳州市人民医院南院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "亳州市卫健委直属公立三级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省亳州市谯城区经济开发区杜仲路616号（市政府南侧）",
+      "phone": "120 / 0558-5078822（老院区总机联动）",
+      "coordinates": {
+        "lat": 33.845,
+        "lng": 115.786
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "亳州绝对龙头三甲，儿科与呼吸内科为省级临床重点专科，设有高标准PICU、NICU及综合ICU，配备高端有创呼吸机；公开证实成人暴发性心肌炎心跳骤停成功实施9天ECMO苏醒救治病例，低龄儿童独立ECMO尚无公开病例。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "亳州全市唯一明确公开成功实施成人ECMO体外生命支持的三甲医院",
+        "24小时成人与儿童急诊、高标准PICU/NICU监护、胸痛/卒中及创伤救治"
+      ],
+      "cannotDo": [
+        "急性急救务必直奔经开区杜仲路616号新院区，切勿误去薛家巷3号老院区",
+        "低龄婴幼儿如需ECMO上机，需经120联动并同步评估转往合肥省儿童医院或郑州"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "新老院区功能已彻底分化，薛家巷老院区仅剩康复养老为主；此外低龄儿童ECMO能力未见公开病例证实，新院区独立24小时急诊专线亦需通过120衔接。",
+      "sources": [
+        {
+          "label": "国家临床医学中心（亳州市人民医院）",
+          "url": "https://www.ncmi.cn"
+        },
+        {
+          "label": "中华网（亳州市人民医院ECMO救治报道）",
+          "url": "https://www.china.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bz-peoples-old",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "谯城区",
+      "name": "亳州市人民医院（薛家巷老院区）",
+      "aliases": [
+        "亳州市人民医院康复养老院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "亳州市属公立三甲医院老院区（康复及养老功能转型区）",
+      "commercialInsuranceNote": "属公立三甲体系，但康复/医养结合项目非急性住院医疗部分不属常规百万医疗险理赔范围。",
+      "emergencyTier": "basic_clinic_only",
+      "address": "安徽省亳州市谯城区薛家巷3号（人民路与薛家巷交叉处）",
+      "phone": "0558-5078822",
+      "coordinates": {
+        "lat": 33.878,
+        "lng": 115.774
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": false,
+        "pediatricEr24h": false,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "老院区主要转型开展康复及养老等服务，急性危重症抢救、ECMO、PICU及NICU已全部转移至经开区杜仲路616号新院区。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "慢性病康复治疗、医养结合养老与基础门诊咨询"
+      ],
+      "cannotDo": [
+        "高危避坑：一切急性心肺衰竭、儿童急危重症、创伤及胸痛卒中切勿送往薛家巷老院区，请直奔杜仲路616号新院区"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "老地图导航仍常将“亳州市人民医院”默认指引至薛家巷3号，极易在黄金急救窗口期耽误抢救。",
+      "sources": [
+        {
+          "label": "丁香园（亳州市人民医院新老院区说明）",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bz-tcm-wobei",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "谯城区",
+      "name": "亳州市中医院（涡北总院区/华佗中医院）",
+      "aliases": [
+        "亳州市华佗中医院",
+        "安徽中医药大学附属亳州中医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "亳州市属公立三级甲等中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市谯城区魏武大道与北一环路交叉口西北角",
+      "phone": "0558-5522120（急救） / 0558-5515120 / 0558-5522161",
+      "coordinates": {
+        "lat": 33.893,
+        "lng": 115.779
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设急诊科（含ICU重症监护病房）、肺病科与儿科，配备多功能呼吸机；不开展ECMO，儿童PICU及新生儿NICU高阶机械通气未获公开实证。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "24小时中西医结合急诊及成人ICU常规机械通气救治"
+      ],
+      "cannotDo": [
+        "需区分涡北总院区与州后街19号院区；极危重ECMO与儿童PICU请直奔杜仲路616号亳州市人民医院新院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "早期公开信息存在“二甲”与新近“三甲”并存的记录，且儿童重症呼吸机独立配备能力不透明。",
+      "sources": [
+        {
+          "label": "亳州新闻网及丁香园",
+          "url": "https://www.zgbzxxw.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bz-fifth-peoples",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "谯城区",
+      "name": "亳州市第五人民医院",
+      "aliases": [
+        "亳州五院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "亳州市属公立二级综合/专科医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”基础条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市谯城区魏武大道与北一环交叉口向北200米路西",
+      "phone": "0558-5551191 / 0558-5993317",
+      "coordinates": {
+        "lat": 33.896,
+        "lng": 115.778
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "位于魏武大道北段（邻近市中医院涡北院区），提供常规门急诊及基础住院病区；不设儿童PICU、NICU及ECMO。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "亳州城区北部常规门诊与内科基础住院诊疗"
+      ],
+      "cannotDo": [
+        "急危重症成人与儿童抢救切勿停留，应直接前往亳州市人民医院杜仲路新院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官网公开科室设置中未见成人有创呼吸机及24小时综合急诊抢救大厅详细配置。",
+      "sources": [
+        {
+          "label": "亳州市第五人民医院官网",
+          "url": "https://www.ahbzswy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bz-mch",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "谯城区",
+      "name": "亳州市妇幼保健院",
+      "aliases": [
+        "亳州市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "亳州市属公立二级妇幼保健机构",
+      "commercialInsuranceNote": "符合二级公立专科普通部条款，常规孕产保健及正常分娩除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省亳州市谯城区香蒲路与老君大道交叉口东侧（亳州高新区）",
+      "phone": "0558-5335358 / 0558-5625360",
+      "coordinates": {
+        "lat": 33.838,
+        "lng": 115.792
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": "unknown",
+        "adultIcu": false,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "高新区香蒲路（非魏武大道、非希夷大道），以妇幼保健与常规产儿专科服务为主；公开信息缺乏独立高阶NICU有创呼吸机及24小时急诊专线明细。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "高新区妇幼保健、孕产期常规诊疗及基础儿科门诊"
+      ],
+      "cannotDo": [
+        "危重早产儿及危重儿童呼吸衰竭应直接送往紧邻高新区的杜仲路616号亳州市人民医院新院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "独立NICU有创呼吸机配置及夜间急救通道透明度低，且地址常与希夷大道（市人民医院相关旧路名）/魏武大道混误。",
+      "sources": [
+        {
+          "label": "亳州市人民政府公开采购及联系方式",
+          "url": "https://www.bozhou.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bz-guoyang-peoples",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "涡阳县",
+      "name": "涡阳县人民医院（新院区/向阳南路）",
+      "aliases": [
+        "涡阳县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "涡阳县属公立二级甲等综合医院（正按三级标准创建）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市涡阳县城关镇向阳南路（新院区急救中心）",
+      "phone": "0558-7210196",
+      "coordinates": {
+        "lat": 33.862,
+        "lng": 116.365
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设胸痛中心、卒中中心、ICU及独立新生儿科（NICU），具备成人与新生儿呼吸机；需区分胜利路112号老院区，独立儿童PICU有创呼吸机未公开明示。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "涡阳县域24小时综合急诊、胸痛、卒中及新生儿NICU救治"
+      ],
+      "cannotDo": [
+        "不具备ECMO能力，极危重需上转亳州市人民医院新院区或临近淮北/宿州三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新老院区并存（向阳南路新院区与胜利路112号老院区），儿童专用有创呼吸机独立PICU配置未见公开明确说明。",
+      "sources": [
+        {
+          "label": "丁香园（涡阳县人民医院）",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bz-guoyang-tcm",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "涡阳县",
+      "name": "涡阳县中医院（安中医一附院涡阳分院）",
+      "aliases": [
+        "涡阳县中医医院"
+      ],
+      "category": "中医医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "涡阳县属公立三级中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市涡阳县涡北街道闸北路500号",
+      "phone": "0558-2860992",
+      "coordinates": {
+        "lat": 33.875,
+        "lng": 116.369
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "以中医药诊疗及常见病急诊为主，未公开披露独立儿童PICU、NICU及有创呼吸机配置。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "涡北片区常规中西医结合门急诊及中医康复住院"
+      ],
+      "cannotDo": [
+        "胸痛、脑卒中及新生儿/儿童危重症请直奔涡阳县人民医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开信息缺少成人ICU机械通气及夜间危重症抢救边界说明。",
+      "sources": [
+        {
+          "label": "公开医院指南",
+          "url": "https://www.mfk.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "bz-mengcheng-first",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "蒙城县",
+      "name": "蒙城县第一人民医院",
+      "aliases": [
+        "蒙城县一院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蒙城县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市蒙城县商城路",
+      "phone": "0558-7622134 / 0558-7623591",
+      "coordinates": {
+        "lat": 33.258,
+        "lng": 116.566
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设胸痛中心、卒中中心、创伤中心及新生儿科（NICU），具备成人与新生儿呼吸机；独立儿童PICU有创呼吸机及ECMO能力未公开证实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "蒙城县域24小时综合急诊、三大急救中心（胸痛/卒中/创伤）及新生儿NICU抢救"
+      ],
+      "cannotDo": [
+        "蒙城县位于亳州东南侧（邻近蚌埠与淮南），需要ECMO或极危重儿童PICU时可同步评估就近向蚌埠（蚌医一附院总院）转运"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "大龄儿童PICU独立有创呼吸机配置未在公开渠道详细列明。",
+      "sources": [
+        {
+          "label": "蒙城县第一人民医院官网",
+          "url": "https://www.ahmc1y.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bz-mengcheng-tcm",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "蒙城县",
+      "name": "蒙城县中医院（新院区）",
+      "aliases": [
+        "蒙城县中医医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "蒙城县属公立三级甲等中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市蒙城县城区新院区",
+      "phone": "120 / 医院官方导诊台核实",
+      "coordinates": {
+        "lat": 33.265,
+        "lng": 116.558
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "少见的县级三甲中医院，设有成人ICU及呼吸支持设备；老院区现多转型医养结合康疗中心，儿童PICU及ECMO边界未公开披露。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "县域24小时中西医结合急诊及成人重症基础监护"
+      ],
+      "cannotDo": [
+        "严重创伤、新生儿NICU急症及ECMO需求仍应以综合医院或跨市转诊为主"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新老院区转型切换及三甲中医院在儿科危重症机械通气方面的实操边界公开度较低。",
+      "sources": [
+        {
+          "label": "蒙城县中医院官网",
+          "url": "https://www.mcxzyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "bz-lixin-peoples",
+      "cityId": "bozhou",
+      "cityName": "亳州市",
+      "district": "利辛县",
+      "name": "利辛县人民医院",
+      "aliases": [
+        "利辛县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "利辛县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省亳州市利辛县淝河路与文州路交叉口",
+      "phone": "0558-8817350",
+      "coordinates": {
+        "lat": 33.148,
+        "lng": 116.204
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设胸痛中心、卒中中心及新生儿NICU，具备成人与新生儿呼吸机；独立儿童PICU有创呼吸机及ECMO条件不具备或未证实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "利辛县域24小时综合急诊、胸痛、卒中及新生儿NICU救治"
+      ],
+      "cannotDo": [
+        "利辛县位于亳州南端（距阜阳甚至近于亳州市区），极危重成人ECMO或儿童PICU建议就近评估上转阜阳市人民医院/市妇女儿童医院或亳州市人民医院新院区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "儿科非新生儿区是否具备独立儿童有创呼吸机配置未在公开平台披露。",
+      "sources": [
+        {
+          "label": "国家卫健委及临床医学中心名录",
+          "url": "https://www.nhc.gov.cn"
+        },
+        {
+          "label": "国家临床医学中心",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

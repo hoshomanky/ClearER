@@ -1,0 +1,3396 @@
+{
+  "region": "anhui-central",
+  "generatedAt": "2026-12-11",
+  "cities": [
+    {
+      "cityId": "anqing",
+      "cityName": "安庆市",
+      "populationWan": 409.8,
+      "coverageTier": "L1",
+      "roleSummary": "皖西南区域医疗中心，市立医院东院区与南院区、市一院孝肃路与龙山院区构成城区双三甲急救内核，配合海军安庆医院与7县市公立医院覆盖长江北岸及大别山南麓（岳西、潜山、太湖、宿松），极危重跨区可经合安高铁57分钟直抵合肥或约1小时44分钟转往武汉。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "合安高铁安庆西站至合肥南站最快约57分钟，高速约2至2.5小时",
+          "whenToUse": "低龄儿童PICU/儿童ECMO终极生命支持、复杂心脑血管外科及省儿童医院/中科大附一院/安医大一附院高级会诊转运",
+          "targetHospitals": [
+            "安徽省儿童医院（深圳路总院/望江路本院）",
+            "中国科学技术大学附属第一医院（总院/南区）",
+            "安徽医科大学第一附属医院（绩溪路本部）"
+          ]
+        },
+        {
+          "targetCity": "武汉",
+          "travelTime": "安庆及安庆西站高铁至武汉最快约1小时44分钟；宿松/太湖/岳西走沪渝/武英高速约2至2.5小时",
+          "whenToUse": "宿松、太湖、岳西等安庆西部县域发生复杂多发伤、罕见重症儿童或心肺极危重症需就近出省直达华中顶级三甲时",
+          "targetHospitals": [
+            "华中科技大学同济医学院附属同济医院",
+            "华中科技大学同济医学院附属协和医院",
+            "武汉大学人民医院"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "aq-shili-east",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "宜秀区",
+          "name": "安庆市立医院（东院区）",
+          "aliases": [
+            "安庆市立医院院本部",
+            "安庆市立医院新院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市属公立三级甲等综合医院（安徽医科大学附属安庆医院），东院区为现院本部及现代化急救核心。",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市宜秀区天柱山东路87号",
+          "phone": "0556-5513259",
+          "coordinates": {
+            "lat": 30.5385,
+            "lng": 117.0925
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "东院区设ICU、EICU、CCU、PICU及NICU，配备有创/无创呼吸机与体外生命支持设备；儿童独立ECMO极低龄上机频次未见官方明细，标为待核验。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人及儿童急危重症抢救、成人ECMO联合CRRT/IABP",
+            "PICU儿童重症监护与NICU新生儿危重症（含一氧化氮吸入等）救治",
+            "胸痛、卒中、创伤及危重孕产妇绿色通道救治"
+          ],
+          "cannotDo": [
+            "大别山及周边蛇咬伤需先电询急诊抗蛇毒血清实时库存；极低龄儿童独立ECMO转运前建议先联动安徽省儿童医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "东院区与人民路南院区均对外保留诊疗，部分网络百科仍将南院区列为本部；东院区成人ECMO与PICU/NICU明确，但抗蛇毒血清及婴幼儿ECMO具体分院区配比未公开明细。",
+          "sources": [
+            {
+              "label": "丁香园医院库/安庆市立医院",
+              "url": "https://www.dxy.cn"
+            },
+            {
+              "label": "安庆市立医院采购与公开资料",
+              "url": "https://www.wyxmzx.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-shili-south",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "迎江区",
+          "name": "安庆市立医院（南院区）",
+          "aliases": [
+            "安庆市立医院人民路老院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市立医院迎江区人民路老院区，公立三甲综合医院重要分院区（北院区另设传染病专科，勿混淆）。",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省安庆市迎江区人民路352号",
+          "phone": "0556-5513259",
+          "coordinates": {
+            "lat": 30.5036,
+            "lng": 117.0441
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "老城区常规成人急诊与ICU呼吸支持齐全，但高阶ECMO与独立PICU/NICU床位及多学科核心重心已迁向宜秀区东院区，南院区儿童有创呼吸机独立驻守待核验。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "老城区24小时成人急诊、门急诊留观与基础ICU生命支持",
+            "急性胸痛与脑卒中初筛及向东院区快速转诊"
+          ],
+          "cannotDo": [
+            "未独立公示南院区常态化ECMO及高阶PICU驻守能力；极危重患者建议直奔宜秀区天柱山东路87号东院区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "东院区成为院本部后，南院区对外页面与老版资料混用，未清晰披露老院区夜间儿童PICU呼吸机与ECMO实际驻守情况。",
+          "sources": [
+            {
+              "label": "高德地图POI/安庆市立医院人民路院区",
+              "url": "https://www.amap.com"
+            },
+            {
+              "label": "友邦香港内地指定医院名录",
+              "url": "https://www.aia.com.hk"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-yiyuan-xiaosu",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "迎江区",
+          "name": "安庆市第一人民医院（孝肃路院区）",
+          "aliases": [
+            "安庆市一院本部",
+            "安庆市第一人民医院老院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市属公立三级甲等综合医院本部（孝肃路院区），安庆市120急救分站之一。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市迎江区孝肃路42号",
+          "phone": "0556-5866131",
+          "coordinates": {
+            "lat": 30.5065,
+            "lng": 117.0375
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "本部设EICU与ICU并公开采购ECMO设备及耗材，具备成人有创呼吸机与新生儿NICU支持；儿童专用有创呼吸机在本部与龙山院区之间配置细节未明确切分。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时院前急救、EICU/ICU成人危重症救治及ECMO技术开展",
+            "胸痛、卒中、创伤一体化急诊绿色通道",
+            "儿科急诊与新生儿NICU监护救治"
+          ],
+          "cannotDo": [
+            "婴幼儿ECMO独立开展频次未见官方公示，低龄危重患儿跨区需联动安徽省儿童医院或安医大一附院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "孝肃路本部与龙山院区同步运行，各院区儿童PICU有创呼吸机配置及抗蛇毒血清库存未见逐院区公示。",
+          "sources": [
+            {
+              "label": "好大夫在线/安庆市第一人民医院",
+              "url": "https://www.haodf.com"
+            },
+            {
+              "label": "91160医院信息",
+              "url": "https://www.91160.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-yiyuan-longshan",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "宜秀区",
+          "name": "安庆市第一人民医院（龙山院区）",
+          "aliases": [
+            "安庆市一院北部新城院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市第一人民医院位于北部新城宜秀区的三甲现代化新院区。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市宜秀区宜秀大道6号（宜秀大道与集贤北路交叉口东150米）",
+          "phone": "0556-5866131",
+          "coordinates": {
+            "lat": 30.5668,
+            "lng": 117.0412
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "规划配套儿童、妇幼及重症监护病区，具备成人ICU有创呼吸支持与五大中心通道，但龙山院区是否独立常驻ECMO及儿童专用有创呼吸机数量未见官方单独公告。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "北部新城及宜秀区24小时综合急诊与五大中心救治",
+            "成人ICU、新生儿及儿科病房住院救治"
+          ],
+          "cannotDo": [
+            "分院区常态化独立ECMO上机及低龄儿童PICU呼吸机驻守情况尚未完全透明公开，极危重建议先致电确认或直奔本部/市立医院东院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "作为新投用院区，官网与地图平台暂未单独披露夜间PICU及ECMO值守细则，存在与孝肃路本部能力混淆风险。",
+          "sources": [
+            {
+              "label": "好大夫在线/龙山院区",
+              "url": "https://www.haodf.com"
+            },
+            {
+              "label": "安庆市一院龙山院区公开资料",
+              "url": "https://www.chinapathology.cn"
+            }
+          ],
+          "verificationLevel": "needs_verification"
+        },
+        {
+          "id": "aq-navy-116",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "迎江区",
+          "name": "中国人民解放军海军安庆医院",
+          "aliases": [
+            "安庆116医院",
+            "中国融通医疗健康集团海军安庆医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "state_enterprise",
+          "ownershipDetail": "原解放军第116医院，2021年由军队移交央企中国融通医疗健康集团有限公司管理，登记为三级综合性医院。",
+          "commercialInsuranceNote": "现属央企中国融通医疗健康集团体系，非地方卫健委传统“公立政府办”身份，投保极严苛仅限“二级及以上公立医院”的商业医疗险理赔前需先向保司核对是否纳入白名单。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省安庆市迎江区双井街150号",
+          "phone": "0556-5593053",
+          "coordinates": {
+            "lat": 30.5024,
+            "lng": 117.0492
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设有综合急诊科、ICU与胸痛卒中救治体系，成人有创机械通气具备基础能力；儿科PICU/NICU及ECMO未见公开常态化开展记录。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "老城区24小时综合急诊、创伤骨科及急性胸痛卒中处置",
+            "成人常规重症ICU救治与住院治疗"
+          ],
+          "cannotDo": [
+            "未确认独立PICU与ECMO终极生命支持，极危重患儿及心肺衰竭首选市立医院东院区或市一院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "仍沿用“中国人民解放军海军安庆医院”名称，但实际自2021年起归属央企中国融通集团管理，等级为三级（非地方三甲），商保与PICU能力边界需提前核实。",
+          "sources": [
+            {
+              "label": "国家人口健康科学数据中心/医院名录",
+              "url": "https://www.ncmi.cn"
+            },
+            {
+              "label": "91160医院库",
+              "url": "https://www.91160.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-tcm",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "大观区",
+          "name": "安庆市中医医院",
+          "aliases": [
+            "安庆医药高等专科学校附属医院"
+          ],
+          "category": "中医医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市属公立二级甲等中医医院（省示范中医院）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款；院内中药制剂与部分特色理疗项目需注意自费条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省安庆市大观区龙门口街26号",
+          "phone": "0556-5197712",
+          "coordinates": {
+            "lat": 30.5068,
+            "lng": 117.0245
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "二甲中医院以中西医结合常规急诊、骨伤及慢病康复为主，无独立PICU/NICU及儿童专用有创呼吸机；成人急诊有创机械通气独立抢救规模未见官方详述。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "大观区常规中西医结合急诊与小儿常见病门急诊",
+            "中医骨伤、内科住院与康复治疗"
+          ],
+          "cannotDo": [
+            "无ECMO、无独立PICU/NICU、非省级/市级胸痛与高级卒中介入救治中心"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开信息未详细披露夜间成人ICU有创呼吸机在机支持上限及急诊手术衔接情况。",
+          "sources": [
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            },
+            {
+              "label": "医联媒体/安庆市中医院",
+              "url": "https://www.yilianmeiti.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-mch",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "迎江区",
+          "name": "安庆市妇幼保健院",
+          "aliases": [
+            "安庆市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "安庆市属非营利性公立妇幼保健专科机构，部分临床业务与安庆市第二人民医院协作联动。",
+          "commercialInsuranceNote": "公立妇幼专科机构，住院分娩及新生儿医保与商保核赔需注意部分险种对“二级及以上综合性或专科医院”的条款约定。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省安庆市迎江区东围墙12号",
+          "phone": "0556-5572202",
+          "coordinates": {
+            "lat": 30.5048,
+            "lng": 117.0532
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "具备新生儿科与NICU呼吸支持设备（新生儿呼吸机与暖箱），但无成人综合ICU/ECMO，大龄危重患儿PICU有创通气亦非强项。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "孕产妇保健、常见妇产专科急诊及新生儿科NICU基础救治",
+            "儿童常见病门急诊筛查"
+          ],
+          "cannotDo": [
+            "不接诊成人心脑血管、严重创伤及蛇伤急诊；无ECMO与大龄儿童PICU"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "官网与公开挂号平台较少实时披露院区搬迁协同与夜间新生儿NICU有创呼吸机值班详情，急危重患儿建议直奔安庆市立医院东院区。",
+          "sources": [
+            {
+              "label": "微医/安庆市妇幼保健院",
+              "url": "https://www.guahao.com"
+            }
+          ],
+          "verificationLevel": "needs_verification"
+        },
+        {
+          "id": "aq-tongcheng",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "桐城市",
+          "name": "桐城市人民医院（新院区）",
+          "aliases": [
+            "桐城市人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "桐城市属公立三级综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市桐城市龙腾街道望溪路166号",
+          "phone": "0556-6197357",
+          "coordinates": {
+            "lat": 31.0458,
+            "lng": 116.9532
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域三级综合医院成人ICU与胸痛/卒中急救呼吸支持完备；是否独立配置儿童专用有创呼吸机及ECMO未见公开明细。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "国家级胸痛中心急诊PCI与安徽省防治卒中中心静脉溶栓/取栓初筛",
+            "县域24小时综合急诊、成人ICU与常规新生儿救治"
+          ],
+          "cannotDo": [
+            "未确认ECMO及独立PICU终极支持；极危重患儿可走合安高速约1小时直奔合肥或往南进安庆市立医院东院区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "新院区搬迁至望溪路166号后，部分老地图仍保留西大街22号旧址；儿童PICU与抗蛇毒血清常备状况未公开公示。",
+          "sources": [
+            {
+              "label": "桐城市人民医院公开信息",
+              "url": "https://www.tc999.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-huaining",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "怀宁县",
+          "name": "怀宁县人民医院（新院区）",
+          "aliases": [
+            "安庆市立医院怀宁院区"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_hospital_managed",
+          "ownershipDetail": "怀宁县属公立三级综合医院，由安庆市立医院托管/挂牌“安庆市立医院怀宁院区”。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市怀宁县高河镇永宁大道与G206交叉口",
+          "phone": "0556-4633700",
+          "coordinates": {
+            "lat": 30.7312,
+            "lng": 116.8288
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "已整体搬迁至高河镇新院区并建成胸痛中心与卒中中心，成人ICU呼吸支持成熟；注意挂牌“安庆市立医院怀宁院区”不等于本院常驻ECMO，极危重需转安庆东院区。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "怀宁全县胸痛中心、卒中中心与综合创伤急救",
+            "成人ICU呼吸机支持及市立医院联动转诊"
+          ],
+          "cannotDo": [
+            "无独立ECMO及高阶儿童PICU病房，不可因“市立医院怀宁院区”招牌误判等同东院区本院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "同时使用“安庆市立医院怀宁院区”名称，易使市民误以为与东院区具备同等ECMO及PICU能力。",
+          "sources": [
+            {
+              "label": "怀宁县人民医院官网",
+              "url": "https://www.hnxrmyy.com.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "aq-taihu",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "太湖县",
+          "name": "太湖县人民医院",
+          "aliases": [
+            "太湖县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "太湖县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省安庆市太湖县晋熙镇普贤路120号",
+          "phone": "0556-4187501",
+          "coordinates": {
+            "lat": 30.4535,
+            "lng": 116.3065
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域二级甲等综合医院设成人ICU有创通气与胸痛卒中通道；无ECMO与独立PICU，儿童专用有创呼吸机配置未确认。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "县域24小时综合急诊、胸痛卒中初筛与溶栓处置",
+            "成人ICU过渡稳定后向安庆市区或武汉转诊"
+          ],
+          "cannotDo": [
+            "无ECMO、无独立PICU，且山区蛇伤血清库存需出发前电询急诊（18055695777）"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露新生儿NICU及抗蛇毒血清常备规格，山区夜间急救需先致电值班电话确认。",
+          "sources": [
+            {
+              "label": "太湖县人民医院公开信息",
+              "url": "https://www.thxyy.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-susong",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "宿松县",
+          "name": "宿松县人民医院",
+          "aliases": [
+            "宿松县医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宿松县属公立三级综合医院（安徽省省级心脑血管区域医疗中心协作单位）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市宿松县孚玉镇黄湖路1号",
+          "phone": "0556-7821997",
+          "coordinates": {
+            "lat": 30.1552,
+            "lng": 116.1294
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "皖鄂赣交界县域三级医院，成人ICU与心脑血管急救呼吸支持成熟；无ECMO及独立PICU，极危重可走沪渝高速约2小时往武汉或1.5小时往安庆东院区。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "县域胸痛中心、卒中救治协作与成人ICU重症稳定",
+            "危重孕产妇与新生儿基础救治"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；复杂蛇伤与极端危重患儿建议边稳控气道边联系武汉同济/协和或安庆市立医院东院区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "作为县域三级医院未公开明确儿童专用有创呼吸机与抗蛇毒血清常备品种。",
+          "sources": [
+            {
+              "label": "宿松县人民医院官网",
+              "url": "https://www.ssxyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "aq-wangjiang",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "望江县",
+          "name": "望江县人民医院",
+          "aliases": [
+            "望江县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "望江县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省安庆市望江县华阳镇香茗山路1号",
+          "phone": "0556-7160703",
+          "coordinates": {
+            "lat": 30.1235,
+            "lng": 116.6884
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "官网公示五大中心协同救治及急诊科热线0556-7160703，具备成人ICU常规机械通气；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "县域五大中心急诊初筛、溶栓及成人ICU基础生命支持",
+            "沿江高速约50分钟往安庆市区转诊衔接"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，儿童专用呼吸机及蛇伤血清需先电询0556-7160703"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露儿科与新生儿有创呼吸机配置及抗蛇毒血清常备情况。",
+          "sources": [
+            {
+              "label": "望江县人民医院官网",
+              "url": "https://www.wjxrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "aq-yuexi",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "岳西县",
+          "name": "岳西县医院",
+          "aliases": [
+            "岳西县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "岳西县属公立三级综合医院，大别山腹地唯一县域三级公立急救核心。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市岳西县天堂镇建设东路143号",
+          "phone": "0556-2183050",
+          "coordinates": {
+            "lat": 30.8498,
+            "lng": 116.3596
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "大别山深处胸痛中心认证医院与防治卒中中心，配备成人ICU有创呼吸机及新生儿救治单元；山区蛇伤高发，但抗蛇毒血清实时库存波动，出发前必拨总机核实。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "大别山腹地认证胸痛中心、卒中中心及山地创伤抢救",
+            "成人ICU稳定通气及向合肥/安庆/武汉跨区转诊前过渡"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；大别山五步蛇/蝮蛇/银环蛇等特种血清品种易随季节消耗变化，不可默认全品类现货"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "大别山重点山区医院未公开实时抗蛇毒血清品类库存及儿童专用呼吸机配置明细。",
+          "sources": [
+            {
+              "label": "人民网/岳西县医院胸痛中心认证",
+              "url": "https://www.people.com.cn"
+            },
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "aq-qianshan",
+          "cityId": "anqing",
+          "cityName": "安庆市",
+          "district": "潜山市",
+          "name": "潜山市立医院",
+          "aliases": [
+            "潜山市人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "潜山市属公立三级综合医院，大别山南麓天柱山脚下县域急救中心。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省安庆市潜山市梅城镇梅苑路244号",
+          "phone": "0556-8921956",
+          "coordinates": {
+            "lat": 30.6315,
+            "lng": 116.5824
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "已建成卒中中心、胸痛中心、危重孕产妇及新生儿救治中心，具备成人与新生儿呼吸支持；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "大别山南麓景区及县域胸痛、卒中、危重孕产妇与新生儿急救",
+            "成人ICU有创通气稳定与高速向安庆/合肥转运"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；天柱山及周边山区蛇伤救治前需先电话0556-8921956确认血清现货"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "未公开披露儿童专用有创呼吸机配置及大别山山区抗蛇毒血清常备品种。",
+          "sources": [
+            {
+              "label": "潜山市立医院官网",
+              "url": "https://www.qsslyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        }
+      ]
+    },
+    {
+      "cityId": "luan",
+      "cityName": "六安市",
+      "populationWan": 430.4,
+      "coverageTier": "L1",
+      "roleSummary": "皖西人口大市及大别山北麓核心急救枢纽，六安市人民医院（院本部与西院区）兼具成人ECMO、PICU、NICU与蛇伤抗蛇毒血清定点储备，六安市中医院具备国家级标准版胸痛与高级卒中中心；金寨/霍山大别山西部极危重可向东约40分钟高铁直达合肥，或向西走沪蓉高速约2至2.5小时转往武汉。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "六安站至合肥南站高铁最快约24至30分钟；金寨站至合肥南站最快约45分钟；叶集/霍山走高速约1.5小时",
+          "whenToUse": "婴儿及低龄儿童ECMO、极复杂先心/神经外科手术或六安市区无床位时的省级首选通道",
+          "targetHospitals": [
+            "安徽医科大学第一附属医院（绩溪路本部/高新院区）",
+            "安徽省儿童医院（深圳路总院/望江路本院）",
+            "中国科学技术大学附属第一医院（总院/南区）"
+          ]
+        },
+        {
+          "targetCity": "武汉",
+          "travelTime": "金寨站至武汉站/汉口站高铁最快约1小时15分钟；金寨/叶集/霍山西部走沪蓉高速至武汉约2至2.5小时",
+          "whenToUse": "金寨西北部、叶集区及皖鄂边界发生急危重症且向东去合肥或向东进六安市区不便时，向西出省直奔武汉三甲",
+          "targetHospitals": [
+            "华中科技大学同济医学院附属协和医院",
+            "华中科技大学同济医学院附属同济医院",
+            "武汉大学中南医院"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "la-rmyy-main",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "金安区",
+          "name": "六安市人民医院（院本部）",
+          "aliases": [
+            "安徽医科大学直属附属六安医院",
+            "六安市人民医院老院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "六安市属公立三级甲等综合医院（安徽医科大学直属附属六安医院），国家高级卒中中心、国家标准版胸痛中心、国家高级创伤中心。",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省六安市金安区皖西西路21号",
+          "phone": "0564-3950120",
+          "coordinates": {
+            "lat": 31.7418,
+            "lng": 116.5268
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "拥有ICU、EICU、AICU及安徽省儿童重症监护专科护士培训基地PICU与NICU，成人/儿童/新生儿有创及转运呼吸机完备；儿童极低龄独立ECMO上机频次未单独公示，标为待核验。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "24小时成人及儿童危重症救治，成人ECMO及PICU/NICU高级生命支持",
+            "国家标准版胸痛中心、国家高级卒中中心及国家高级创伤中心救治",
+            "大别山区毒蛇咬伤抗蛇毒血清定点储备与急救（出发前建议电询0564-3338474确认实时品种库存）"
+          ],
+          "cannotDo": [
+            "极低龄婴幼儿专门ECMO团队常驻仍建议与合肥省儿童医院/安医大一附院联动"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "官网与市卫健渠道清晰披露院本部与西院区、东院区地址及值班电话（夜间/节假日0564-3338474），核心救治能力核验度高。",
+          "sources": [
+            {
+              "label": "六安市人民医院官网",
+              "url": "https://www.layy.cn"
+            },
+            {
+              "label": "六安市人民政府/医院介绍",
+              "url": "https://www.luan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-rmyy-west",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "裕安区",
+          "name": "六安市人民医院（西院区）",
+          "aliases": [
+            "六安市人民医院河西新院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "六安市人民医院位于河西生态新城的现代化分院区。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省六安市裕安区天堂寨路与青桐路交叉口西北侧503号",
+          "phone": "0564-3333120",
+          "coordinates": {
+            "lat": 31.7482,
+            "lng": 116.4562
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "河西新院区设急诊急救（0564-3333120）与综合ICU成人有创呼吸支持，但集团核心ECMO与PICU培训基地主阵地在皖西西路院本部。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "河西及裕安西片24小时综合急诊与常规成人ICU抢救",
+            "急诊初筛稳定后向皖西西路院本部快速转运"
+          ],
+          "cannotDo": [
+            "未明确公示西院区常态化独立ECMO及PICU驻守，极危重患儿及蛇伤优先直奔皖西西路21号院本部"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "东院区（皖西东路42号）与西院区均为集团分院区，ECMO/PICU主要驻守于院本部，避免误把分院区当作高阶PICU/ECMO直达点。",
+          "sources": [
+            {
+              "label": "六安市人民医院西院区官网",
+              "url": "https://www.layyxyq.cn"
+            },
+            {
+              "label": "六安市人民医院院区指引",
+              "url": "https://www.layy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-tcm",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "金安区",
+          "name": "六安市中医院",
+          "aliases": [
+            "安徽中医药大学第五附属医院"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "六安市属公立三级甲等中医医院，六安市卒中地图管理牵头单位之一。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款；院内中药制剂与部分特色理疗项目需留意保单限制。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省六安市金安区人民路76号",
+          "phone": "0564-3312120",
+          "coordinates": {
+            "lat": 31.7495,
+            "lng": 116.5192
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "已建成国家标准版胸痛中心与国家高级卒中中心，ICU成人有创呼吸支持能力扎实；是否独立设PICU专用儿童有创呼吸机与ECMO未公开明细。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "国家标准版胸痛中心与国家高级卒中中心全天候急诊介入/溶栓救治",
+            "成人ICU重症监护与中西医结合蛇伤救治支持（出发前电询血清库存）"
+          ],
+          "cannotDo": [
+            "未明确公示独立ECMO及高阶PICU能力，极危重儿童及循环衰竭首选六安市人民医院院本部"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "作为三甲中医院心脑血管急救实力突出，但儿童PICU呼吸机与ECMO具体配置未在官网详述。",
+          "sources": [
+            {
+              "label": "六安市中医院官网",
+              "url": "https://www.laszyy.cn"
+            },
+            {
+              "label": "六安市人民政府/卒中地图单位",
+              "url": "https://www.luan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-eryuan",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "裕安区",
+          "name": "六安市第二人民医院",
+          "aliases": [
+            "皖西卫生职业学院附属医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "六安市属公立二级甲等综合医院（皖西卫生职业学院附属医院）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省六安市裕安区磨子潭路73号",
+          "phone": "0564-3301130",
+          "coordinates": {
+            "lat": 31.7345,
+            "lng": 116.4955
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "具备成人ICU有创呼吸支持与新生儿救治基础，但无ECMO与独立成科PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "裕安城区24小时成人与儿童常规急诊、胸痛卒中初筛",
+            "成人常规ICU监护与产儿住院救治"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；极危重症及大龄患儿呼吸衰竭需直奔六安市人民医院院本部"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "部分第三方健康网站称其重症技术“市级领先”，但官网未公示独立PICU与儿童专用有创呼吸机配置，等级仍为二甲。",
+          "sources": [
+            {
+              "label": "六安市第二人民医院官网",
+              "url": "https://www.laey.net"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "la-siyuan",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "金安区",
+          "name": "六安市第四人民医院（本部）",
+          "aliases": [
+            "安徽医科大学第二附属医院六安院区"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_hospital_managed",
+          "ownershipDetail": "金安区公立二级甲等综合医院，挂牌安徽医科大学第二附属医院六安院区（另有东区位于和平南路与汉王路交叉口）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省六安市金安区皋城西路134号",
+          "phone": "0564-3280120",
+          "coordinates": {
+            "lat": 31.7602,
+            "lng": 116.5128
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设常规ICU与儿科/新生儿救治，具备成人有创通气；尽管挂牌安医大二附院六安院区，但不等同于合肥经开区安医大二附院本部的ECMO与PICU能力。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "金安区常规24小时急诊、胸痛卒中初筛与成人ICU过渡",
+            "通过安医大二附院协作通道对接合肥本部专家转诊"
+          ],
+          "cannotDo": [
+            "无ECMO与独立高阶PICU，极危重勿因“安医大二附院”牌子误判为省级主院区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "加挂“安徽医科大学第二附属医院六安院区”牌子，实际硬件为区级二甲医院，无独立ECMO及PICU。",
+          "sources": [
+            {
+              "label": "六安市人民政府医院名录",
+              "url": "https://www.luan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-mch",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "裕安区",
+          "name": "六安市妇幼保健院",
+          "aliases": [
+            "六安市妇幼保健计划生育服务中心"
+          ],
+          "category": "妇幼保健院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "六安市属公立妇幼保健机构（二级及以上专科妇幼保健院）。",
+          "commercialInsuranceNote": "符合商业医疗险公立专科条款，但成人非孕产急危重症不在接诊范围内。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省六安市裕安区将军路与齐云路交叉口北100米",
+          "phone": "0564-3273031",
+          "coordinates": {
+            "lat": 31.7165,
+            "lng": 116.4728
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "提供妇幼保健、产科及儿科/新生儿科病房与NICU支持，无成人ICU及ECMO。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "孕产妇保健、产科急救与新生儿科救治",
+            "普通儿科门急诊与儿科住院"
+          ],
+          "cannotDo": [
+            "不接诊成人心脑创伤急诊，无ECMO与综合PICU极危重生命支持"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露独立儿童PICU有创呼吸机及夜间极危重患儿插管抢救上限，极危重患儿建议直奔六安市人民医院院本部。",
+          "sources": [
+            {
+              "label": "六安市妇幼保健院官网",
+              "url": "https://www.lasfybj.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-huoqiu",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "霍邱县",
+          "name": "霍邱县第一人民医院（五岳路总院）",
+          "aliases": [
+            "霍邱县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "霍邱县属公立三级综合医院（另设城关镇南环东路南区）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省六安市霍邱县城关镇五岳东路",
+          "phone": "0564-6024714",
+          "coordinates": {
+            "lat": 32.3385,
+            "lng": 116.2862
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域百万人口大县核心三级医院，建有胸痛中心、卒中中心、创伤中心及危重孕产妇/新生儿救治中心，具备成人与新生儿呼吸支持；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "霍邱全县胸痛、卒中、创伤中心急救与成人ICU生命支持",
+            "危重孕产妇及新生儿救治中心常规抢救"
+          ],
+          "cannotDo": [
+            "无ECMO与独立高阶PICU；极危重患儿及体外生命支持需转往六安市区或经合霍高速直奔合肥"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "五岳路总院与南区双院区运行，部分旧资料仍标注为二甲，且未公开儿童专用有创呼吸机与抗蛇毒血清常备情况。",
+          "sources": [
+            {
+              "label": "霍邱县人民政府网",
+              "url": "https://www.huoqiu.gov.cn"
+            },
+            {
+              "label": "六安市人民政府网",
+              "url": "https://www.luan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-shucheng",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "舒城县",
+          "name": "舒城县人民医院",
+          "aliases": [
+            "舒城县医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "舒城县属公立三级综合医院（安徽省五星防治卒中中心、综合防治卒中中心）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省六安市舒城县城关镇桃溪路与鹿起路交叉口",
+          "phone": "0564-8621570",
+          "coordinates": {
+            "lat": 31.4618,
+            "lng": 116.9425
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域三级综合医院卒中与胸痛急救突出，成人ICU有创机械通气完备；无ECMO与独立PICU。舒城紧邻合肥肥西，极危重儿童可沿合安/京台方向约45分钟直奔合肥省儿童医院深圳路总院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "安徽省五星防治卒中中心与县域胸痛/创伤急救",
+            "成人ICU稳定通气及向合肥南部（省儿童医院深圳路总院/安医大二附院）极速转诊"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，儿童专用呼吸机及抗蛇毒血清库存未公开公示"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "未公开披露儿童专用有创呼吸机驻守及抗蛇毒血清常备状况；距合肥深圳路儿童总院较近，需防止极危重患儿在县内滞留。",
+          "sources": [
+            {
+              "label": "舒城县人民政府/卒中中心报道",
+              "url": "https://www.shucheng.gov.cn"
+            },
+            {
+              "label": "舒城县人民医院官网",
+              "url": "https://www.ahscxyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-jinzhai",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "金寨县",
+          "name": "金寨县人民医院（新院区）",
+          "aliases": [
+            "金寨县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "金寨县属公立三级综合医院（安徽省省级区域专科医疗中心）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省六安市金寨县现代产业园区天堂湖路与抱儿山路交叉口",
+          "phone": "0564-7062882",
+          "coordinates": {
+            "lat": 31.6825,
+            "lng": 115.9265
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "通过国家/省级五大中心验收，24小时总机0564-7062882，成人ICU与新生儿救治完备；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "大别山北麓县域五大中心急救与成人ICU稳定救治",
+            "向合肥或向西往武汉跨省高速/高铁转运前过渡处置"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；山区蛇伤可同步核实同城金寨县中医医院抗蛇毒血清库存"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "大别山深处县域三级医院，未公开儿童专用有创呼吸机驻守及抗蛇毒血清实时库存细节。",
+          "sources": [
+            {
+              "label": "金寨县人民医院官网",
+              "url": "https://www.ahjzyy.cn"
+            },
+            {
+              "label": "六安市人民政府通报",
+              "url": "https://www.luan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-jinzhai-tcm",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "金寨县",
+          "name": "金寨县中医医院",
+          "aliases": [
+            "金寨县中医院"
+          ],
+          "category": "中医医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "金寨县属公立三级中医医院，纳入大别山区抗蛇毒血清采购保障网络。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省六安市金寨县梅山镇红军大道78号",
+          "phone": "0564-7199099",
+          "coordinates": {
+            "lat": 31.6752,
+            "lng": 115.8765
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "三级中医院设成人ICU常规呼吸支持，不设独立PICU/NICU或儿童专用有创呼吸机；以大别山蛇咬伤规范化救治及抗蛇毒血清储备见长。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "大别山区毒蛇咬伤规范化中西医结合救治与抗蛇毒血清储备（出发前务必电询0564-7199099确认当日品种现货）",
+            "梅山老城区24小时综合急诊与外伤处置"
+          ],
+          "cannotDo": [
+            "无ECMO、无PICU/NICU，蛇伤引发严重呼吸肌麻痹或休克需同步联系六安市人民医院或武汉/合肥三甲"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "医保采购目录显示其纳入抗蛇毒血清采购保障，但具体每种血清（抗蝮蛇/五步蛇/银环蛇）现货数量随季节动态波动。",
+          "sources": [
+            {
+              "label": "金寨县人民政府公开信息",
+              "url": "https://www.ahjinzhai.gov.cn"
+            },
+            {
+              "label": "国家医保局/相关医疗保障信息",
+              "url": "https://www.nhsa.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "la-huoshan",
+          "cityId": "luan",
+          "cityName": "六安市",
+          "district": "霍山县",
+          "name": "霍山县人民医院",
+          "aliases": [
+            "霍山县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "霍山县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省六安市霍山县衡山镇迎驾大道西路206号",
+          "phone": "0564-5022927",
+          "coordinates": {
+            "lat": 31.3915,
+            "lng": 116.3285
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "建有二级医院卒中中心与胸痛急救体系，具备成人ICU常规有创呼吸机；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "霍山县域常规急诊、溶栓前卒中与胸痛急救处置",
+            "成人ICU稳定后沿济广高速约45分钟转入六安市人民医院"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；山区毒蛇咬伤需先行致电0564-5022927确认血清储备，无现货时直奔六安市人民医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露新生儿NICU及儿童有创呼吸机配置，大别山南坡蛇伤抗蛇毒血清常备状况亦需实时电话确认。",
+          "sources": [
+            {
+              "label": "国家人口健康科学数据中心/医院名录",
+              "url": "https://www.ncmi.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        }
+      ]
+    },
+    {
+      "cityId": "chuzhou",
+      "cityName": "滁州市",
+      "populationWan": 405.6,
+      "coverageTier": "L1",
+      "roleSummary": "皖东门户及宁滁同城化桥头堡，滁州市第一人民医院（加入南京鼓楼医院集团）已清晰分设南区、北区与独立儿童院区（与南京市儿童医院共建PICU/NICU）；最大就医优势为“滁州至南京18分钟极速高铁跨省走廊”，天长/来安/全椒等东部县市可最快30至50分钟直抵南京顶尖三甲或仪征/江北分院。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "京沪高铁滁州站至南京南站最快仅18分钟；全椒/来安/天长自驾走宁洛/宁连/沪陕高速约35至60分钟直达南京主城或江北新区",
+          "whenToUse": "极端心肺衰竭需多学科ECMO、低龄儿童极危重症（儿童ECMO）、复杂主动脉夹层/神经外科手术，以及全椒/来安/天长东部的急症就近出省直奔南京",
+          "targetHospitals": [
+            "南京鼓楼医院（本部/江北国际医院）",
+            "南京市儿童医院（河西院区/广州路院区）",
+            "江苏省人民医院（南京医科大学第一附属医院）",
+            "东部战区总医院"
+          ]
+        },
+        {
+          "targetCity": "合肥",
+          "travelTime": "定远/凤阳/明光走高速或合蚌/京沪高铁至合肥约1至1.5小时",
+          "whenToUse": "定远县及滁州西部在安徽省内医保跨市免转诊需求或需对接省立/安医大系时向西转入合肥",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（总院）",
+            "安徽医科大学第一附属医院（绩溪路本部）",
+            "安徽省儿童医院"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "cz-yiyuan-south",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "南谯区",
+          "name": "滁州市第一人民医院（南区）",
+          "aliases": [
+            "南京鼓楼医院集团滁州医院",
+            "安徽医科大学附属滁州医院南区",
+            "滁州市一院总院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "滁州市属公立三级甲等综合医院总院，已全面加入南京鼓楼医院集团（紧密型医联体），也是安徽医科大学附属滁州医院。",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省滁州市南谯区城南新区醉翁西路369号",
+          "phone": "0550-3526125",
+          "coordinates": {
+            "lat": 32.299,
+            "lng": 118.2615
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "南区（醉翁西路369号）集中成人ICU、心血管、神经外科及成人ECMO生命支持，配备成人有创/无创/转运呼吸机；儿科重症PICU/NICU与儿童专用呼吸机集中设于醉翁西路105号儿童院区，切勿跑错门牌。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人急危重症抢救、成人ECMO及国家胸痛/高级卒中/创伤中心救治",
+            "依托南京鼓楼医院集团驻点专家开展高难度心脑脊柱外科手术"
+          ],
+          "cannotDo": [
+            "儿童危重症（PICU/NICU/儿童专用呼吸机）请直奔同条路东侧醉翁西路105号儿童院区，勿在369号南区成人急诊耽误；婴幼儿ECMO需经18分钟高铁/急救转运直达南京市儿童医院"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "官网清晰区分南区（醉翁西路369号）、北区（忠佑巷12号）与儿童院区（醉翁西路105号）电话与定位，成人与儿童院区切割明确。",
+          "sources": [
+            {
+              "label": "滁州市第一人民医院官网",
+              "url": "https://www.czdyrmyy.com"
+            },
+            {
+              "label": "人民网/南京鼓楼医院集团滁州医院",
+              "url": "https://www.people.com.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-yiyuan-north",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "琅琊区",
+          "name": "滁州市第一人民医院（北区）",
+          "aliases": [
+            "原滁州市第二人民医院旧址院区",
+            "滁州市一院忠佑巷院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "滁州市第一人民医院位于琅琊老城区的分院区，24小时急诊联系电话0550-3535224。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市琅琊区鼓楼街忠佑巷12号",
+          "phone": "0550-3535224",
+          "coordinates": {
+            "lat": 32.3045,
+            "lng": 118.3095
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "老城区成人急诊与常规ICU呼吸支持点，不承担独立儿童PICU/NICU及全院主力成人ECMO。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "琅琊老城区24小时成人急诊、心脑血管初筛与普通住院救治",
+            "稳控生命体征后转诊醉翁西路369号南区总院"
+          ],
+          "cannotDo": [
+            "无儿童PICU/NICU，成人ECMO主力集中于南区总院，勿因同属三甲而将北区当成儿童重症或ECMO中心"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "北区与“滁州市第二人民医院（双拥西路121号）”历史名称易混淆，且北区不设儿童院区PICU。",
+          "sources": [
+            {
+              "label": "滁州市第一人民医院官网",
+              "url": "https://www.czdyrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-yiyuan-children",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "南谯区",
+          "name": "滁州市第一人民医院（儿童院区）",
+          "aliases": [
+            "滁州市儿童医院",
+            "南京市儿童医院合作共建院区"
+          ],
+          "category": "专科医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "滁州市第一人民医院独立儿童院区（滁州市儿童医院），与南京市儿童医院深度合作共建。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省滁州市南谯区醉翁西路105号",
+          "phone": "0550-3520225",
+          "coordinates": {
+            "lat": 32.2995,
+            "lng": 118.2842
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "官网明确儿童院区设PICU与NICU（新生儿重症监护病房），配备儿童有创/无创呼吸机、小儿转运呼吸机及高频通气设备；儿童ECMO极危重上机仍多联动18分钟车程/高铁圈的南京市儿童医院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时儿童急诊、PICU儿童重症监护与NICU新生儿高频通气/亚低温治疗",
+            "小儿呼吸衰竭、重症肺炎纤支镜抢救及向南京市儿童医院双向绿色转诊"
+          ],
+          "cannotDo": [
+            "不接诊成人心脑血管与成人急诊（成人请去醉翁西路369号南区）；独立儿童ECMO未见常态化独立公示"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "官网清晰披露独立院区门牌（醉翁西路105号）、PICU/NICU及儿童专用有创/转运呼吸机配置，部分第三方平台误将地址写作369号南区，需以105号为准。",
+          "sources": [
+            {
+              "label": "滁州市第一人民医院儿童院区官网",
+              "url": "https://www.czdyrmyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-zxyjh",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "琅琊区",
+          "name": "滁州市中西医结合医院（总院）",
+          "aliases": [
+            "滁州市中西医结合医院会峰东路院区"
+          ],
+          "category": "中医医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "滁州市属公立三级甲等中西医结合医院（另有琅琊新区滁河支路8号院区）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市经济技术开发区会峰东路788号",
+          "phone": "0550-3510666",
+          "coordinates": {
+            "lat": 32.2885,
+            "lng": 118.3385
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "三甲中西医结合医院，24小时急诊0550-3510666，成人ICU有创通气与骨伤急诊较强；无独立PICU，儿童专用呼吸机与ECMO未见公开信息。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "城东及经开区24小时成人中西医结合急诊、骨伤创伤与常规ICU救治",
+            "常规内科急症与康复住院"
+          ],
+          "cannotDo": [
+            "无独立儿童PICU，极端心肺衰竭需ECMO或儿童危重请直奔滁州市一院南区或儿童院区"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露独立ECMO开展情况及儿科/新生儿呼吸机精细配比。",
+          "sources": [
+            {
+              "label": "滁州市中西医结合医院官网",
+              "url": "https://www.czzxy.cn"
+            },
+            {
+              "label": "好大夫在线",
+              "url": "https://www.haodf.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "chuzhou-eryuan",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "琅琊区",
+          "name": "滁州市第二人民医院",
+          "aliases": [
+            "滁州市精神卫生中心",
+            "滁州市传染病医院"
+          ],
+          "category": "专科医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "滁州市属公立三级医院，但实际主要承担全市精神卫生中心与传染病专科医院职能，切勿与普通综合三级“市二院”混淆。",
+          "commercialInsuranceNote": "符合公立医院条款，但精神心理与法定传染病住院在部分商业医疗险中有专属免责或赔付上限。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省滁州市琅琊区双拥西路121号",
+          "phone": "0550-3118023",
+          "coordinates": {
+            "lat": 32.3182,
+            "lng": 118.2885
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "定位为精神卫生中心与传染病医院，无综合大众胸痛/卒中/创伤急诊及PICU/NICU或儿童有创呼吸机。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "精神心理急性发作收治与法定传染病定点隔离治疗"
+          ],
+          "cannotDo": [
+            "非普通社会急性心梗、脑卒中、严重创伤及儿童危重症急救点，极易因“市二院”名称误送"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "外地或本地市民易按“市二院”习惯误以为是综合急救三甲医院，实际主要为市精神卫生中心和市传染病医院（原综合市二院已并入市一院北区）。",
+          "sources": [
+            {
+              "label": "滁州市第二人民医院官网",
+              "url": "https://www.czsey.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-tianchang",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "天长市",
+          "name": "天长市人民医院",
+          "aliases": [
+            "天长市医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "天长市属公立三级综合医院（已获批三级综合医院执业资质），位于皖苏交界。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省滁州市天长市建设东路194号",
+          "phone": "0550-7042211",
+          "coordinates": {
+            "lat": 32.6915,
+            "lng": 119.0042
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域三级医院规范运行胸痛中心与卒中中心，成人ICU与新生儿救治完备；无ECMO与独立PICU。天长东出距扬州/南京仪征（南京鼓楼医院集团仪征医院）及南京主城更近（约50分钟至1小时）。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "皖东北部县域胸痛、卒中与创伤中心全天候急诊救治",
+            "成人ICU稳定通气，极危重可向南经宁连/长深高速约50分钟直抵南京或扬州三甲"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；儿童有创呼吸机专配未见官方明细"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "新近获批三级综合医院执业资质，部分外部平台仍标为二甲；儿童专用呼吸机与蛇伤血清库存未公开公示。",
+          "sources": [
+            {
+              "label": "天长市人民医院官网",
+              "url": "https://www.tcsyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-mingguang",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "明光市",
+          "name": "明光市人民医院",
+          "aliases": [
+            "明光市医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "明光市属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市明光市明光大道379号",
+          "phone": "0550-8158999",
+          "coordinates": {
+            "lat": 32.7782,
+            "lng": 117.9915
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "24小时急救专线0550-8158999，配备成人ICU有创呼吸机与胸痛/卒中急救通道；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "县域24小时急救、心脑血管初筛溶栓与成人ICU过渡",
+            "蛇伤患者同城可同步电询明光市中医院（0550-8777120）确认抗蛇毒血清储备"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，极危重需经宁洛高速向东南转南京或滁州市一院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露儿科/新生儿有创呼吸机及抗蛇毒血清常备情况。",
+          "sources": [
+            {
+              "label": "明光市人民医院官网",
+              "url": "https://www.mgsyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-quanjiao",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "全椒县",
+          "name": "全椒县人民医院（本部）",
+          "aliases": [
+            "全椒县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "全椒县属公立二级甲等综合医院（另设襄水东路999号东院区）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市全椒县襄河镇庄曹路999号",
+          "phone": "0550-5012705",
+          "coordinates": {
+            "lat": 32.0845,
+            "lng": 118.2682
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域常规成人ICU有创机械通气及胸痛卒中初筛完备；无ECMO与独立PICU。全椒紧邻南京浦口，极危重走沪陕高速约40分钟直达南京鼓楼医院江北国际医院或江苏省人民医院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "全椒县域24小时综合急诊与心脑血管急救初筛",
+            "稳控气道后约25分钟往滁州市一院或约40分钟直抵南京江北/主城三甲"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，极端危重患儿建议直抵滁州市一院儿童院区或南京市儿童医院"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "庄曹路本部与襄水东路东院区双院区未公开披露NICU与儿童有创呼吸机具体配属。",
+          "sources": [
+            {
+              "label": "全椒县人民医院官网",
+              "url": "https://www.qjxyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-laian",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "来安县",
+          "name": "来安县人民医院",
+          "aliases": [
+            "来安县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "来安县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市来安县新安镇健康路25号",
+          "phone": "0550-5612001",
+          "coordinates": {
+            "lat": 32.4485,
+            "lng": 118.4315
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域常规成人ICU呼吸支持与急救初筛；无ECMO与独立PICU，来安紧邻南京六合/浦口，极危重直连南京或南下滁州城区约25分钟。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "来安县域24小时综合急诊与常规成人住院救治",
+            "就近约25分钟转入滁州市一院或约45分钟转入南京三甲"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "公开信息对NICU及儿童专用呼吸机配置披露不足。",
+          "sources": [
+            {
+              "label": "医疗卫生机构公开名录",
+              "url": "https://www.engtis.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "cz-fengyang",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "凤阳县",
+          "name": "凤阳县人民医院（新院区）",
+          "aliases": [
+            "凤阳县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "凤阳县属公立二级甲等综合医院（按三级规模建设的新城区院区）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市凤阳县府城镇新城区子顺路288号",
+          "phone": "0550-6736999",
+          "coordinates": {
+            "lat": 32.8525,
+            "lng": 117.5612
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "按三级规模建设的新院区设成人ICU与新生儿救治，但公开登记仍为二甲且无ECMO与独立PICU；注意凤阳距蚌埠市三甲（蚌医一附院）车程仅约30分钟。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "凤阳县域24小时急诊、胸痛卒中初筛与成人ICU过渡",
+            "极危重可向西约30分钟直奔蚌医一附院或东南赴滁州/南京"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "新院区按三级规模新建但实际等级仍为二甲，且距蚌埠市区更近，危重跨市转诊勿忽略蚌医一附院路径。",
+          "sources": [
+            {
+              "label": "凤阳县人民医院官网",
+              "url": "https://www.fyrmyy.com"
+            },
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "cz-dingyuan",
+          "cityId": "chuzhou",
+          "cityName": "滁州市",
+          "district": "定远县",
+          "name": "定远县总医院（定远县人民医院）",
+          "aliases": [
+            "定远县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "定远县属公立二级甲等综合医院（由县人民医院与县中医院组建县总医院医共体）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省滁州市定远县定城镇幸福东路1号",
+          "phone": "0550-4809230",
+          "coordinates": {
+            "lat": 32.5238,
+            "lng": 117.6885
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "120急救0550-4922120，成人ICU有创呼吸支持与心脑初筛完备；无ECMO与独立PICU，定远南下合肥或北上蚌埠、东进滁州均可约1小时直达三甲。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "定远全县24小时急诊、创伤抢救与成人ICU稳定过渡",
+            "高危心脑血管及患儿向合肥/滁州/蚌埠三甲转诊前处置"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，儿童专用有创呼吸机及NICU分级未见公开明细"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "医共体组建后官网未细化各成员院区儿科与新生儿有创呼吸机配置。",
+          "sources": [
+            {
+              "label": "定远县总医院官网",
+              "url": "https://www.dyxzyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        }
+      ]
+    },
+    {
+      "cityId": "huainan",
+      "cityName": "淮南市",
+      "populationWan": 301.9,
+      "coverageTier": "L1",
+      "roleSummary": "皖中北煤电工业重镇，公立、国企改制非营利与纯营利性民营三类三级医院并存，商保核赔与身份辨识风险在皖中五市中最高。淮南市第一人民医院南区（山南院区）为全市公立三甲旗舰与成人ECMO主力；东方医院集团（民办非企业改制三甲）与朝阳医院（工商公司制营利性三乙）均属医保定点，但商业医疗险极易设限。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "合肥",
+          "travelTime": "商合杭高铁淮南南站/寿县站至合肥站/合肥南站最快约30至40分钟；高速约1小时15分钟",
+          "whenToUse": "低龄儿童ECMO、复杂罕见危重患儿、极端主动脉夹层及需纯公立省级三甲规避商保限制时",
+          "targetHospitals": [
+            "中国科学技术大学附属第一医院（总院/南区）",
+            "安徽医科大学第一附属医院（绩溪路本部/北区）",
+            "安徽省儿童医院（深圳路总院/望江路本院）"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "hn-yiyuan-south",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南市第一人民医院（南区）",
+          "aliases": [
+            "安徽理工大学第一附属医院山南院区",
+            "山南新院区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽省属高校直属公立三级甲等综合医院（安徽理工大学第一附属医院）现代化核心新院区。",
+          "commercialInsuranceNote": "纯正公立三甲普通部，符合所有商业医疗险条款，无改制或民营免责风险。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮南市田家庵区山南新区和畅街68号",
+          "phone": "0554-3322111",
+          "coordinates": {
+            "lat": 32.5835,
+            "lng": 117.0085
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "山南院区集中高标准急诊医学中心、EICU/ICU及成人ECMO/ECPR与PCI支持；全院设规范化PICU与NICU，但部分儿科病区在南区与淮滨路北区之间分置，危重患儿就诊前建议致电0554-3322111确认床位。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人极危重症抢救、ECPR体外心肺复苏及ECMO支持下冠脉介入",
+            "胸痛、卒中、多发创伤急救及PICU/NICU生命支持"
+          ],
+          "cannotDo": [
+            "极低龄婴幼儿独立ECMO团队与合肥省儿童医院仍有梯度，极重患儿可高铁约35分钟南下合肥"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "官方明确南区（和畅街68号）为急危重症与ECMO高地，建议明确区隔于淮滨路北区和洞山西路西区。",
+          "sources": [
+            {
+              "label": "安徽理工大学第一附属医院官网",
+              "url": "https://www.hnfph.com.cn"
+            },
+            {
+              "label": "淮南市人民政府报道",
+              "url": "https://www.huainan.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-yiyuan-north",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南市第一人民医院（北区）",
+          "aliases": [
+            "淮南市第一人民医院淮滨路老总院",
+            "安徽理工大学第一附属医院北区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "安徽理工大学第一附属医院（淮南市第一人民医院）老城区淮滨路院区。",
+          "commercialInsuranceNote": "纯正公立三甲普通部，符合绝大多数商业医疗险条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮南市田家庵区淮滨路203号",
+          "phone": "0554-3320706",
+          "coordinates": {
+            "lat": 32.6462,
+            "lng": 117.0118
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "保留老城区综合急诊、常规ICU及儿科/新生儿救治，但全院最新大型急危重症中心与ECMO/ECPR核心部署在山南新院区（南区）。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "田家庵老城区24小时急诊、心脑初筛与常规ICU/儿科住院救治",
+            "与山南南区一体化联动转运"
+          ],
+          "cannotDo": [
+            "成人ECMO高阶上机主要集中于南区，儿童PICU专用呼吸机在南北两区的实时值守分配未公开细表"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "集团一院多区中南北区重点急诊配置正逐步向南区倾斜，极危重成人心肺复苏建议直接前往和畅街68号南区。",
+          "sources": [
+            {
+              "label": "安徽理工大学第一附属医院官网",
+              "url": "https://www.hnfph.com.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-yiyuan-west",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南市第一人民医院（西区）",
+          "aliases": [
+            "原淮南铁路医院",
+            "安理工一附院西区"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮南市第一人民医院洞山西路西区（原淮南铁路医院并入）。",
+          "commercialInsuranceNote": "属于公立三甲医院分院区，一般符合商业医疗险公立条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮南市田家庵区洞山西路31号",
+          "phone": "0554-3322111",
+          "coordinates": {
+            "lat": 32.6255,
+            "lng": 116.9825
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "原铁路医院分院区承担常规门急诊、康复与专科分流，无独立PICU/NICU及ECMO急救；极危重须转南区或北区。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "常见急症初筛、普通住院及慢病康复诊疗"
+          ],
+          "cannotDo": [
+            "无ECMO、无PICU/NICU、非胸痛/卒中急救主战区"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "外加“淮南市第一人民医院”三甲牌子，实际硬件源自原铁路医院，不可与南区或北区重症抢救能力画等号。",
+          "sources": [
+            {
+              "label": "安徽理工大学第一附属医院官网",
+              "url": "https://www.hnfph.com.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-dongfang",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南东方医院集团总医院",
+          "aliases": [
+            "安徽理工大学附属东方医院",
+            "原淮南矿务局第三矿工医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "private_nonprofit_minfei",
+          "ownershipDetail": "2004年9月从原淮南矿业集团主辅分离改制剥离，在民政部门登记为“非营利性民办非企业单位（社会服务机构）”，属于社会办医民营医院集团主体，挂牌安徽理工大学附属东方医院。",
+          "commercialInsuranceNote": "高风险提示：医院属基本医保定点，但因已改制为民办非企业（非政府公立编制），部分仅承保“政府公立二级及以上医院”的百万医疗险或高端险可能拒赔或需核对保司特约名录，就医前务必联系保险公司核实！",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮南市田家庵区洞山老龙眼（金家岭路）",
+          "phone": "0554-6895999",
+          "coordinates": {
+            "lat": 32.6168,
+            "lng": 117.0185
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "官网明确总医院ICU配备ECMO、有创呼吸机及心肺高级生命支持，但高阶儿科独立PICU与儿童专用有创呼吸机配置未公开明细；另外集团下辖多家分院，ECMO核心在总院而非各矿区小分院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "24小时成人急诊、基本医保定点住院与总院成人ECMO/ICU生命支持",
+            "创伤、心脑血管及微创外科抢救"
+          ],
+          "cannotDo": [
+            "未明确公示独立儿童PICU能力；另注意集团内部各分院级别与设备差异很大，且商业医疗险需提前核验“非公立改制民办非企业”赔付资格"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "外挂“安徽理工大学附属医院”且保留原矿业集团历史声誉，但工商/民政法人实质为“改制后民办非企业单位”，极易被患者误认为纯公立三甲从而引发商保理赔纠纷；儿童PICU能力亦待核验。",
+          "sources": [
+            {
+              "label": "淮南东方医院集团官网",
+              "url": "https://www.hndfyy.com.cn"
+            },
+            {
+              "label": "淮南市门户网站报道",
+              "url": "https://www.huainannet.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-chaoyang",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南朝阳医院",
+          "aliases": [
+            "淮南朝阳医院管理有限公司"
+          ],
+          "category": "综合医院",
+          "level": "三乙",
+          "ownership": "private_forprofit",
+          "ownershipDetail": "1989年创办的民营综合医院，工商登记为“淮南朝阳医院管理有限公司”（有限责任公司，营利性医疗机构），安徽省较早获批的三级乙等民营综合医院。",
+          "commercialInsuranceNote": "极高商保风险：属于工商登记“营利性民营医院”！虽为淮南市首批基本医保定点医院，但市面上绝大多数百万医疗险、重疾住院津贴及惠民保对“营利性医疗机构/民营医院”明确免责不赔，商业保险患者极易面临全额自费或拒赔风险。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮南市田家庵区人民南路15号",
+          "phone": "0554-2688120",
+          "coordinates": {
+            "lat": 32.6315,
+            "lng": 117.0155
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": "unknown",
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设成人ICU与呼吸与危重症医学科，具备成人有创通气与常规微创心血管介入；无独立PICU及儿童有创呼吸机与ECMO公开实证。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "基础医保定点门急诊、常规成人ICU与心血管介入/肿瘤微创住院",
+            "田家庵城区常见成人急症收治"
+          ],
+          "cannotDo": [
+            "非公立三甲，不建议极危重儿童、ECMO需求或依赖百万医疗险理赔的重症患者作为首诊目的地"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "纯民营营利性有限责任公司控股运营，对外宣传侧重“三级综合医院”与医保定点，未在显眼处提示商业医疗险“营利性医院免责”风险，且儿科重症与ECMO能力不透明。",
+          "sources": [
+            {
+              "label": "企查查/天眼查工商登记",
+              "url": "https://www.tianyancha.com"
+            },
+            {
+              "label": "丁香园医院库",
+              "url": "https://www.dxy.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "hn-mch",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南市妇幼保健院",
+          "aliases": [
+            "淮南市儿童医院",
+            "淮南市第六人民医院"
+          ],
+          "category": "妇幼保健院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮南市属公立三级妇幼保健院，同时挂牌淮南市儿童医院、淮南市第六人民医院。",
+          "commercialInsuranceNote": "符合商业医疗险公立专科条款，但成人非妇幼急危重症不在此接诊。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省淮南市田家庵区山南新区水仙路东、民祥街南",
+          "phone": "0554-3622181",
+          "coordinates": {
+            "lat": 32.5782,
+            "lng": 116.9942
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": "unknown",
+            "nicu": true,
+            "adultIcu": false,
+            "pediatricEr24h": true,
+            "adultEr24h": false,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "none",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "官网明确重点新生儿科与NICU配备新生儿专用呼吸机等抢救设备；尽管挂牌“淮南市儿童医院”，但大龄儿童高阶PICU有创呼吸机与儿童ECMO尚未见常态化公开实证。",
+            "snakebiteAntivenom": "none"
+          },
+          "canDo": [
+            "24小时儿童门急诊、高危孕产妇产科急救与新生儿NICU呼吸机救治"
+          ],
+          "cannotDo": [
+            "不接诊成人创伤及心脑血管急救；无ECMO，极危重大龄患儿需对接紧邻的淮南市一院南区或高铁南下合肥省儿童医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "同时挂牌“淮南市儿童医院”，但实为妇幼保健体系核心，NICU较强而大龄患儿PICU有创通气与ECMO配置未公开细节。",
+          "sources": [
+            {
+              "label": "淮南市妇幼保健院官网",
+              "url": "https://www.hnfybjy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-tcm",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "田家庵区",
+          "name": "淮南市中医院（山南新院区）",
+          "aliases": [
+            "上海中医药大学附属曙光医院淮南医院"
+          ],
+          "category": "中医医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "淮南市属公立二级甲等中医医院（与上海曙光医院共建），另有田家庵区香港街185号老院区。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮南市田家庵区山南新区春晓街与洛河大道交叉口西北角",
+          "phone": "0554-3622845",
+          "coordinates": {
+            "lat": 32.5895,
+            "lng": 117.0225
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "二甲中医院以中西医结合急诊及慢性病康复为主，无独立PICU/NICU及儿童有创呼吸机与ECMO；急性极危重症请直奔相邻的淮南市一院南区。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "山南新区常规中西医结合急诊、骨伤与内科住院治疗"
+          ],
+          "cannotDo": [
+            "无ECMO、无PICU/NICU、非心肺脑极端危重症急救首选"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "新老院区并存且未公开成人ICU有创呼吸机独立救治规格。",
+          "sources": [
+            {
+              "label": "淮南市中医院官网",
+              "url": "https://www.0554zyy.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "hn-shouxian",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "寿县",
+          "name": "寿县人民医院",
+          "aliases": [
+            "寿县新城区人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "寿县属公立三级综合医院（近年由二甲晋升为三级综合医院）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省淮南市寿县寿春镇新城区东津大道与大顺路交叉口",
+          "phone": "0554-2766013",
+          "coordinates": {
+            "lat": 32.5565,
+            "lng": 116.8012
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "非工作时间总值班18365532222，县域三级综合医院成人ICU与新生儿救治完备；无ECMO与独立PICU，极危重可走寿县高铁站约30分钟南下合肥或向东进淮南市一院南区。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "寿县全县24小时急诊、心脑血管初筛及成人ICU生命支持",
+            "稳控后向淮南市一院南区或南下合肥三甲转诊"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，儿童专用呼吸机配置未公开细节"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "刚晋升三级综合医院，部分网络信息仍标为二甲；儿童专用有创呼吸机及夜间急救细分配置未明示。",
+          "sources": [
+            {
+              "label": "寿县人民医院官网",
+              "url": "https://www.sxxyy.com.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "hn-fengtai",
+          "cityId": "huainan",
+          "cityName": "淮南市",
+          "district": "凤台县",
+          "name": "凤台县人民医院",
+          "aliases": [
+            "凤台县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "凤台县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省淮南市凤台县刘集片区凤城大道西延与西韩路交叉口东南侧",
+          "phone": "0554-8882378",
+          "coordinates": {
+            "lat": 32.7125,
+            "lng": 116.7015
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "急诊科专线0554-8882378，设常规成人ICU有创呼吸支持；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "凤台县域24小时综合急诊、溶栓初筛与成人ICU过渡",
+            "沿淮快速通道向东转入淮南市一院南区或北区"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，极危重患儿与复杂心脏急症需直转淮南市区或合肥"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露NICU及儿童专用有创呼吸机配置情况。",
+          "sources": [
+            {
+              "label": "凤台县人民医院官网",
+              "url": "https://www.ftxrmyy.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        }
+      ]
+    },
+    {
+      "cityId": "xuancheng",
+      "cityName": "宣城市",
+      "populationWan": 246.3,
+      "coverageTier": "L1",
+      "roleSummary": "皖东南门户及皖南山区东翼，宣城市人民医院为全市唯一三甲综合核心（需明确区别于公立三级宣城市中心医院），且具备向北直通南京（约1小时）与向东南直通杭州（约1.5小时）的双跨省救命通道；广德/郎溪近苏浙，绩溪/泾县/旌德山区高发毒蛇咬伤且官方公布了抗蝮蛇与抗五步蛇毒血清定点储备点。",
+      "crossProvinceCorridors": [
+        {
+          "targetCity": "南京",
+          "travelTime": "合杭/宁安及商合杭等高铁至南京南站约50至70分钟；郎溪/宣州走高速约1.5小时",
+          "whenToUse": "低龄儿童ECMO、复杂先心及高难度神经/大血管外科，或郎溪、宣州向北就近出省转诊",
+          "targetHospitals": [
+            "南京鼓楼医院",
+            "南京市儿童医院",
+            "江苏省人民医院"
+          ]
+        },
+        {
+          "targetCity": "杭州",
+          "travelTime": "商合杭高铁宣城/广德/绩溪北至杭州东/杭州西最快约1至1.5小时；广德走杭长高速约1.5小时",
+          "whenToUse": "广德、宁国、绩溪等皖南东南部极危重患者（尤其浙大一院绩溪分院联动病例或极危重儿童），向东南直达杭州省级三甲",
+          "targetHospitals": [
+            "浙江大学医学院附属第一医院（庆春/总部余杭）",
+            "浙江大学医学院附属第二医院（解放路/滨江）",
+            "浙江大学医学院附属儿童医院（滨江/湖滨）"
+          ]
+        }
+      ],
+      "hospitals": [
+        {
+          "id": "xc-rmyy",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "宣州区",
+          "name": "宣城市人民医院",
+          "aliases": [
+            "皖南医学院附属宣城医院"
+          ],
+          "category": "综合医院",
+          "level": "三甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "宣城市属唯一公立三级甲等综合医院（皖南医学院附属宣城医院），市级突发事件医疗救援基地；老院址环城北路15号，主要运营与门诊位于大坝塘路51号。",
+          "commercialInsuranceNote": "符合绝大多数商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宣城市宣州区大坝塘路51号（老登记址环城北路15号）",
+          "phone": "0563-3033505",
+          "coordinates": {
+            "lat": 30.9497,
+            "lng": 118.7456
+          },
+          "coordinatePrecision": "exact",
+          "capabilities": {
+            "ecmoAdult": true,
+            "ecmoPediatric": "unknown",
+            "picu": true,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "confirmed",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "confirmed",
+            "ventilatorNote": "全院ICU、急诊科、PICU及NICU常规配备有创/无创呼吸机，并开展成人ECMO与体外循环支持；极低龄儿童独立ECMO频次未见官方明细，标为待核验。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "24小时成人及儿童危重症救治、成人ECMO及PICU/NICU生命支持",
+            "突发蛇伤抗蛇毒血清急诊救治（出发前电询总值班0563-3033505确认当日现货）",
+            "跨省直连南京鼓楼医院或杭州浙大系三甲双向转运"
+          ],
+          "cannotDo": [
+            "不可将市人民医院与“宣城市中心医院（佟公路117号）”混为一谈；极低龄儿童专门ECMO建议联动南京市儿童医院或浙大儿院"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "大坝塘路51号主院区与环城北路15号旧址在部分旧档案并存，且明确区别于公立三级宣城市中心医院。",
+          "sources": [
+            {
+              "label": "宣城市人民医院官网",
+              "url": "https://www.xcsyy.com"
+            },
+            {
+              "label": "宣城市人民政府网",
+              "url": "https://www.xuancheng.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-zxyy",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "宣州区",
+          "name": "宣城市中心医院",
+          "aliases": [
+            "原宣州区核心公立医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宣城市公立公益二类事业单位（据宣城市卫健委名录现核定为三级综合医院，部分旧平台仍标二甲），与宣城市人民医院并非同一家医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市宣州区佟公路117号",
+          "phone": "0563-2026116",
+          "coordinates": {
+            "lat": 30.9412,
+            "lng": 118.7585
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "具备成人ICU常规机械通气及门急诊急救，但无ECMO及高阶儿童PICU公开实证；极危重心肺衰竭及危重患儿请直奔大坝塘路51号宣城市人民医院。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "宣州城区常规24小时急诊、内科急救与普通住院治疗",
+            "急诊初筛后转入宣城市人民医院进一步高级救治"
+          ],
+          "cannotDo": [
+            "无ECMO与独立高阶PICU，极易被误以为就是三甲“宣城市人民医院”"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "民间与部分搜索引擎常将“宣城市中心医院”与“宣城市人民医院”混称，实际上两者地址（佟公路117号 vs 大坝塘路51号）、等级（三级 vs 三甲）及ECMO/PICU能力均不同。",
+          "sources": [
+            {
+              "label": "宣城市人民政府卫健名录",
+              "url": "https://www.xuancheng.gov.cn"
+            },
+            {
+              "label": "宣州区人民政府网",
+              "url": "https://www.xuanzhou.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-tcm",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "宣州区",
+          "name": "宣城市中医院",
+          "aliases": [
+            "宣城中医院"
+          ],
+          "category": "中医医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宣城市属公立非营利性二级中医医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市宣州区中山后路38号",
+          "phone": "0563-3025569",
+          "coordinates": {
+            "lat": 30.9448,
+            "lng": 118.7512
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "二级中医医院以中医骨伤、康复及慢病诊疗为主，无PICU/NICU与ECMO；夜间危重症请直奔宣城市人民医院（大坝塘路51号）。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "宣州城区常规中医门急诊、骨伤整复与康复住院"
+          ],
+          "cannotDo": [
+            "无ECMO、无PICU/NICU、非胸痛卒中急救中心（宣州区农村蛇伤防治站另设于望城岗新村）"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露夜间成人有创呼吸机值守上限。",
+          "sources": [
+            {
+              "label": "宣州区人民政府网",
+              "url": "https://www.xuanzhou.gov.cn"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "xc-guangde",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "广德市",
+          "name": "广德市人民医院",
+          "aliases": [
+            "广德县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "广德市属公立三级综合医院，位于皖苏浙三省交界。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宣城市广德市桃州镇桃州南路51号",
+          "phone": "0563-6022659",
+          "coordinates": {
+            "lat": 30.8885,
+            "lng": 119.4185
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域三级医院已建成胸痛中心与防治卒中中心，成人ICU与新生儿救治完备；无ECMO与独立PICU。广德东接湖州与杭州，危重患儿及极危重手术走杭长高速约1.5小时或商合杭高铁直奔杭州浙大系三甲反而快于回市区。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "广德市域胸痛、卒中与创伤急诊救治及成人ICU稳定",
+            "向东经高铁或杭长高速约1.5小时直奔杭州浙大一院/浙大二院/浙大儿院"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；当地蛇伤血清亦常联动广德市中医院（0563-6020120）及桃州镇定点蛇伤诊所，需先电话确认"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "未公开披露儿童专用有创呼吸机配置及医院内部实时抗蛇毒血清常备品种。",
+          "sources": [
+            {
+              "label": "广德市人民政府网",
+              "url": "https://www.guangde.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-ningguo",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "宁国市",
+          "name": "宁国市人民医院",
+          "aliases": [
+            "宁国市人民医院本部"
+          ],
+          "category": "综合医院",
+          "level": "三级",
+          "ownership": "public_gov",
+          "ownershipDetail": "宁国市属公立三级综合医院（分津河东路76号本部与西区）。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "critical_center",
+          "address": "安徽省宣城市宁国市西津街道津河东路76号",
+          "phone": "0563-4011386",
+          "coordinates": {
+            "lat": 30.6315,
+            "lng": 118.9835
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": true,
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "confirmed",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "县域三级医院设完善胸痛/卒中救治及成人ICU与新生儿支持；无ECMO与独立PICU。宁国山区蛇伤另可注意胡乐镇卫生院等官方公布储备点。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "宁国市域24小时综合急诊、胸痛卒中救治与成人ICU稳定",
+            "经宣桐/杭徽高速约1.5至2小时转入杭州或约45分钟进宣城市人民医院"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，出发前需电话确认本部（0563-4011386）与西区（0563-4019886）分科及血清库存"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "本部与西区双院区运行，未公开明确儿童专用有创呼吸机及抗蛇毒血清常备品种。",
+          "sources": [
+            {
+              "label": "宁国市人民医院官网",
+              "url": "https://www.ngsyy.com"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-langxi",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "郎溪县",
+          "name": "郎溪县人民医院",
+          "aliases": [
+            "郎溪县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "郎溪县属公立二级甲等综合医院，宣城市卫健委公布的抗蛇毒血清定点储备医院之一。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市郎溪县建平镇北大街65号",
+          "phone": "0563-7012599",
+          "coordinates": {
+            "lat": 31.1265,
+            "lng": 119.1765
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "急诊咨询专线0563-7012599，运行防治卒中中心、胸痛中心与成人ICU有创呼吸支持，并获官方公布储备抗蝮蛇毒血清；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "郎溪县域胸痛/卒中初筛、成人ICU稳定与抗蝮蛇毒血清定点抢救（出发前电询0563-7012599）",
+            "北上走宁宣高速约1小时15分钟直入南京高淳/主城三甲"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，非蝮蛇类（如五步蛇）抗毒血清需先核实或赴宣州/广德定点点"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "宣城市卫健委明确公布其储备抗蝮蛇毒血清，但儿童专用呼吸机与NICU精细分级未公开。",
+          "sources": [
+            {
+              "label": "郎溪县人民医院官网",
+              "url": "https://www.lxxrmyy.com"
+            },
+            {
+              "label": "宣城市人民政府/蛇伤血清定点公布",
+              "url": "https://www.xuancheng.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-jingxian",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "泾县",
+          "name": "泾县医院",
+          "aliases": [
+            "安徽省泾县医院",
+            "泾县人民医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "泾县属公立二级甲等综合医院，宣城市卫健委公布的抗蝮蛇与抗五步蛇毒血清双品类定点储备医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市泾县泾川镇桃花潭西路489号",
+          "phone": "0563-5033120",
+          "coordinates": {
+            "lat": 30.6925,
+            "lng": 118.4145
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "急诊专线0563-5033120，设胸痛中心、卒中中心与成人ICU呼吸支持，山区蛇伤经验丰富且官方公布储备抗蝮蛇与抗五步蛇毒血清；无ECMO与独立PICU。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "皖南山区毒蛇咬伤（抗蝮蛇毒血清+抗五步蛇毒血清）定点抢救",
+            "县域24小时急诊、胸痛卒中初筛与成人ICU生命支持"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，严重中毒休克或低龄儿童呼吸衰竭需快速转入宣城市人民医院或北上芜湖弋矶山医院"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "宣城市官方公布其同时储备抗蝮蛇毒与抗五步蛇毒血清；部分老地址仍注桃花潭中路116号，急诊主要位于桃花潭西路489号。",
+          "sources": [
+            {
+              "label": "安徽省泾县医院官网",
+              "url": "https://www.ahjxyy.com"
+            },
+            {
+              "label": "宣城市人民政府/蛇伤血清定点公布",
+              "url": "https://www.xuancheng.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-jixi",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "绩溪县",
+          "name": "绩溪县人民医院",
+          "aliases": [
+            "浙江大学医学院附属第一医院绩溪分院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_hospital_managed",
+          "ownershipDetail": "绩溪县属公立二级甲等综合医院，挂牌浙江大学医学院附属第一医院分院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市绩溪县华阳镇良安路110号",
+          "phone": "0563-8162164",
+          "coordinates": {
+            "lat": 30.0685,
+            "lng": 118.5945
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "设规范化胸痛中心与卒中中心及成人ICU通气支持；尽管挂牌浙大一院分院，但无独立ECMO与PICU，极危重经商合杭/杭黄高铁约1小时直通杭州浙大一院总部。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "皖南山区县域胸痛、卒中初筛与成人ICU过渡",
+            "通过浙大一院分院协作通道向杭州转诊极危重患者"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU；宣城市公布绩溪县蛇伤双血清储备点主要位于绩溪县中医院"
+          ],
+          "transparencyFlag": "discrepancy_warning",
+          "transparencyIssueDetail": "加挂“浙江大学医学院附属第一医院分院”牌子，实际硬件为县级二甲，无ECMO与PICU；抗蛇毒血清双品类定点在同城绩溪县中医院。",
+          "sources": [
+            {
+              "label": "百度百科/绩溪县人民医院",
+              "url": "https://www.baidu.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        },
+        {
+          "id": "xc-jixi-tcm",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "绩溪县",
+          "name": "绩溪县中医院",
+          "aliases": [
+            "绩溪县中医医院"
+          ],
+          "category": "中医医院",
+          "level": "二级",
+          "ownership": "public_gov",
+          "ownershipDetail": "绩溪县属公立二级中医医院，宣城市卫健委公布的皖南山区抗蝮蛇与抗五步蛇毒血清双品类定点储备机构。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "specialty_er",
+          "address": "安徽省宣城市绩溪县锦屏大道与中王路交界处",
+          "phone": "0563-8162120",
+          "coordinates": {
+            "lat": 30.0625,
+            "lng": 118.5825
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": false,
+            "adultIcu": "unknown",
+            "pediatricEr24h": false,
+            "adultEr24h": true,
+            "chestPainCenter": false,
+            "strokeCenter": false,
+            "traumaCenter": false,
+            "ventilatorAdultInvasive": "unknown",
+            "ventilatorPediatricInvasive": "none",
+            "ventilatorNeonatal": "none",
+            "ventilatorTransport": "none",
+            "ventilatorNote": "核心价值在于宣城市卫健委官方公布的抗蝮蛇与抗五步蛇毒血清定点储备点，非综合ICU/ECMO/PICU中心。",
+            "snakebiteAntivenom": "confirmed"
+          },
+          "canDo": [
+            "皖南山区（绩溪及周边）抗蝮蛇毒血清与抗五步蛇毒血清定点急诊注射（出发前拨120或院方电话核实库存）"
+          ],
+          "cannotDo": [
+            "无ECMO、无PICU/NICU，如遇神经毒呼吸肌麻痹或休克需急转绩溪县人民医院稳控气道并转杭州或黄山市"
+          ],
+          "transparencyFlag": "transparent_verified",
+          "transparencyIssueDetail": "官方蛇伤定点名单信息清晰，但常规重症机械通气及成人ICU配置未公开明细。",
+          "sources": [
+            {
+              "label": "宣城市人民政府/抗蛇毒血清定点公布",
+              "url": "https://www.xuancheng.gov.cn"
+            }
+          ],
+          "verificationLevel": "official"
+        },
+        {
+          "id": "xc-jingde",
+          "cityId": "xuancheng",
+          "cityName": "宣城市",
+          "district": "旌德县",
+          "name": "旌德县人民医院",
+          "aliases": [
+            "旌德县医院"
+          ],
+          "category": "综合医院",
+          "level": "二甲",
+          "ownership": "public_gov",
+          "ownershipDetail": "旌德县属公立二级甲等综合医院。",
+          "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+          "emergencyTier": "comprehensive_er",
+          "address": "安徽省宣城市旌德县旌阳镇城东北路后妃岭（和平路16号）",
+          "phone": "0563-8601059",
+          "coordinates": {
+            "lat": 30.2895,
+            "lng": 118.5445
+          },
+          "coordinatePrecision": "approx_district",
+          "capabilities": {
+            "ecmoAdult": false,
+            "ecmoPediatric": false,
+            "picu": false,
+            "nicu": "unknown",
+            "adultIcu": true,
+            "pediatricEr24h": true,
+            "adultEr24h": true,
+            "chestPainCenter": true,
+            "strokeCenter": true,
+            "traumaCenter": true,
+            "ventilatorAdultInvasive": "confirmed",
+            "ventilatorPediatricInvasive": "unknown",
+            "ventilatorNeonatal": "unknown",
+            "ventilatorTransport": "unknown",
+            "ventilatorNote": "皖南山区县域综合急救点，设成人ICU常规呼吸支持；无ECMO与独立PICU，山区蛇伤与极端危重须提前致电核实库存，或沿合福高铁旌德站快速转合肥/杭州/黄山。",
+            "snakebiteAntivenom": "unknown"
+          },
+          "canDo": [
+            "旌德山区24小时急诊、心脑创伤初筛及成人ICU稳定",
+            "依托合福高铁旌德站向北约1.5小时进合肥或向南赴黄山/杭州转诊"
+          ],
+          "cannotDo": [
+            "无ECMO与独立PICU，抗蛇毒血清未列在宣城市官方双品类公告主力点中，务必出发前致电120或0563-8601059核实"
+          ],
+          "transparencyFlag": "opaque_risk",
+          "transparencyIssueDetail": "未公开披露儿童专用呼吸机、NICU级别及抗蛇毒血清常备清单。",
+          "sources": [
+            {
+              "label": "旌德县人民医院官网",
+              "url": "https://www.ahjdyy.com"
+            }
+          ],
+          "verificationLevel": "public_report"
+        }
+      ]
+    }
+  ]
+}

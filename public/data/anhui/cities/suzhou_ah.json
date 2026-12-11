@@ -1,0 +1,610 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "suzhou_ah",
+  "cityName": "宿州市",
+  "region": "anhui-north",
+  "populationWan": 522.5,
+  "coverageTier": "L1",
+  "roleSummary": "皖北北翼门户与京沪高铁要冲，依托仅约18分钟的高铁直连优势构成“宿州至徐州极速跨省救命走廊”。市内形成双核：宿州市立医院（重点区分汴河中路南区与汴阳三路汴北儿童/妇幼院区）承担市级儿童PICU与NICU救治；皖北煤电集团总医院（国有企业办医三甲，非华润改制）公开确认常规开展成人ECMO，但在儿童ECMO与极危重儿科方面可优先直奔徐州或合肥。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "徐州",
+      "travelTime": "高铁最快约18分钟（宿州东站至徐州东站，每日数十班高密度开行）；萧县距徐州主城车程约30至45分钟",
+      "whenToUse": "儿童极危重需明确儿童ECMO或高阶PICU、严重复合创伤、疑难神经/心胸外科急症时，经“宿州至徐州18分钟走廊”跨省直达淮海经济区顶级医疗中心（尤其萧县、砀山患者直奔徐州远快于折返宿州或南下合肥）。",
+      "targetHospitals": [
+        "徐州医科大学附属医院（淮海西路99号）",
+        "徐州市中心医院",
+        "徐州市儿童医院（三甲儿童专科医院，云龙区和平路18号）"
+      ]
+    },
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约55至80分钟",
+      "whenToUse": "省内医保异地备案便利或需安徽省内省级定点专科协同救治时，沿京沪/合蚌高铁南下合肥。",
+      "targetHospitals": [
+        "安徽省儿童医院",
+        "中国科学技术大学附属第一医院（安徽省立医院）"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "sz-shili-south",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "宿州市立医院（南区/汴河中路总院）",
+      "aliases": [
+        "安徽医科大学附属宿州医院",
+        "宿州市立医院老院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "宿州市卫健委直属公立三级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宿州市埇桥区汴河中路299号",
+      "phone": "0557-3032120",
+      "coordinates": {
+        "lat": 33.638,
+        "lng": 116.976
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "市级公立三甲龙头，成人ICU与呼吸机完备；儿童危重症及新生儿救治核心逐步分流向汴北院区（北区），但公开资料未见本院常规独立大量开展ECMO的确切报道。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人综合急诊、胸痛、卒中及严重创伤救治",
+        "成人ICU有创机械通气与多学科抢救"
+      ],
+      "cannotDo": [
+        "高阶儿童危重症及妇幼专科集中于汴阳三路汴北院区，危重患儿家长务必确认目标院区",
+        "需明确ECMO生命支持时，本地可优先对比皖北煤电集团总医院或18分钟高铁直奔徐州"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "一院多区（南区与汴北新区）科室搬迁动态较快，且南区是否常态化独立开展ECMO在公开平台缺乏实证病例。",
+      "sources": [
+        {
+          "label": "丁香园（宿州市立医院）",
+          "url": "https://www.dxy.cn"
+        },
+        {
+          "label": "好大夫在线（宿州市立医院）",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-shili-bianbei",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "宿州市立医院（北区/汴北院区·儿童医院）",
+      "aliases": [
+        "宿州市立医院新区",
+        "宿州市儿童危重症及新生儿救治中心"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "宿州市属公立三甲医院新区院区（含儿童医院病房楼）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宿州市埇桥区汴阳三路616号（芒砀路汴北新区）",
+      "phone": "0557-3032120",
+      "coordinates": {
+        "lat": 33.668,
+        "lng": 116.974
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开报道确认该院区设宿州市儿童重症医学科（PICU）与新生儿救治中心（NICU），配备儿童有创呼吸机维持危重患儿呼吸支持；儿童ECMO开展边界尚未在公开资料中独立证实。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "宿州市级儿童重症（PICU）与危重新生儿（NICU）核心救治园区",
+        "24小时儿科急诊及儿童呼吸衰竭有创机械通气支持"
+      ],
+      "cannotDo": [
+        "与宿州市妇幼保健院共址同一园区，就医前须认准挂号科室归属",
+        "若患儿需ECMO体外生命支持，仍需跨省直转徐州市儿童医院/徐医附院或南下合肥"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "儿童急救核心在汴阳三路汴北院区，而非汴河中路南区；另与宿州市妇幼保健院合址办公，易造成入口混淆。",
+      "sources": [
+        {
+          "label": "宿州市立医院汴北院区公开报道",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-wanbei-general",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "皖北煤电集团总医院（蚌埠医科大学第三附属医院）",
+      "aliases": [
+        "皖北总院",
+        "蚌医三附院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "state_enterprise",
+      "ownershipDetail": "国有企业（皖北煤电集团）举办的非营利性三级甲等综合医院，目前仍隶属国企集团办医序列，并未整体并入华润医疗改制",
+      "commercialInsuranceNote": "属于公立/国企非营利性三级甲等医院普通部，绝大多数百万医疗险认可，但部分保单对“企业职工医院”表述敏感时建议提前向保险公司客服核对医院全称及登记号。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省宿州市埇桥区淮河西路125号",
+      "phone": "0557-3972666（门诊） / 96579（24小时服务热线）",
+      "coordinates": {
+        "lat": 33.643,
+        "lng": 116.96
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "重症医学体系（ICU、SICU、EICU、NICU）完备，配急救转运呼吸机及大量有创/无创呼吸机，并公开有多起成人心脏骤停、急性心衰VA-ECMO成功抢救病例；儿童独立PICU有创呼吸机及儿童ECMO尚未在公开渠道确认独立病例。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "宿州地区公开明确常规开展成人ECMO抢救的核心三甲医院",
+        "24小时成人综合急救、胸痛、卒中、创伤及新生儿NICU监护"
+      ],
+      "cannotDo": [
+        "勿误将其与华润健康旗下医院（如淮北矿工总医院）混淆，本院仍为皖北煤电国企办医体系",
+        "极端低龄儿童PICU与儿童ECMO请优先对照宿州市立医院汴北院区或高铁18分钟赴徐州市儿童医院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "国有企业医院背景易被误解为民营或已转制营利医院；成人ECMO实证清晰，但儿童PICU有创呼吸机边界未见充分公开披露。",
+      "sources": [
+        {
+          "label": "皖北煤电集团总医院官网",
+          "url": "https://www.bydsfy.com"
+        },
+        {
+          "label": "丁香园医院库",
+          "url": "https://www.dxy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "sz-first-peoples",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "宿州市第一人民医院（本部）",
+      "aliases": [
+        "皖北卫生职业学院附属医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "宿州市属公立三级/二级甲等综合医院（市级公立医院序列，注意与宿州市中医院严格区分）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市埇桥区银河一路26号（银河一路与淮海北路交汇处）",
+      "phone": "0557-3323021",
+      "coordinates": {
+        "lat": 33.651,
+        "lng": 116.982
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设卒中中心（综合）及急诊急救科室，配备常规成人呼吸机；公开渠道未证实独立儿童PICU、NICU高阶呼吸机及ECMO。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "宿州城区北部24小时常规综合急诊与卒中急救"
+      ],
+      "cannotDo": [
+        "部分老旧聚合平台将银河一路26号错误标为宿州市中医院，实际该址为宿州市第一人民医院本部",
+        "极危重成人ECMO或儿童PICU抢救应直奔皖北煤电集团总医院或宿州市立医院"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "第三方挂号/名录网站存在将“银河一路26号”与“宿州市中医院”混写的问题；且儿科与成人等级边界公开度低。",
+      "sources": [
+        {
+          "label": "国家临床医学中心医院档案",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-tcm",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "宿州市中医院",
+      "aliases": [
+        "宿州市中医医院"
+      ],
+      "category": "中医医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "宿州市属公立二级甲等中医医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市埇桥区西昌北路175号",
+      "phone": "0557-3023683",
+      "coordinates": {
+        "lat": 33.647,
+        "lng": 116.968
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": false,
+        "adultIcu": "unknown",
+        "pediatricEr24h": false,
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "以中医骨伤、脾胃、康复与常规中西医结合急诊为主，未证实独立儿童PICU、NICU及儿童有创呼吸机配置。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "常规成人急诊、中医特色治疗及慢性病住院康复"
+      ],
+      "cannotDo": [
+        "不承接极危重创伤、胸痛介入、ECMO或儿童PICU救治"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "与宿州市第一人民医院在部分线上搜索中地址常被混淆；ICU有创呼吸机台数与夜间急救能力未在公开渠道详细披露。",
+      "sources": [
+        {
+          "label": "好大夫在线（宿州市中医院）",
+          "url": "https://www.haodf.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-mch",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "埇桥区",
+      "name": "宿州市妇幼保健院",
+      "aliases": [
+        "宿州市妇幼保健计划生育服务中心"
+      ],
+      "category": "妇幼保健院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "宿州市属公立妇幼保健专科机构",
+      "commercialInsuranceNote": "符合公立二级专科普通部基础条款，常规分娩与保健项目除外。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省宿州市埇桥区汴阳三路616号（宿州市立医院北区/汴北院区院内）",
+      "phone": "0557-3032120（园区联动核实）",
+      "coordinates": {
+        "lat": 33.668,
+        "lng": 116.975
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": false,
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "已整体搬迁至宿州市立医院北区（汴北院区）院内开展妇产与新生儿业务，与市立医院儿科/NICU协同；不设成人综合ICU或成人有创呼吸机。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "孕产保健、分娩及新生儿专科救治（依托汴北院区平台）"
+      ],
+      "cannotDo": [
+        "不接诊成人胸痛、脑卒中及重度外伤"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "已整体搬迁进宿州市立医院汴北院区，老地址已不再作为核心业务院区，且对外公开独立急救座机不透明。",
+      "sources": [
+        {
+          "label": "新浪/搜狐宿州政务公开搬迁信息",
+          "url": "https://www.sohu.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-xiaoxian-peoples",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "萧县",
+      "name": "萧县人民医院",
+      "aliases": [
+        "萧县总医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "萧县属公立三级综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市萧县龙城镇健康路58号",
+      "phone": "0557-5022428 / 0557-5020316",
+      "coordinates": {
+        "lat": 34.186,
+        "lng": 116.945
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设胸痛中心、卒中中心与危重儿童和新生儿救治中心，配备成人及新生儿呼吸机；儿童独立PICU有创呼吸机边界及ECMO能力未证实，紧邻徐州可极速跨省转诊。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "萧县县域24小时综合急诊、胸痛、卒中及危重新生儿救治"
+      ],
+      "cannotDo": [
+        "萧县北接徐州市铜山区，若需ECMO或极危重儿童PICU，车程30至45分钟直奔徐医附院/徐州市儿童医院通常快于回宿州市区"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "存在老院区与新院区/凤城院区分工切换期，儿童有创呼吸机在非新生儿区配备情况需电话确认。",
+      "sources": [
+        {
+          "label": "萧县人民医院官网",
+          "url": "https://www.ahxxrmyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "sz-dangshan-peoples",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "砀山县",
+      "name": "砀山县人民医院",
+      "aliases": [
+        "砀山县总医院"
+      ],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "砀山县属公立二级甲等综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市砀山县健康路174号",
+      "phone": "0557-8037131",
+      "coordinates": {
+        "lat": 34.423,
+        "lng": 116.352
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设综合ICU及常规急救体系，具备成人呼吸机；独立儿童PICU、NICU专用呼吸机配置在公开渠道未见明示。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "安徽最北端砀山县域24小时综合急诊与成人ICU初稳救治"
+      ],
+      "cannotDo": [
+        "地处皖苏鲁豫交界，超出县域抢救能力时就近向江苏徐州或河南商丘三甲上转常优于远赴合肥"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "公开信息中对儿童PICU、新生儿NICU独立有创呼吸机配置及夜间儿科急诊明细披露较少。",
+      "sources": [
+        {
+          "label": "医联媒体医院公开档案",
+          "url": "https://www.yilianmeiti.com"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "sz-lingbi-peoples",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "灵璧县",
+      "name": "灵璧县人民医院",
+      "aliases": [
+        "灵璧县总医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "灵璧县属公立三级综合医院",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市灵璧县钟灵大道与虞姬大道交叉口西北角",
+      "phone": "0557-6022290",
+      "coordinates": {
+        "lat": 33.545,
+        "lng": 117.552
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设重症医学科（ICU）、急诊科与儿科，常规配备成人有创及无创呼吸机；独立儿童PICU、NICU呼吸机及ECMO需依托上级市属医院转诊。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "灵璧县域24小时综合急诊、心脑血管绿色通道与成人ICU监护"
+      ],
+      "cannotDo": [
+        "不具备ECMO能力，极端危重患儿建议初稳后上转宿州市立医院汴北院区或徐州市儿童医院"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "儿童专用有创呼吸机及NICU设备具体床位数未在医院公开渠道详细公布。",
+      "sources": [
+        {
+          "label": "灵璧县人民医院官网",
+          "url": "https://www.lbrmyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "sz-sixian-peoples",
+      "cityId": "suzhou_ah",
+      "cityName": "宿州市",
+      "district": "泗县",
+      "name": "泗县人民医院",
+      "aliases": [
+        "泗县总医院"
+      ],
+      "category": "综合医院",
+      "level": "三级",
+      "ownership": "public_gov",
+      "ownershipDetail": "泗县属公立综合医院（国家卫健委名录按三级综合建设，部分旧档案标二甲）",
+      "commercialInsuranceNote": "符合商业医疗险“二级及以上公立医院普通部”条款。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省宿州市泗县泗城西关大街29号",
+      "phone": "0557-7022396 / 0557-7020051",
+      "coordinates": {
+        "lat": 33.482,
+        "lng": 117.898
+      },
+      "coordinatePrecision": "exact",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设国家标准胸痛中心与二级医院卒中中心（开展冠脉介入等），配备成人ICU及呼吸机；不设ECMO，儿童专用有创呼吸机情况未公开确认。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "泗县县域24小时综合急诊、急性心梗冠脉介入及脑卒中抢救"
+      ],
+      "cannotDo": [
+        "需ECMO或高阶儿童PICU支持时，需转宿州市区、蚌埠（五河方向）或跨省至江苏徐州/宿迁"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "新旧等级（二甲与三级建设）表述并存，且独立儿科重症PICU/NICU设备明细透明度低。",
+      "sources": [
+        {
+          "label": "国家临床医学中心医院档案",
+          "url": "https://www.ncmi.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    }
+  ]
+}

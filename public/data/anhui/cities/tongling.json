@@ -1,0 +1,550 @@
+{
+  "generatedAt": "2026-12-11",
+  "cityId": "tongling",
+  "cityName": "铜陵市",
+  "region": "anhui-south",
+  "populationWan": 130.2,
+  "coverageTier": "L1",
+  "roleSummary": "皖中南沿江工业重镇，2016年行政区划调整后辖3区1县（含原属安庆的枞阳县）。市区危重症以铜陵市人民医院（含西湖院区，具备成人ECMO、PICU、NICU全链条）与铜陵市立医院（原铜陵有色职工总医院，纳入省抗蛇毒血清定点）为双核，铜陵市妇幼保健院补充NICU；枞阳县距铜陵市区跨江较远，危重需依托枞阳县人民医院初稳并评估就近转安庆或合肥。",
+  "crossProvinceCorridors": [
+    {
+      "targetCity": "合肥",
+      "travelTime": "高铁约39-50分钟（铜陵站/铜陵北站至合肥南站）",
+      "whenToUse": "儿童ECMO、罕见儿科心脏/神经重症手术及省内医保直结疑难转诊首选",
+      "targetHospitals": [
+        "中国科学技术大学附属第一医院（安徽省立医院）",
+        "安徽医科大学第一附属医院",
+        "安徽省儿童医院"
+      ]
+    },
+    {
+      "targetCity": "南京",
+      "travelTime": "高铁约56-80分钟（铜陵站至南京南站）",
+      "whenToUse": "跨省疑难成人心肺重症或需南京顶级专科中心协同手术时",
+      "targetHospitals": [
+        "江苏省人民医院",
+        "南京鼓楼医院",
+        "南京市儿童医院"
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "tl-rmyy-benbu",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市人民医院（本部）",
+      "aliases": [
+        "铜陵市一院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "铜陵市政府举办的公立三级甲等综合医院，皖中南地区急救与危重儿童救治中心。",
+      "commercialInsuranceNote": "政府办纯公立三甲，医保与商业医疗险认可度高。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省铜陵市铜官区笔架山路468号",
+      "phone": "0562-5838042",
+      "coordinates": {
+        "lat": 30.938,
+        "lng": 117.812
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": true,
+        "ecmoPediatric": "unknown",
+        "picu": true,
+        "nicu": true,
+        "adultIcu": true,
+        "pediatricEr24h": true,
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "官网明确证实常规开展VV/VA-ECMO与移动ICU转运，拥有铜陵市危重儿童救治中心（含PICU）与NICU，成人、儿童及新生儿有创呼吸机配置完备。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "24小时急救中心（0562-5838042）、成人VV/VA-ECMO及移动ICU转运",
+        "铜陵市危重儿童救治中心PICU与NICU机械通气",
+        "毒蛇咬伤及多发伤综合抢救（行前仍建议急诊电询当前血清库存型号）"
+      ],
+      "cannotDo": [
+        "儿童独立ECMO例数未公开单列，极危重婴幼儿体外生命支持需联动合肥安徽省儿童医院"
+      ],
+      "transparencyFlag": "transparent_verified",
+      "transparencyIssueDetail": "ECMO、移动ICU转运、PICU（市危重儿童救治中心）、NICU与抗蛇毒血清参与体系均在官方及医保平台获明确实证。",
+      "sources": [
+        {
+          "label": "铜陵市人民医院官网重症与儿科介绍",
+          "url": "https://www.tlsrmyy.cn"
+        },
+        {
+          "label": "铜陵市人民政府卫生健康公开信息",
+          "url": "https://www.tl.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-rmyy-xihu",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市人民医院（西湖院区）",
+      "aliases": [
+        "铜陵市人民医院新院区"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "铜陵市人民医院西湖新院区，公立三甲分院。",
+      "commercialInsuranceNote": "政府办公立三甲院区，医保及商业医疗险标准与本部一致。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省铜陵市铜官区翠湖四路以北、木鱼山大道以西",
+      "phone": "0562-5838240",
+      "coordinates": {
+        "lat": 30.946,
+        "lng": 117.868
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网列明西湖院区工作时间服务台，ECMO团队与PICU核心主力仍在笔架山路本部，极危重夜间抢救需经0562-5838042确认收治院区。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "东部城区综合急诊首诊与常规成人重症支持"
+      ],
+      "cannotDo": [
+        "不可默认西湖院区与本部同步全天候独立驻守ECMO及PICU团队"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "官方未单独拆分西湖院区与笔架山路本部的夜间急诊及儿童/成人ICU独立值守清单。",
+      "sources": [
+        {
+          "label": "铜陵市人民医院西湖院区公告",
+          "url": "https://www.tlsrmyy.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-shili",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市立医院",
+      "aliases": [
+        "皖南医学院附属铜陵医院",
+        "原铜陵有色金属集团公司职工总医院"
+      ],
+      "category": "综合医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "原铜陵有色职工总医院于2012年底整体移交铜陵市管理，2013年更名铜陵市立医院，现为市属公立三级甲等综合医院。",
+      "commercialInsuranceNote": "已于2012年底整体移交市属公立体系，非民营或现役国企直管医院，医保与商业医疗险认可度高。",
+      "emergencyTier": "critical_center",
+      "address": "安徽省铜陵市铜官区长江西路2999号",
+      "phone": "0562-2831737",
+      "coordinates": {
+        "lat": 30.931,
+        "lng": 117.785
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": "unknown",
+        "ecmoPediatric": "unknown",
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网明确其RICU与ICU配置数十台有创及无创呼吸机，并列入国家医保平台铜陵市抗蛇毒血清储备重点医院；ECMO及独立PICU未见明确公开披露。",
+        "snakebiteAntivenom": "confirmed"
+      },
+      "canDo": [
+        "成人RICU/ICU机械通气及胸痛、卒中、创伤中心急危重症救治",
+        "铜陵市区抗蛇毒血清核心定点救治（行前仍建议致电核实对应血清型号）"
+      ],
+      "cannotDo": [
+        "未公开证实ECMO与独立儿童PICU配置，极危重患儿及ECMO需求优先去铜陵市人民医院本部"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "RICU呼吸机数量与抗蛇毒血清定点均获实证，但独立PICU、儿童有创呼吸机及ECMO边界未公开单列。",
+      "sources": [
+        {
+          "label": "铜陵市立医院官网",
+          "url": "https://www.tlslyy.cn"
+        },
+        {
+          "label": "国家医保信息平台抗蛇毒血清定点记录",
+          "url": "https://www.nhsa.gov.cn"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-zyy-zongyuan",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市中医医院（总院）",
+      "aliases": [
+        "铜陵市中医院"
+      ],
+      "category": "中医医院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "铜陵市属公立三级甲等中医医院总院（另设长江路及南山院区）。",
+      "commercialInsuranceNote": "市属公立三甲中医院，医保与主流商保普遍认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省铜陵市铜官区太平湖路2299号",
+      "phone": "18956220866",
+      "coordinates": {
+        "lat": 30.922,
+        "lng": 117.835
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "提供24小时总值班18956220866，设有急诊及成人重症支持；不常规开展ECMO，儿童有创呼吸机未见公开披露。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "24小时成人急诊与中西医结合重症基础支持"
+      ],
+      "cannotDo": [
+        "不开展ECMO，儿童重症与高危创伤应优先前往铜陵市人民医院本部"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "总院与长江路/南山院区急诊边界及儿童有创呼吸机配置未公开单列。",
+      "sources": [
+        {
+          "label": "铜陵市中医医院官网",
+          "url": "https://www.tlszyyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-fuyou",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市妇幼保健院（铜陵市第四人民医院）",
+      "aliases": [
+        "铜陵市第四人民医院"
+      ],
+      "category": "妇幼保健院",
+      "level": "三甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "铜陵市属公立三级甲等妇幼保健院，挂牌铜陵市第四人民医院。",
+      "commercialInsuranceNote": "政府办公立三甲专科医院，医保及母婴/少儿商业保险普遍认可。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省铜陵市铜官区杨家山路98号",
+      "phone": "15105622626",
+      "coordinates": {
+        "lat": 30.941,
+        "lng": 117.819
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": true,
+        "adultIcu": false,
+        "pediatricEr24h": true,
+        "adultEr24h": false,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网证实设有新生儿科NICU（含新生儿呼吸机及早产儿抢救）；较大儿童独立PICU与儿童有创呼吸机在铜陵市主要归口铜陵市人民医院本部。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "新生儿窒息复苏、早产儿救治与NICU新生儿机械通气",
+        "危重孕产妇急救与儿科常见门急诊"
+      ],
+      "cannotDo": [
+        "不接诊成人心肺/外伤急重症，不具备ECMO能力",
+        "较大儿童需有创通气或PICU监护请前往铜陵市人民医院本部"
+      ],
+      "transparencyFlag": "discrepancy_warning",
+      "transparencyIssueDetail": "NICU已确认，但大龄儿童PICU与儿童专用有创呼吸机未见明确独立披露。",
+      "sources": [
+        {
+          "label": "铜陵市妇幼保健院官网",
+          "url": "https://www.tlfybj.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-zongyang",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "枞阳县",
+      "name": "枞阳县人民医院",
+      "aliases": [],
+      "category": "综合医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "枞阳县属公立二级甲等综合医院（枞阳县位于长江北岸，属铜陵市管辖）。",
+      "commercialInsuranceNote": "公立二甲综合医院，医保及主流商保通常认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省铜陵市枞阳县枞阳镇旗山路6号",
+      "phone": "0562-3211145",
+      "coordinates": {
+        "lat": 30.699,
+        "lng": 117.211
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "unknown",
+        "nicu": "unknown",
+        "adultIcu": true,
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": true,
+        "strokeCenter": true,
+        "traumaCenter": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "官网证实配置有创/无创呼吸机与高流量湿化治疗仪，提供24小时咨询电话0562-3211145；儿童PICU与独立儿童有创呼吸机未见公开确认。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "江北枞阳县24小时成人急诊、心脑血管急性期救治与呼吸稳定",
+        "危重症跨江转铜陵市区或安庆/合肥前插管稳态维持"
+      ],
+      "cannotDo": [
+        "无ECMO，独立儿童PICU与儿童有创呼吸机未确认"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "江北跨江转运耗时较长，且院方未公开披露独立儿科夜间有创机械通气能力与抗蛇毒血清常备型号。",
+      "sources": [
+        {
+          "label": "枞阳县人民医院官网",
+          "url": "https://www.zyxyy.com"
+        }
+      ],
+      "verificationLevel": "official"
+    },
+    {
+      "id": "tl-zongyang-zyy",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "枞阳县",
+      "name": "枞阳县中医院",
+      "aliases": [],
+      "category": "中医医院",
+      "level": "二甲",
+      "ownership": "public_gov",
+      "ownershipDetail": "枞阳县属公立二级甲等中医医院。",
+      "commercialInsuranceNote": "公立二甲中医院，医保定点，主流商保一般认可。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省铜陵市枞阳县枞阳镇长安路",
+      "phone": "0562-3211452",
+      "coordinates": {
+        "lat": 30.695,
+        "lng": 117.204
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "以中医特色为主的县级中医院，不独立承担儿童PICU或新生儿NICU有创通气。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "枞阳县域普通急诊首诊与中西医结合诊疗"
+      ],
+      "cannotDo": [
+        "不具备PICU、NICU及ECMO抢救条件，危重患者优先往枞阳县人民医院或上级三甲"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "未公开披露成人ICU有创呼吸机独立床位数量与夜间值班细节。",
+      "sources": [
+        {
+          "label": "铜陵市人民政府县域医疗公开名录",
+          "url": "https://www.tl.gov.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "tl-yian",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "义安区",
+      "name": "铜陵市义安区人民医院",
+      "aliases": [
+        "铜陵市中西医结合医院",
+        "原铜陵县人民医院"
+      ],
+      "category": "综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "义安区属公立二级综合医院，义安区紧密型医共体牵头医院。",
+      "commercialInsuranceNote": "公立二级医院，医保定点；投保商业医疗险需确认对二级综合医院的理赔要求。",
+      "emergencyTier": "comprehensive_er",
+      "address": "安徽省铜陵市义安区五松镇人民北路39号",
+      "phone": "0562-8810120",
+      "coordinates": {
+        "lat": 30.954,
+        "lng": 117.786
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "unknown",
+        "adultEr24h": true,
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "设24小时急救电话0562-8810120，危重成人及危重患儿常规联动上转铜陵市人民医院本部。",
+        "snakebiteAntivenom": "unknown"
+      },
+      "canDo": [
+        "义安区24小时基层急救首诊与向铜陵市区三甲转诊"
+      ],
+      "cannotDo": [
+        "无ECMO、无独立PICU与NICU有创机械通气能力"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "多块牌子并行且未公开详细披露ICU有创呼吸机配置规模。",
+      "sources": [
+        {
+          "label": "铜陵市中西医结合医院及市卫健公开信息",
+          "url": "https://www.tlszxyjhyy.cn"
+        }
+      ],
+      "verificationLevel": "public_report"
+    },
+    {
+      "id": "tl-eryuan",
+      "cityId": "tongling",
+      "cityName": "铜陵市",
+      "district": "铜官区",
+      "name": "铜陵市第二人民医院",
+      "aliases": [
+        "铜陵市传染病医院",
+        "铜陵市职业病防治院"
+      ],
+      "category": "专科/综合医院",
+      "level": "二级",
+      "ownership": "public_gov",
+      "ownershipDetail": "铜陵市属公立二级专科/综合医院（设石城大道南段西部院区及北京东路东部院区），承担传染病及职业病防治。",
+      "commercialInsuranceNote": "市属公立二级医院，医保定点；商业医疗险对二级医院住院需核对保单条款。",
+      "emergencyTier": "specialty_er",
+      "address": "安徽省铜陵市铜官区石城大道南段577号（西部院区）/ 北京东路1237号（东部院区）",
+      "phone": "17705628686",
+      "coordinates": {
+        "lat": 30.927,
+        "lng": 117.817
+      },
+      "coordinatePrecision": "approx_district",
+      "capabilities": {
+        "ecmoAdult": false,
+        "ecmoPediatric": false,
+        "picu": "none",
+        "nicu": "none",
+        "adultIcu": "unknown",
+        "pediatricEr24h": "none",
+        "adultEr24h": "unknown",
+        "chestPainCenter": false,
+        "strokeCenter": false,
+        "traumaCenter": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "传染病、职业病及康复定向收治医院，非普通胸痛/创伤或儿童急危重症首诊中心。",
+        "snakebiteAntivenom": "none"
+      },
+      "canDo": [
+        "法定传染病、结核及职业病救治（24小时总值班17705628686）"
+      ],
+      "cannotDo": [
+        "不承担普通急性创伤、心梗卒中及儿童危重症抢救"
+      ],
+      "transparencyFlag": "opaque_risk",
+      "transparencyIssueDetail": "东/西两院区夜间急救与呼吸机分工未明确公示，且易被非传染病急救患者误当作普通市级二院。",
+      "sources": [
+        {
+          "label": "铜陵市第二人民医院官网",
+          "url": "https://www.tl2y.com"
+        }
+      ],
+      "verificationLevel": "official"
+    }
+  ]
+}

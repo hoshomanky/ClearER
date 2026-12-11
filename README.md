@@ -21,24 +21,29 @@
 
 ---
 
-## 在线应用 7 大核心模块
+## 在线应用 8 大核心模块
 
 1. **急救与地图工作台**（`TriageWorkspace` + `HefeiMap`）
    - 6 档一键急救分诊模式：全部机构、儿童极危重（PICU / 儿童 ECMO）、新生儿 NICU、成人极危重、夜间 24h 儿科急诊、社区与基层；
+   - **呼吸机 4 层分级展示**：严格区分 `成人有创呼吸机`、`儿童专用有创呼吸机`、`新生儿 NICU 呼吸机` 与 `院前/转运呼吸机`（例如明确标注中科大附一院南区虽具成人有创呼吸机，但不设独立儿科急诊与儿童 PICU 呼吸机，儿童危重须直达庐江路总院）；
    - 基于 Leaflet + 自建合肥 9 区县及巢湖矢量底图，支持**标准底图 / 纯净区划图（离线可用）**切换，红色警示外环高亮 `opaque_risk`（信息不透明风险）机构、琥珀色虚线环标注 `discrepancy_warning`（口径不一致）机构，提供一键 `仅看信息不透明/口径冲突` 过滤；
-   - 详情抽屉内嵌 **WGS-84 → GCJ-02 坐标纠偏** 高德地图直达导航、一键拨号、能力矩阵（ECMO / PICU / NICU / ICU / 24h CT·检验·血库·手术）、能/不能做什么红线、商保理赔判断与纠错导出。
-2. **特种与夜间急诊红绿灯**（`SpecialtyNightView`）
-   - **夜间急诊（22:00–07:00）台账**：核查全市 42 个重点院区的 24h 成人/儿科急诊、CT、检验、血库、急诊手术开放边界，揭示 5 大夜间错跑陷阱；
+   - 详情抽屉内嵌 **WGS-84 → GCJ-02 坐标纠偏** 高德地图直达导航、一键拨号、能力矩阵（ECMO / PICU / NICU / ICU / 4 层呼吸机 / 24h CT·检验·血库·手术）、能/不能做什么红线、商保理赔判断与纠错导出。
+2. **安徽全省 16 市 L1 救命网**（`AnhuiProvinceView`）
+   - 点亮安徽全部 16 个地级市（合肥 L3 全量 254 家 + 其余 15 市 163 家 L1 核心救命院区，全省合计 198 家 L1 核心院区），支持 `public/data/` 按需动态分片加载（`registry.json`、`anhui/province-l1.json` 及 16 市独立分片 `anhui/cities/<cityId>.json`）；
+   - 交互式安徽 16 市矢量地图叠加 **4 条跨省救命走廊**（马鞍山/滁州/宣城往南京、黄山/宣城南往杭州、宿州/淮北往徐州、安庆西/六安西往武汉），支持按 L1 全量、儿童有创呼吸机/PICU、ECMO、抗蛇毒血清及信息不透明风险筛选；
+   - 展示各市 L1 医院的呼吸机 4 层配置、蛇伤血清、商保提示与跨省转诊建议，并附 16 市 L1/L2/L3 点亮进度与 GitHub `01-claim-city.yml` 认领入口。
+3. **特种与夜间急诊红绿灯**（`SpecialtyNightView`）
+   - **夜间急诊（22:00-07:00）台账**：核查全市 42 个重点院区的 24h 成人/儿科急诊、CT、检验、血库、急诊手术开放边界，揭示 5 大夜间错跑陷阱；
    - **6 类特种专科急救定点**（46 条）：小儿外科/小儿骨科/儿童气道异物 24h 支气管镜、20 组官方犬伤门诊（含 24h 与非 24h 时段区分）、抗蛇毒血清定点、急性中毒血液灌流与高压氧舱、重度烧伤、公共 AED 官方查询入口。
-3. **全城 254 家机构总名录**（`DirectoryView`）
+4. **全城 254 家机构总名录**（`DirectoryView`）
    - 覆盖合肥全部 9 大城区/功能区及四县一市（133 家医院 + 121 家社区/乡镇机构），顶部展示各区社区医院公私结构对比表，支持按区县、类别、举办性质、商保理赔层级、信息透明度与核验等级多维过滤并一键导出 **JSON / CSV**。
-4. **避坑与商保政策指南**（`PolicyTrapsView`）
+5. **避坑与商保政策指南**（`PolicyTrapsView`）
    - 系统解析公立医院公益二类“自负盈亏/独立核算”与托管法人切割、蜀山区 vs 包河区及各区社区医院公私体制差异、商保 3 大拒赔坑、合肥医保 5 大规则坑、120 vs 96560 非急救转运 vs 黑救护车辨别，并提供**1 分钟核查话术一键复制**与官方核验直链。
-5. **临床医生视角自救科普**（`ClinicianGuideView`）
+6. **临床医生视角自救科普**（`ClinicianGuideView`）
    - 儿童致命红旗征（暴发性心肌炎早期伪装、WHO 分龄呼吸增快阈值、CRT 毛细血管再充盈测试、热性惊厥红线）、急诊 4 级四区预检分诊与 15 秒汇报话术、真急救 5 大后台配套、儿科内外专科切割、可勾选的“转院救命资料包 4 件套”、知情同意 3 问及黄金 4 分钟家庭急救操作禁忌（`<1岁` / `≥1岁` 海姆立克、CPR+AED、烧烫伤“冲脱泡盖送”）。
-6. **家庭专属急救备忘卡生成器**（`FamilyCardView`）
+7. **家庭专属急救备忘卡生成器**（`FamilyCardView`）
    - 输入所在区县、家庭成员情况、商保配置与门牌地址，自动匹配就近及终极兜底医院，生成可 **A4 打印（`@media print`）** 或一键复制微信保存的家庭急救备忘卡。
-7. **全国前 20 重点城市与合肥医疗横向对比**（`CityBenchmarkView`）
+8. **全国前 20 重点城市与合肥医疗横向对比**（`CityBenchmarkView`）
    - 基于 2024 年各市统计/卫健公报及复旦版《中国医院综合排行榜》（2023 年度五级分档版），横向对比全国前 20 重点城市与合肥的“经济位次 vs 医疗位次剪刀差”，配备**双城直面对比器**、合肥 vs 深圳 vs 苏州追赶路径对比及高铁 2 小时跨省转诊圈与异地医保备案实操。
 
 ---
@@ -63,6 +68,11 @@
   - [10b - 合肥医疗机构临床能力与夜间急诊透明度补充核查报告](./research/10b-capabilities-night-audit.md)
   - [11 - 全国前 20 重点城市与合肥医疗水平横向对比调研报告](./research/11-china-top20-cities-medical-benchmark.md)
   - [12 - 合肥医疗资源透明度深度调查长文报告](./research/12-hefei-medical-investigative-report.md)
+  - [13 - 安徽省 16 地市 L1 救命网与呼吸机分层专题报告](./research/13-anhui-province-l1-network.md)
+- **皖北 / 皖中 / 皖南 L1 区域调研档案**：
+  - [皖北 5 市（蚌埠、阜阳、宿州、淮北、亳州）](./research/provinces/anhui-north-l1.md)
+  - [皖中及东西 5 市（安庆、六安、滁州、淮南、宣城）](./research/provinces/anhui-central-l1.md)
+  - [皖南 5 市（芜湖、马鞍山、铜陵、池州、黄山）](./research/provinces/anhui-south-l1.md)
 - **分片区域详细档案**：
   - [蜀山区 / 政务区 / 高新区 / 经开区](./research/districts/01-shushan-gaoxin-jingkai.md)
   - [包河区 / 滨湖新区 / 瑶海区 / 新站区](./research/districts/02-baohe-yaohai-xinzhan.md)
@@ -75,6 +85,8 @@
 - [`specialty-emergency-points.json`](./research/data/specialty-emergency-points.json) — 6 类特种专科急救定点（46 条）
 - [`audit-ownership.json`](./research/data/audit-ownership.json) & [`audit-capabilities.json`](./research/data/audit-capabilities.json) — 透明度审计与口径冲突专项数据
 - [`top20-cities-medical.json`](./research/data/top20-cities-medical.json) — 全国 20 城医疗水平对比数据集
+- [`research/data/anhui/`](./research/data/anhui/) — 皖北/皖中/皖南 15 地市 L1 核心救命医院原始核验数据
+- `public/data/` 按需分片架构：构建时自动静态发布 `registry.json`（16 市目录）、`anhui/province-l1.json`（全省 198 家 L1 核心院区与 4 条跨省走廊）及 `anhui/cities/<cityId>.json`（16 个地级市独立分片），前端按用户点击按需异步拉取，避免一次性打包全量省域数据。
 
 ---
 

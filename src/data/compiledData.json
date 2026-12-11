@@ -198,7 +198,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安医大一附院绩溪路本部配备成人多学科 ICU 有创呼吸机、独立 PICU 儿童专用有创呼吸机（含低龄患儿 ECMO 支持）及 NICU 新生儿呼吸机。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -283,7 +289,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -352,6 +364,14 @@
       "cannotDo": [
         "非省级儿童危重症ECMO/PICU中心；极端心肺复苏或创伤极危重需联动或直奔安医大一附院/中科大附一院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
       "nightPediatricEr24h": "needs_phone_check",
@@ -423,7 +443,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -494,7 +520,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "安徽省胸科医院配备胸心外科与呼吸 ICU 成人有创呼吸机及呼吸 ECMO 支持；无儿童 PICU 呼吸机，不接收普通社会综合急救。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": true,
@@ -555,6 +587,14 @@
       "cannotDo": [
         "不具备心梗、脑卒中、严重外伤、外科手术及综合ICU/ECMO等躯体危重症抢救能力（自伤/中毒伴生命体征不稳先送综合医院急诊抢救）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
       "nightPediatricEr24h": false,
@@ -621,7 +661,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "西区（安徽省肿瘤医院）配备成人肿瘤重症监护室有创呼吸机，不设综合社会急诊及儿科/新生儿 PICU 呼吸机。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": true,
@@ -697,7 +743,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": true,
@@ -773,7 +825,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "needs_phone_check",
       "nightAdultEr24h": "needs_phone_check",
@@ -846,7 +904,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "三里庵西区不设 PICU 与住院有创呼吸机急救单元，儿童呼吸衰竭请直奔望江东路本院或深圳路总院。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "needs_phone_check",
       "nightAdultEr24h": false,
@@ -932,7 +996,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -997,6 +1067,14 @@
       "cannotDo": [
         "极危重ECMO、PICU及复杂多发创伤抢救能力不可与市一院滨湖/淮河路主院区等同"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "nightStatus": "needs_phone_check",
       "nightAdultEr24h": "needs_phone_check",
       "nightPediatricEr24h": "needs_phone_check",
@@ -1053,6 +1131,14 @@
       "cannotDo": [
         "无综合内科、外科、儿科急诊与抢救室，非综合急救医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.859386,
         "lng": 117.230687
@@ -1094,6 +1180,14 @@
       "cannotDo": [
         "无综合急诊、ICU或非眼科疾病救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.851536,
         "lng": 117.214564
@@ -1135,6 +1229,14 @@
       "cannotDo": [
         "无ECMO、PICU或高级别胸痛/卒中急救中心认证，极危重症勿在此耽搁"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "环评公示披露原安徽省红十字会医院已于 2026 年 4 月停业，无法提供任何急诊或呼吸机支持。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.847771,
         "lng": 117.234886
@@ -1190,6 +1292,14 @@
       "cannotDo": [
         "无ECMO、PICU、成人重症ICU抢救或胸痛/卒中急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.863524,
         "lng": 117.221693
@@ -1232,6 +1342,14 @@
       "cannotDo": [
         "无危重孕产妇/危重新生儿抢救中心资质，无ECMO/PICU或大型综合急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.84281,
         "lng": 117.218694
@@ -1274,6 +1392,14 @@
       "cannotDo": [
         "无24小时综合危重症急救、无ICU/ECMO/PICU能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.857334,
         "lng": 117.238682
@@ -1320,6 +1446,14 @@
       "cannotDo": [
         "仅限口腔诊疗，无全身急诊抢救或综合医疗能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.858079,
         "lng": 117.210766
@@ -1357,6 +1491,14 @@
       "cannotDo": [
         "仅限口腔专科，无全身急救或住院抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.840674,
         "lng": 117.231862
@@ -1397,6 +1539,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或24小时胸痛/卒中/重大外伤手术抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.8668,
         "lng": 117.230071
@@ -1453,7 +1603,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.856978,
@@ -1503,6 +1659,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或24小时急危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.845594,
         "lng": 117.209717
@@ -1558,6 +1722,14 @@
       "cannotDo": [
         "无急危重症抢救室、无ICU/PICU/ECMO；危重急症请直奔近邻的安医大一附院或901医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.84976,
         "lng": 117.242928
@@ -1612,6 +1784,14 @@
       "cannotDo": [
         "无ECMO、ICU、PICU或24小时重型创伤抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.866289,
         "lng": 117.214059
@@ -1662,6 +1842,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或急危重症手术抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.836569,
         "lng": 117.222472
@@ -1721,6 +1909,14 @@
       "cannotDo": [
         "虽加挂市三院南七分院牌子，但无ECMO、PICU或24小时重型抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.864183,
         "lng": 117.240518
@@ -1772,6 +1968,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或大型急救中心能力，急危重症请直奔相邻的安医大一附院高新院区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.853832,
         "lng": 117.204118
@@ -1813,6 +2017,14 @@
       "cannotDo": [
         "无ECMO、PICU或心梗/卒中/重大复合创伤急诊手术抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.840255,
         "lng": 117.240232
@@ -1863,7 +2075,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.840006,
@@ -1906,6 +2124,14 @@
       "cannotDo": [
         "无急救抢救、手术或重症监护能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.871776,
         "lng": 117.223981
@@ -1943,6 +2169,14 @@
       "cannotDo": [
         "无急危重症救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.838382,
         "lng": 117.210507
@@ -1980,6 +2214,14 @@
       "cannotDo": [
         "无急救抢救与住院能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.855718,
         "lng": 117.247959
@@ -2026,6 +2268,14 @@
       "cannotDo": [
         "无急危重症救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.86457,
         "lng": 117.205547
@@ -2072,6 +2322,14 @@
       "cannotDo": [
         "无急诊抢救或住院能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.833076,
         "lng": 117.230316
@@ -2109,6 +2367,14 @@
       "cannotDo": [
         "无急诊抢救或ICU/住院能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.871283,
         "lng": 117.237295
@@ -2164,7 +2430,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "南区具备成人有创/无创呼吸机与心外/神外/综合 ICU，但不设独立儿科急诊与儿童 PICU 呼吸机，儿童危重请去庐江路总院。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_adult_only",
       "nightAdultEr24h": true,
@@ -2225,6 +2497,14 @@
       "cannotDo": [
         "无24小时急诊抢救室、无住院床位、无手术与ICU能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.8153,
         "lng": 117.239478
@@ -2263,6 +2543,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或24小时胸痛/卒中急救能力；周边急危重应直奔近邻的中科大附一院南区（天鹅湖路1号）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.81974,
         "lng": 117.229281
@@ -2318,6 +2606,14 @@
       "cannotDo": [
         "无ECMO、ICU、PICU或24小时急危重症抢救通道"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.806847,
         "lng": 117.235875
@@ -2380,7 +2676,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -2465,7 +2767,13 @@
         "chestPainCenter": true,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "心血管专科 ICU/CCU 配备成人有创呼吸机与心脏 ECMO；不接诊儿科及儿童呼吸危重症，夜间急诊边界待核。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "needs_phone_check",
       "nightAdultEr24h": false,
@@ -2563,7 +2871,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "官网仅提及综合内科下配呼吸机等监护设备，未公示独立 PICU 资质、有创呼吸机台数与夜间 24 小时抢救值班边界，危重患儿切勿盲目前往。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "needs_phone_check",
       "nightAdultEr24h": false,
@@ -2653,6 +2967,14 @@
       "cannotDo": [
         "名称虽挂“安徽医科大学”，但不是综合医院或公立三甲；无综合急诊与全身抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.8371,
         "lng": 117.165531
@@ -2700,6 +3022,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或24小时重型急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.843179,
         "lng": 117.151569
@@ -2743,6 +3073,14 @@
       "cannotDo": [
         "无ECMO、ICU、PICU或24小时急危重症手术抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.825526,
         "lng": 117.160599
@@ -2796,7 +3134,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.816839,
@@ -2853,6 +3197,14 @@
       "cannotDo": [
         "无ECMO、ICU、PICU或急危重症外科急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.84801,
         "lng": 117.16927
@@ -2904,6 +3256,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或24小时重型急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.834385,
         "lng": 117.141287
@@ -2961,7 +3321,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安医大二附院芙蓉路院区明确设置成人 ICU、独立 PICU（儿童有创呼吸机）及 NICU，并配重症转运呼吸机；低龄儿童 ECMO 常规开展能力待进一步官方公示。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -3035,6 +3401,14 @@
       "cannotDo": [
         "无ECMO、PICU或心梗/脑卒中高级综合救治中心能力，内科危重症请往紧邻的安医大二附院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.7876,
         "lng": 117.217449
@@ -3077,6 +3451,14 @@
       "cannotDo": [
         "无综合内科、儿科急救、ICU或ECMO抢救能力；多发重伤伴休克直奔安医大二附院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.792309,
         "lng": 117.206634
@@ -3118,6 +3500,14 @@
       "cannotDo": [
         "无急危重症抢救、ICU或ECMO能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.778634,
         "lng": 117.213628
@@ -3170,7 +3560,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.78299,
@@ -3213,6 +3609,14 @@
       "cannotDo": [
         "无ICU、PICU或ECMO救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.796051,
         "lng": 117.220345
@@ -3254,6 +3658,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或大型急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.785497,
         "lng": 117.19867
@@ -3295,6 +3707,14 @@
       "cannotDo": [
         "无危重症抢救能力；危重症请直奔相邻芙蓉路678号安医大二附院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.780435,
         "lng": 117.225991
@@ -3336,6 +3756,14 @@
       "cannotDo": [
         "无ICU、PICU或ECMO急救抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.801615,
         "lng": 117.208254
@@ -3377,6 +3805,14 @@
       "cannotDo": [
         "无ECMO、ICU、PICU或导管室能力，急性胸痛确诊后须立即120向上转运"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.773766,
         "lng": 117.204222
@@ -3418,6 +3854,14 @@
       "cannotDo": [
         "无ICU、PICU、ECMO或大型手术抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.793293,
         "lng": 117.231094
@@ -3480,7 +3924,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "国家儿童区域医疗中心及安徽省儿童/新生儿急救中心，常规配备儿童与新生儿专用有创呼吸机、PICU/NICU 及携带呼吸机与 ECMO 的移动 ICU 转运车；不接诊成人。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -3565,7 +4015,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "感染病院按重大传染病定点医院规范配备成人 ICU 有创呼吸机与 ECMO；无儿科 PICU 呼吸机，22:00-07:00 接诊规则未在官网明示。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": "needs_phone_check",
@@ -3653,7 +4109,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "望江路院区自 2026 年 7 月起升级改造期间全面停诊所有医疗服务，急诊与重症呼吸机支持已分流至上海路院区。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_closed_at_night",
       "nightAdultEr24h": false,
@@ -3742,7 +4204,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_adult_only",
       "nightAdultEr24h": true,
@@ -3811,6 +4279,14 @@
         "非三甲重症急救中心，无ECMO及大规模高级别ICU综合救治能力",
         "突发心梗PCI急诊介入、急性脑卒中取栓及严重多发伤建议直奔相邻市三院或省立医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.8192,
         "lng": 117.288247
@@ -3854,6 +4330,14 @@
         "非公立医院，常规商保大概率拒赔（除非合同明确列入合作医院名单）",
         "高危极重创伤或需省内顶级ECMO多学科联合救治时仍建议由120对接省立/安医大一附院/市一院滨湖院区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.822915,
         "lng": 117.279714
@@ -3910,7 +4394,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
       },
       "coordinates": {
         "lat": 31.831456,
@@ -3959,6 +4449,14 @@
         "非公立医院，绝大多数商保不赔",
         "无胸痛/卒中中心、无ICU与危重症抢救能力，急危重症勿前往"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.812127,
         "lng": 117.285233
@@ -4002,6 +4500,14 @@
         "非公立医院，常规商业医疗险大概率不予报销",
         "非急诊急救医院，无胸痛、卒中、创伤及危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.825867,
         "lng": 117.290532
@@ -4044,6 +4550,14 @@
         "非公立医院，商保常规不赔",
         "不具备急诊抢救、ICU及综合外科手术能力，切勿用于急性疾病急救"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.817541,
         "lng": 117.273431
@@ -4085,6 +4599,14 @@
         "非公立医院，常规商保不赔",
         "非综合医院，无全科急诊、脑外伤或复杂颌面颅底创伤抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.813547,
         "lng": 117.294986
@@ -4127,6 +4649,14 @@
         "营利性民营医院，商保常规不赔",
         "不具备综合急诊抢救及严重复合眼眶颅脑外伤手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.830257,
         "lng": 117.280993
@@ -4167,6 +4697,14 @@
         "非公立医院，商保常规不赔",
         "急性消化道大出血休克、急性腹痛（疑似穿孔/梗阻/胰腺炎重症）请直奔三甲综合急诊，切勿在专科医院延误"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.808286,
         "lng": 117.277811
@@ -4209,6 +4747,14 @@
         "非公立医院，商保常规不赔",
         "不具备综合急诊、危重出血休克及多脏器抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.823691,
         "lng": 117.299012
@@ -4249,6 +4795,14 @@
         "非公立医院，商保不赔",
         "无颌面大创伤抢救、全身麻醉重症监护及综合急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.824481,
         "lng": 117.269403
@@ -4289,6 +4843,14 @@
         "非疾病急救机构，医保基本不覆盖且商保明确拒赔",
         "严禁用于任何急症、外伤急救"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.80602,
         "lng": 117.291778
@@ -4327,6 +4889,14 @@
         "非公立医院，商保常规不赔",
         "无综合急诊急救与ICU能力；如遇急性泌尿系大出血、睾丸扭转、高热脓毒症请直奔公立三甲急诊"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.833731,
         "lng": 117.289878
@@ -4365,6 +4935,14 @@
         "非公立综合医院，商保不赔",
         "无急诊、抢救及住院重症监护能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.811239,
         "lng": 117.26829
@@ -4403,6 +4981,14 @@
         "主要面向本校师生及特定校园医疗服务，非全面对外大型医院",
         "无ICU、无胸痛/卒中急救中心，突发危重症直接拨打120转安医大一附院或市三院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.815657,
         "lng": 117.303516
@@ -4443,6 +5029,14 @@
         "无急诊抢救室、无ICU/PICU、无24小时外科/儿科急诊手术",
         "突发胸痛、卒中、严重外伤及儿童高热惊厥休克严禁在此停留"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.833189,
         "lng": 117.272895
@@ -4486,6 +5080,14 @@
         "无危重症抢救、ICU及24小时综合急诊手术能力",
         "突发胸痛、卒中、高热惊厥等急救请直奔市三院或省立医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.801667,
         "lng": 117.281819
@@ -4556,7 +5158,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.829486,
@@ -4610,6 +5218,14 @@
         "无ICU、无急诊抢救室、无24小时外科/儿科急诊手术",
         "急危重症严禁在此硬扛"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.830956,
         "lng": 117.300959
@@ -4652,6 +5268,14 @@
       "cannotDo": [
         "无急危重症抢救室与ICU，夜间无综合急诊手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.819976,
         "lng": 117.262351
@@ -4693,6 +5317,14 @@
       "cannotDo": [
         "仅为基础诊察站点，无住院、无急诊抢救、无影像/血库能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.805575,
         "lng": 117.300656
@@ -4732,6 +5364,14 @@
       "cannotDo": [
         "虽挂牌“市三院城市医疗集团同安分院”，但本体仍为一级社区中心，无ICU及24小时大型急救能力，理赔按一级基层机构认定"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.839009,
         "lng": 117.283419
@@ -4773,6 +5413,14 @@
       "cannotDo": [
         "无ICU、无急诊抢救及24小时综合外科急诊能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.803589,
         "lng": 117.269128
@@ -4816,6 +5464,14 @@
       "cannotDo": [
         "无危重症抢救、ICU及大型手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.821977,
         "lng": 117.308851
@@ -4858,6 +5514,14 @@
       "cannotDo": [
         "无危重症抢救、ICU及大型急诊手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.831366,
         "lng": 117.263867
@@ -4916,7 +5580,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -5007,7 +5677,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -5078,7 +5754,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_closed_at_night",
       "nightAdultEr24h": false,
@@ -5135,6 +5817,14 @@
       "cannotDo": [
         "无ICU、无急诊抢救室、无24小时外科/儿科急诊手术"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.7336,
         "lng": 117.296709
@@ -5187,7 +5877,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.746948,
@@ -5234,6 +5930,14 @@
       "cannotDo": [
         "设于写字楼/配套楼层，无急诊抢救室、无ICU、无夜间急诊手术"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.741046,
         "lng": 117.279609
@@ -5275,6 +5979,14 @@
       "cannotDo": [
         "无ICU、无急诊抢救室与住院手术能力，突发急症紧邻合肥市一院滨湖院区可直达"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.719424,
         "lng": 117.290668
@@ -5317,6 +6029,14 @@
       "cannotDo": [
         "无ICU、无危重症抢救室与24小时综合急诊手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.746962,
         "lng": 117.301289
@@ -5375,7 +6095,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -5465,7 +6191,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -5540,7 +6272,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -5609,7 +6347,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -5677,6 +6421,14 @@
         "非政府办公立医院，常规商保大概率不赔",
         "不具备大型三甲胸痛PCI/复杂取栓/ECMO综合救治能力，重急症请直奔市二院广德路院区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.8718,
         "lng": 117.328306
@@ -5719,6 +6471,14 @@
       "cannotDo": [
         "以康复及慢病诊疗为主，不具备大型三甲急性胸痛、卒中取栓及综合ICU抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.875177,
         "lng": 117.32055
@@ -5774,7 +6534,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
       },
       "coordinates": {
         "lat": 31.875542,
@@ -5822,6 +6588,14 @@
         "非政府办公立医院，常规商保易拒赔",
         "位于商业楼宇内且以骨外伤为主，无综合内科ICU、胸痛/卒中急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.86537,
         "lng": 117.325566
@@ -5862,6 +6636,14 @@
         "非公立医院，常规商保不赔",
         "无综合急诊、全麻ICU及颅脑复合外伤救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.877861,
         "lng": 117.330383
@@ -5902,6 +6684,14 @@
         "非公立医院，商保常规不赔",
         "高危妊娠、重度子痫、胎盘早剥或产后大出血极危重症请直奔安徽省妇女儿童医学中心（东区）或市二院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.870292,
         "lng": 117.314837
@@ -5940,6 +6730,14 @@
         "非公立医院，商保常规不赔",
         "高危孕产妇急危重症请直奔马路相邻的市二院和平路院区或省妇幼东区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.866661,
         "lng": 117.334432
@@ -5980,6 +6778,14 @@
         "非公立医院，商保常规不赔",
         "无急性胸痛、卒中溶栓/取栓及综合急诊抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.881851,
         "lng": 117.321712
@@ -6015,6 +6821,14 @@
       "cannotDo": [
         "非公立医院，商保不赔，无急诊急救与住院危重症监护能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.861878,
         "lng": 117.318819
@@ -6063,7 +6877,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.871927,
@@ -6112,6 +6932,14 @@
       "cannotDo": [
         "非综合三甲急救中心，无胸痛/卒中中心与大型综合ICU，心脑血管急救请直奔市二院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.875883,
         "lng": 117.338093
@@ -6153,6 +6981,14 @@
       "cannotDo": [
         "无ICU、无急诊抢救室与24小时综合急诊手术"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.876601,
         "lng": 117.311175
@@ -6190,6 +7026,14 @@
       "cannotDo": [
         "无ICU与危重症抢救能力，急重症紧邻市二院和平路院区可直达"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.859818,
         "lng": 117.331516
@@ -6231,6 +7075,14 @@
       "cannotDo": [
         "无ICU与危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.88501,
         "lng": 117.329789
@@ -6273,6 +7125,14 @@
       "cannotDo": [
         "无ICU、无危重症抢救室与24小时综合急诊手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.864563,
         "lng": 117.310164
@@ -6323,6 +7183,14 @@
       "cannotDo": [
         "无住院、无急诊抢救、无影像与检验急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.868579,
         "lng": 117.342187
@@ -6365,6 +7233,14 @@
       "cannotDo": [
         "无ICU与24小时急危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.884517,
         "lng": 117.31435
@@ -6407,6 +7283,14 @@
       "cannotDo": [
         "无ICU、无急诊抢救室与住院手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.855861,
         "lng": 117.322463
@@ -6448,6 +7332,14 @@
       "cannotDo": [
         "无ICU与危重症抢救能力；街道合并后部分公卫业务已与胜利明光中心统筹，前往前建议先电话确认"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.882487,
         "lng": 117.339863
@@ -6498,6 +7390,14 @@
       "cannotDo": [
         "无ICU及24小时综合急危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.872506,
         "lng": 117.304765
@@ -6539,6 +7439,14 @@
       "cannotDo": [
         "无ICU及危重症抢救室能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.859414,
         "lng": 117.339587
@@ -6576,6 +7484,14 @@
       "cannotDo": [
         "无ICU及24小时综合急诊手术能力，邻近安徽省第二人民医院（砀山路1868号）可承接急危重症"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.889809,
         "lng": 117.323917
@@ -6613,6 +7529,14 @@
       "cannotDo": [
         "无ICU与危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.857608,
         "lng": 117.310925
@@ -6652,6 +7576,14 @@
       "cannotDo": [
         "本体无三甲ICU或24小时胸痛/卒中介入手术室，急性重症仍须直奔紧邻的市二院广德路院区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.874324,
         "lng": 117.347038
@@ -6693,6 +7625,14 @@
       "cannotDo": [
         "无ICU及危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.88286,
         "lng": 117.306143
@@ -6747,7 +7687,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -6828,7 +7774,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -6897,6 +7849,14 @@
         "非公立医院，常规商保极可能拒赔",
         "非综合急救中心，不具备急性心梗、脑卒中、严重外伤及儿童危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.9321,
         "lng": 117.35629
@@ -6937,6 +7897,14 @@
         "非公立医院，常规商保不赔",
         "无三甲胸痛/卒中急救及ICU危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.938535,
         "lng": 117.341511
@@ -6973,6 +7941,14 @@
         "非公立医院，商保常规不赔",
         "不具备急性期急救手术、ICU及心脑血管急症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.919849,
         "lng": 117.351069
@@ -7011,6 +7987,14 @@
         "民办非企业民营专科机构，常规商保不赔",
         "无急性综合急诊、PICU或成人ICU抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.943648,
         "lng": 117.360247
@@ -7053,6 +8037,14 @@
         "非公立营利性医院，商保不赔",
         "高危孕产妇大出血、重度子痫等危重症请直奔相邻合肥京东方医院急诊或安医大一附院北区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.929226,
         "lng": 117.330628
@@ -7102,7 +8094,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.906898,
@@ -7150,6 +8148,14 @@
       "cannotDo": [
         "无三甲ICU、胸痛/卒中介入及大型综合急救能力；邻近合肥京东方医院可应急（注意京东方商保限制）或转安医大一附院北区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.922309,
         "lng": 117.367962
@@ -7192,6 +8198,14 @@
       "cannotDo": [
         "无ICU及大型综合急救手术能力，重急症直奔安医大一附院北区（淮海大道100号）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.951251,
         "lng": 117.343725
@@ -7234,6 +8248,14 @@
       "cannotDo": [
         "无独立急救中心能力；站点独立法人与最新挂牌状态待官方名录进一步核实"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.913196,
         "lng": 117.338215
@@ -7313,7 +8335,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "中科大附一院（安徽省立医院）庐江路总院同时具备成人综合 ICU 有创呼吸机、独立 PICU 儿童专用有创呼吸机、NICU 新生儿呼吸机与重症转运呼吸机。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -7399,7 +8427,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_adult_only",
       "nightAdultEr24h": true,
@@ -7501,7 +8535,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "配备 NICU 新生儿专用呼吸机及高危孕产妇急救保障；未设独立大龄儿童 PICU 有创呼吸机与常规成人综合 ICU。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -7570,6 +8610,14 @@
         "非以大型创伤急救、心脏介入PCI或高危产科/PICU为核心的急诊中心",
         "突发急性胸痛（心梗）、严重多发伤、儿童急危重症请优先选择120就近送往中科大附一院或市一院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.8768,
         "lng": 117.279773
@@ -7615,6 +8663,14 @@
         "不以高危产科及复杂儿童PICU/儿童ECMO见长，儿童危重症建议转省儿童医院或中科大附一院",
         "高难度器官移植或极罕见疑难杂症建议转省级旗舰三甲中心"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.880045,
         "lng": 117.27232
@@ -7659,6 +8715,14 @@
         "非综合急救医院，无法处理心梗、脑卒中、全身多发伤或非口腔系统急危重症",
         "大型口腔颌面全麻手术及主要住院资源已逐步向滨湖总院倾斜，疑难手术需确认院区排班"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
       "nightPediatricEr24h": false,
@@ -7721,6 +8785,14 @@
         "不具备综合24小时急诊科、创伤中心或大型心外科/胸外科/产科能力",
         "突发急性脑卒中溶栓/取栓时间窗抢救建议直接前往中科大附一院或市一院高级卒中中心"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.882623,
         "lng": 117.281768
@@ -7765,6 +8837,14 @@
         "无大型急危重症抢救室、ICU/PICU及大型外科急诊手术能力",
         "非面向急症患者的综合急救中心，急症请直奔周边中科大附一院或市一院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.875351,
         "lng": 117.266832
@@ -7808,6 +8888,14 @@
         "无24小时急诊抢救、ICU/PICU及大型手术住院条件",
         "达不到商业百万医疗险“二级及以上公立医院”要求"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.871863,
         "lng": 117.285658
@@ -7851,6 +8939,14 @@
         "仅为门诊部，无住院病房、无24小时急诊科、无手术室与ICU",
         "突发急症、需要留观输液抢救或住院手术者切勿前往，应直接去绩溪路本部或中科大附一院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.886457,
         "lng": 117.273437
@@ -7890,6 +8986,14 @@
         "非综合三甲急诊中心，不承担严重多发创伤、心梗、卒中或儿科危重症抢救",
         "虽具市属国企背景但多以营利性医院注册，商业医疗险理赔极易因“非公立非营利”遭拒，自费住院/手术前务必向保司核实"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.867267,
         "lng": 117.270658
@@ -7945,7 +9049,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "coordinates": {
         "lat": 31.910017,
@@ -8006,7 +9116,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
       },
       "coordinates": {
         "lat": 31.885511,
@@ -8055,6 +9171,14 @@
         "虽登记“非营利性”但属民营非公立，商业保险重疾/医疗险常规拒赔",
         "无综合24小时急诊科、ICU及高难度复杂胸腹肿瘤根治性外科抢救条件"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.880723,
         "lng": 117.289175
@@ -8099,6 +9223,14 @@
         "属营利性民营医院，商业保险常规拒赔",
         "无三甲级别危重症抢救中心（ICU/PICU/胸痛/卒中绿色通道）能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.881413,
         "lng": 117.263314
@@ -8142,6 +9274,14 @@
         "非公立医院，绝大多数商业医疗险及意外医疗险限制二级及以上公立医院者不予理赔（意外险购前务必核实是否限制公立）",
         "严重复合伤、合并颅脑/胸腹脏器破裂休克须直转公立三甲创伤中心"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.865288,
         "lng": 117.282857
@@ -8186,6 +9326,14 @@
         "营利性民营医院，商保常规不予报销，且部分自费微创项目费用高需提前询问清单",
         "消化道大出血休克、急性腹膜炎穿孔或结直肠恶性肿瘤根治建议转三甲公立医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.889492,
         "lng": 117.281197
@@ -8229,6 +9377,14 @@
         "虽非营利性但非公立，且康复专科医院常在商业医疗险免责条款内",
         "无急性重症监护（ICU）及急诊抢救手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.869847,
         "lng": 117.262342
@@ -8272,6 +9428,14 @@
         "民办非企业非公立，商业保险常规拒赔",
         "无急诊科与急危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.873706,
         "lng": 117.293109
@@ -8314,6 +9478,14 @@
         "非公立医院，常规商保不赔且种植/正畸等高值项目需全自费",
         "不具备全身急救、复杂口腔颌面全麻大手术及危重症抢救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.889018,
         "lng": 117.266364
@@ -8369,7 +9541,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
       },
       "coordinates": {
         "lat": 31.869985,
@@ -8421,6 +9599,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.861486,
         "lng": 117.274158
@@ -8467,6 +9653,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.887068,
         "lng": 117.290876
@@ -8513,6 +9707,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.877478,
         "lng": 117.257155
@@ -8559,6 +9761,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.8649,
         "lng": 117.290611
@@ -8605,6 +9815,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.894102,
         "lng": 117.275556
@@ -8651,6 +9869,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.863165,
         "lng": 117.263073
@@ -8699,6 +9925,14 @@
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）",
         "需注意与同院体医融合的营利性二级骨科专科医院（合肥运康骨科医院）区分诊疗结算主体"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.879225,
         "lng": 117.297769
@@ -8745,6 +9979,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.887426,
         "lng": 117.258479
@@ -8791,6 +10033,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.858249,
         "lng": 117.281424
@@ -8839,6 +10089,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.893645,
         "lng": 117.28789
@@ -8885,6 +10143,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.87078,
         "lng": 117.254234
@@ -8947,7 +10213,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "confirmed",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "安徽省儿童医院总院（深圳路），设独立 PICU、NICU 与儿童/新生儿专用有创呼吸机及重症转运团队；不接诊成人。",
+        "snakebiteAntivenom": "none"
       },
       "nightStatus": "confirmed_24h_specialty",
       "nightAdultEr24h": false,
@@ -9031,7 +10303,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -9103,6 +10381,14 @@
         "不具备高级心血管介入（复杂心梗取栓/ECMO）及儿科PICU危重症救治能力",
         "重型多发伤或急性胸痛卒中优先送安医大一附院南区（肥西县人民医院）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.7185,
         "lng": 117.169944
@@ -9143,6 +10429,14 @@
         "高危孕产妇极危重抢救（如前置胎盘大出血、重度子痫）、新生儿NICU/PICU须转三甲综合/妇幼中心",
         "非综合急诊机构，不接收成人急危重症"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级妇幼保健机构新生儿与儿科有创呼吸机配置未公开明确，早产或危重新生儿建议对接省级 NICU 转运。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.726773,
         "lng": 117.150944
@@ -9186,6 +10480,14 @@
         "非综合外科创伤或心脑血管急性急救医院",
         "重度躯体合并急危重症需转往安医大一附院南区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.702749,
         "lng": 117.163231
@@ -9228,6 +10530,14 @@
         "营利性民营医院，商业保险常规拒赔；部分特色诊疗自费比例高，需提前索要价目清单",
         "无任何危重症急救（ICU/PICU/胸痛/卒中）与高危产科救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.733347,
         "lng": 117.175032
@@ -9270,6 +10580,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.714805,
         "lng": 117.136951
@@ -9315,6 +10633,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.705913,
         "lng": 117.18495
@@ -9356,6 +10682,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.743121,
         "lng": 117.15379
@@ -9397,6 +10731,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.694196,
         "lng": 117.146705
@@ -9438,6 +10780,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.728501,
         "lng": 117.193915
@@ -9479,6 +10829,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.73026,
         "lng": 117.127982
@@ -9520,6 +10878,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.689151,
         "lng": 117.177806
@@ -9561,6 +10927,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.750857,
         "lng": 117.173576
@@ -9602,6 +10976,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.700773,
         "lng": 117.125504
@@ -9643,6 +11025,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.710611,
         "lng": 117.203945
@@ -9684,6 +11074,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.749651,
         "lng": 117.135758
@@ -9725,6 +11123,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.679456,
         "lng": 117.15563
@@ -9780,7 +11186,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -9849,6 +11261,14 @@
         "无ICU高级生命支持、儿童PICU及大型急诊创伤/心脏大血管手术能力",
         "急性胸痛、脑卒中或严重创伤请直接前往肥东县人民医院（东城院区）或市二院/省级三甲"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.883,
         "lng": 117.475566
@@ -9892,6 +11312,14 @@
         "不具备成人综合急危重症及儿童极危重症PICU/ECMO能力",
         "极高危妊娠产科危象应迅速转合肥市区三甲产科中心（如安徽省妇女儿童医学中心等）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级妇幼保健机构新生儿与儿科有创呼吸机配置未公开明确，早产或危重新生儿建议对接省级 NICU 转运。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.893477,
         "lng": 117.451505
@@ -9929,6 +11357,14 @@
       "cannotDo": [
         "非综合急救医院，无法救治躯体危重症（心梗、卒中、外伤、小儿急症）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.863054,
         "lng": 117.467066
@@ -9967,6 +11403,14 @@
         "严防名称混淆：与国家心血管区域医疗中心“北京安贞医院安徽医院”（位于高新区）毫无关系",
         "属民办非企业非公立，商业保险常规拒赔；不具备三甲心脑血管危重症救治能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.901801,
         "lng": 117.482009
@@ -10004,6 +11448,14 @@
       "cannotDo": [
         "非公立且仅为一级民营机构，商保常规不赔，无ICU/24小时危重症急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.878321,
         "lng": 117.433786
@@ -10060,6 +11512,14 @@
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
         "虽挂牌“第四人民医院”，但实质为中心卫生院，切勿误当三级/二级核心急救医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.86706,
         "lng": 117.494569
@@ -10102,6 +11562,14 @@
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
         "虽挂牌“第五人民医院”，实质为乡镇中心卫生院，急危重症须直转市二院或县人民医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.914179,
         "lng": 117.45511
@@ -10143,6 +11611,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.852223,
         "lng": 117.446138
@@ -10184,6 +11660,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.895665,
         "lng": 117.505922
@@ -10225,6 +11709,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.897893,
         "lng": 117.422427
@@ -10266,6 +11758,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.845834,
         "lng": 117.485523
@@ -10320,7 +11820,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": false
+        "obstetricsEmergency": false,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -10410,7 +11916,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -10473,6 +11985,14 @@
         "无重症高级生命支持（ECMO/PICU）及复杂创伤外科急救能力",
         "突发心梗、脑卒中、重度外伤优先送长丰县人民医院或省立医院北区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 32.22,
         "lng": 117.214387
@@ -10514,6 +12034,14 @@
       "cannotDo": [
         "无成人急危重症抢救及高难度儿科PICU/ECMO能力，高危产科须转县人民医院或省立医院北区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级妇幼保健机构新生儿与儿科有创呼吸机配置未公开明确，早产或危重新生儿建议对接省级 NICU 转运。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.229307,
         "lng": 117.193011
@@ -10553,6 +12081,14 @@
       "cannotDo": [
         "极危重症、复杂脑血管/心血管介入与儿童PICU请直转紧邻的省立医院北区（双墩）或市一院本部"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 32.20228,
         "lng": 117.206835
@@ -10594,6 +12130,14 @@
       "cannotDo": [
         "无三甲级别ICU/PICU/高级介入中心，急危重症应转往县人民医院或省立医院北区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 32.236703,
         "lng": 117.220111
@@ -10635,6 +12179,14 @@
       "cannotDo": [
         "不对普通社会公众开放常规门诊、急诊与择期住院，切勿误闯"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.215843,
         "lng": 117.17727
@@ -10677,6 +12229,14 @@
         "无急危重症急诊科（ICU/PICU/胸痛/卒中急救）",
         "非政府卫健委直属综合公立医院，商业百万医疗险/意外险康复费用极易受限或拒赔"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.205839,
         "lng": 117.231268
@@ -10714,6 +12274,14 @@
       "cannotDo": [
         "非公立且仅为一级民营机构，商保不赔，无任何危重症急救能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.247699,
         "lng": 117.196214
@@ -10749,6 +12317,14 @@
       "cannotDo": [
         "属民营机构，商业医疗险常规拒赔；不具备急危重症抢救与大型手术能力"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.192658,
         "lng": 117.188244
@@ -10801,6 +12377,14 @@
       "cannotDo": [
         "属民营机构，商保常规拒赔，无急救抢救室与ICU"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.231251,
         "lng": 117.241354
@@ -10857,6 +12441,14 @@
       "cannotDo": [
         "属民营机构，商保常规拒赔，无急救抢救室与ICU"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.23323,
         "lng": 117.167179
@@ -10921,6 +12513,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.186982,
         "lng": 117.223232
@@ -10963,6 +12563,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.256402,
         "lng": 117.218473
@@ -11005,6 +12613,14 @@
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）",
         "急危重症请就近前往紧邻的省立医院北区（双墩）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.200057,
         "lng": 117.164392
@@ -11046,6 +12662,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.211125,
         "lng": 117.252638
@@ -11087,6 +12711,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.255045,
         "lng": 117.175927
@@ -11128,6 +12760,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 32.176076,
         "lng": 117.198284
@@ -11179,7 +12819,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -11245,6 +12891,14 @@
       "cannotDo": [
         "无ECMO、高级PICU或超大型三甲疑难急症救治条件，极危重症优先送庐江县人民医院或转合肥市区"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "confirmed"
+      },
       "coordinates": {
         "lat": 31.255,
         "lng": 117.29972
@@ -11286,6 +12940,14 @@
       "cannotDo": [
         "非综合急救中心，极高危产科危象及儿童急危重症须转庐江县人民医院或合肥市区省级中心"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级妇幼保健机构新生儿与儿科有创呼吸机配置未公开明确，早产或危重新生儿建议对接省级 NICU 转运。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.264637,
         "lng": 117.277587
@@ -11323,6 +12985,14 @@
       "cannotDo": [
         "不接诊躯体急危重症（心梗、卒中、外伤、小儿急症）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.236652,
         "lng": 117.2919
@@ -11364,6 +13034,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.272295,
         "lng": 117.305646
@@ -11405,6 +13083,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.250696,
         "lng": 117.261287
@@ -11446,6 +13132,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.240337,
         "lng": 117.317199
@@ -11487,6 +13181,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.28368,
         "lng": 117.280902
@@ -11528,6 +13230,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.226689,
         "lng": 117.27265
@@ -11569,6 +13279,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.26665,
         "lng": 117.327643
@@ -11610,6 +13328,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.268699,
         "lng": 117.250839
@@ -11651,6 +13377,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.220812,
         "lng": 117.308878
@@ -11692,6 +13426,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.292692,
         "lng": 117.303951
@@ -11733,6 +13475,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.23435,
         "lng": 117.247953
@@ -11786,7 +13536,13 @@
         "chestPainCenter": true,
         "strokeCenter": true,
         "traumaCenter": true,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "confirmed",
+        "ventilatorTransport": "confirmed",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机及 NICU 新生儿呼吸机支持；未设独立 PICU 成科建制，大龄儿童极危重建议转省儿童医院/安医大一附院/中科大附一院总院。",
+        "snakebiteAntivenom": "confirmed"
       },
       "nightStatus": "confirmed_24h_full",
       "nightAdultEr24h": true,
@@ -11876,7 +13632,13 @@
         "chestPainCenter": false,
         "strokeCenter": false,
         "traumaCenter": false,
-        "obstetricsEmergency": true
+        "obstetricsEmergency": true,
+        "ventilatorAdultInvasive": "confirmed",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "具备成人 ICU 有创呼吸机；无独立 PICU 与 NICU 建制，危重患儿仅能初级稳态后转送省级儿童重症中心。",
+        "snakebiteAntivenom": "unknown"
       },
       "coordinates": {
         "lat": 31.604147,
@@ -11919,6 +13681,14 @@
       "cannotDo": [
         "非综合急救医院，急性胸痛、脑卒中、儿科急危重症及合并内脏大出血休克须转安医大附属巢湖医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.607,
         "lng": 117.87972
@@ -11956,6 +13726,14 @@
       "cannotDo": [
         "高危孕产妇大出血、重度子痫及危重早产儿抢救请优先选择安医大附属巢湖医院或市八院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "县级妇幼保健机构新生儿与儿科有创呼吸机配置未公开明确，早产或危重新生儿建议对接省级 NICU 转运。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.616637,
         "lng": 117.857587
@@ -11996,6 +13774,14 @@
         "明确属民营股份制营利性医院，商业医疗险常规拒赔（切勿因挂“临床医学院附属”误认为公立医院）",
         "极危重症请直接选择安医大附属巢湖医院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "unknown",
+        "ventilatorPediatricInvasive": "unknown",
+        "ventilatorNeonatal": "unknown",
+        "ventilatorTransport": "unknown",
+        "ventilatorNote": "公开渠道未披露成人 ICU、独立 PICU 及有创呼吸机确切台数与夜间值守边界，危重呼吸衰竭建议首选已确认的三甲核心院区。",
+        "snakebiteAntivenom": "unknown"
+      },
       "coordinates": {
         "lat": 31.588652,
         "lng": 117.8719
@@ -12038,6 +13824,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.624295,
         "lng": 117.885646
@@ -12081,6 +13875,14 @@
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）",
         "与同处健康西路28号片区的民营“合肥巢湖爱心医院”注意区分结算主体"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.602696,
         "lng": 117.841287
@@ -12127,6 +13929,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.592337,
         "lng": 117.897199
@@ -12169,6 +13979,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.63568,
         "lng": 117.860902
@@ -12211,6 +14029,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.578689,
         "lng": 117.85265
@@ -12253,6 +14079,14 @@
         "无24小时外科急诊手术及胸痛/卒中溶栓/导管室条件，突发胸痛、卒中、大出血或小儿高热惊厥休克严禁在此滞留",
         "因属一级/基层机构，绝大多数商业百万医疗险、重疾险及门急诊医疗险不予理赔（即使为政府办纯公立）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.61865,
         "lng": 117.907643
@@ -12294,6 +14128,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.620699,
         "lng": 117.830839
@@ -12335,6 +14177,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.572812,
         "lng": 117.888878
@@ -12376,6 +14226,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.644692,
         "lng": 117.883951
@@ -12417,6 +14275,14 @@
         "突发急性心梗、脑卒中、严重创伤或儿童急危重症须直接呼叫120转往县人民医院或市/省级三甲中心",
         "多数属于一级或基层医疗机构，通常达不到商业医疗险“二级及以上公立医院”理赔门槛（少数挂牌二级分院者仍须核对执业许可证等级）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "基层社区卫生服务中心/乡镇卫生院/服务站，无综合 ICU 有创呼吸机与危重症抢救条件，突发呼吸困难请立即呼叫 120。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.58635,
         "lng": 117.827953
@@ -12457,6 +14323,14 @@
       "cannotDo": [
         "非口腔类全身内科/外科急危重症（心梗、脑卒中、多发伤、儿童肺循环休克及ECMO）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.82785,
         "lng": 117.176558
@@ -12495,6 +14369,14 @@
       "cannotDo": [
         "全身性急危重症抢救、ECMO或非口腔类综合急诊"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.846602,
         "lng": 117.200965
@@ -12532,6 +14414,14 @@
       "cannotDo": [
         "任何非口腔类成人/儿童综合急救、ICU及ECMO支持"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.794294,
         "lng": 117.193564
@@ -12570,6 +14460,14 @@
       "cannotDo": [
         "急性过敏性休克重症监护抢救、全科综合急诊或大型手术住院"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.843959,
         "lng": 117.248347
@@ -12608,6 +14506,14 @@
       "cannotDo": [
         "全科急危重症急救、复杂颌面大创伤抢救及全身麻醉高危抢救"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.852492,
         "lng": 117.330026
@@ -12647,6 +14553,14 @@
         "全科急诊急救、ICU及非口腔疾病诊疗",
         "无夜间24小时口腔急诊（营业 08:30–18:00）"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "nightStatus": "confirmed_closed_at_night",
       "nightAdultEr24h": false,
       "nightPediatricEr24h": false,
@@ -12706,6 +14620,14 @@
       "cannotDo": [
         "任何急危重症抢救及综合内外科急诊"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.813317,
         "lng": 117.221772
@@ -12743,6 +14665,14 @@
       "cannotDo": [
         "急危重症抢救及全科综合医疗"
       ],
+      "capabilities": {
+        "ventilatorAdultInvasive": "none",
+        "ventilatorPediatricInvasive": "none",
+        "ventilatorNeonatal": "none",
+        "ventilatorTransport": "none",
+        "ventilatorNote": "专科或门诊/康复机构，不配备综合 ICU 或儿童 PICU 有创机械通气单元。",
+        "snakebiteAntivenom": "none"
+      },
       "coordinates": {
         "lat": 31.797961,
         "lng": 117.290138
